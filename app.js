@@ -4,6 +4,7 @@ class App {
   constructor() {
 this.data = [];
 this.briefings = [];
+    this.activeBriefingCategory = "전체";
     this.currentSmallId = null;
     this.favorites = this.loadFavorites();
     this.searchQuery = "";
@@ -49,6 +50,7 @@ this.briefings = [];
 
     await this.loadData();
     this.renderTreemap();
+    this.renderBriefingFilters();
     this.renderDailyBriefings();
     this.updateArticlesCountBadge();
   }
@@ -110,6 +112,34 @@ this.briefings = [];
     }
   }
 
+  renderBriefingFilters() {
+    const barEl = document.getElementById("briefings-category-filter");
+    if (!barEl) return;
+    const categories = ["전체", "AI 뉴스·모델", "칩·반도체", "메모리·스토리지", "논문", "특허 아이디어"];
+    const counts = { "전체": this.briefings.length };
+    this.briefings.forEach(b => {
+      if (b.category) counts[b.category] = (counts[b.category] || 0) + 1;
+    });
+
+    barEl.innerHTML = "";
+    categories.forEach(cat => {
+      const btn = document.createElement("button");
+      const isActive = this.activeBriefingCategory === cat;
+      btn.type = "button";
+      btn.className = `briefing-filter-btn${isActive ? " active" : ""}`;
+      btn.setAttribute("role", "tab");
+      btn.setAttribute("aria-selected", isActive ? "true" : "false");
+      btn.innerHTML = `${cat} <span class="briefing-filter-count">(${counts[cat] || 0})</span>`;
+      btn.addEventListener("click", () => {
+        if (this.activeBriefingCategory === cat) return;
+        this.activeBriefingCategory = cat;
+        this.renderBriefingFilters();
+        this.renderDailyBriefings();
+      });
+      barEl.appendChild(btn);
+    });
+  }
+
   renderDailyBriefings() {
     const statusEl = document.getElementById("daily-briefings-status");
     const listEl = document.getElementById("daily-briefings-list");
@@ -120,7 +150,14 @@ this.briefings = [];
       return;
     }
     if (statusEl) statusEl.classList.add("hidden");
-    this.briefings.forEach(b => {
+    const filtered = this.activeBriefingCategory === "전체"
+      ? this.briefings
+      : this.briefings.filter(b => b.category === this.activeBriefingCategory);
+    if (!filtered.length) {
+      listEl.innerHTML = `<div class="info-box"><p>${this.activeBriefingCategory} 카테고리에 표시할 항목이 없습니다.</p></div>`;
+      return;
+    }
+    filtered.forEach(b => {
       const card = document.createElement("div");
       card.className = "changelog-card";
       card.style.cursor = "pointer";
