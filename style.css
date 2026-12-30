@@ -1277,8 +1277,8 @@ body.mode-diagram .sidebar-diagram {
 
 /* --- 1. Treemap Sidebar (Left 40% Width) --- */
 .sidebar-treemap {
-  width: 40%;
-  min-width: 280px;
+  width: 20%;
+  min-width: 200px;
   max-width: 80%;
   background-color: var(--bg-sidebar-large);
   border-right: 1px solid var(--border-color);
@@ -1990,3 +1990,66 @@ body.resizing .resize-divider {
   }
 }
 
+/* Collapsible changelog toggle */
+.changelog-toggle {
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background-color: var(--bg-card, rgba(255, 255, 255, 0.02));
+  overflow: hidden;
+}
+
+.changelog-toggle > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  user-select: none;
+  transition: background-color 0.15s ease;
+}
+
+.changelog-toggle > summary::-webkit-details-marker {
+  display: none;
+}
+
+.changelog-toggle > summary:hover {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.changelog-toggle-chevron {
+  font-size: 0.9rem;
+  color: var(--text-muted, #9ca3af);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.changelog-toggle[open] > summary .changelog-toggle-chevron {
+  transform: rotate(180deg);
+}
+
+.changelog-toggle-body {
+  padding: 0 20px 20px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 18px;
+}
+
+.recent-items-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.recent-items-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.recent-items-header p {
+  margin: 4px 0 0;
+  color: var(--text-muted, #9ca3af);
+  font-size: 0.95rem;
+}
