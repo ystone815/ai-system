@@ -105,37 +105,48 @@
       <!-- Backdrop for mobile drawers -->
       <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
       
-      <!-- Main Content Pane (Right 60% Width) -->
+      <!-- Main Content Pane (Right 80% Width) -->
       <main class="content-pane">
         
         <!-- Welcome Screen (Shown when no article selected) -->
         <div id="welcome-screen" class="content-view">
           <div class="welcome-changelog-container">
-            <!-- Header section of the changelog -->
-            <div class="changelog-header">
-              <div class="changelog-icon">
-                <i data-lucide="history"></i>
+                  <!-- Recently Added Items / Daily Tech Briefings (top of right pane) -->
+            <section id="recent-items-section">
+              <div class="recent-items-header">
+                <div>
+                  <h1>최근 추가 항목 (Daily Tech Briefings)</h1>
+                  <p>최신 추가된 일일 브리핑 및 지식 항목이 상단에 표시됩니다.</p>
+                </div>
               </div>
-              <div class="changelog-header-text">
-                <h1>AI System 지식 창고 업데이트 내역</h1>
-                <p>AI 시스템 스택(컴퓨트, 메모리, 인터커넥트, 스토리지)에 관한 최신 업데이트 및 기능 개선 내역입니다.</p>
+              <div id="daily-briefings-section" class="changelog-timeline">
+                <div class="changelog-card" id="daily-briefings-status">
+                  <div class="changelog-badge-row">
+                    <span class="changelog-tag tag-content">Daily Briefings</span>
+                  </div>
+                  <p class="changelog-summary">지식 데이터 및 일일 브리핑을 불러오는 중입니다...</p>
+                </div>
+                <div id="daily-briefings-list"></div>
               </div>
-            </div>
-            
-            <div class="changelog-divider"></div>
-                  <!-- Daily Tech Briefings (loaded dynamically from ./data/briefings/index.json) -->
-      <div id="daily-briefings-section" class="changelog-timeline" style="margin-bottom: 24px;">
-        <div class="changelog-card" id="daily-briefings-status">
-          <div class="changelog-badge-row">
-              <span class="changelog-tag tag-content">Daily Briefings</span>
-          </div>
-          <p class="changelog-summary">지식 데이터 및 일일 브리핑을 불러오는 중입니다...</p>
-        </div>
-        <div id="daily-briefings-list"></div>
-      </div>
-            
-            <!-- Timeline of changelog cards -->
-            <div class="changelog-timeline">
+            </section>
+
+            <!-- Collapsible Changelog / Update History (collapsed by default) -->
+            <details class="changelog-toggle">
+              <summary>
+                <div class="changelog-header" style="margin: 0;">
+                  <div class="changelog-icon">
+                    <i data-lucide="history"></i>
+                  </div>
+                  <div class="changelog-header-text">
+                    <h2 style="margin: 0; font-size: 1.15rem;">AI System 지식 창고 업데이트 내역</h2>
+                    <p style="margin: 2px 0 0; font-size: 0.9rem;">이전 업데이트 및 기능 개선 타임라인 보기</p>
+                  </div>
+                </div>
+                <span class="changelog-toggle-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="changelog-toggle-body">
+                <!-- Timeline of changelog cards -->
+                <div class="changelog-timeline">
               
               <!-- Item 1: vLLM Article Expansion -->
               <div class="changelog-card">
@@ -212,6 +223,8 @@
               </div>
               
             </div>
+              </div>
+            </details>
           </div>
         </div>
         
