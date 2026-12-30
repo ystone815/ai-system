@@ -115,7 +115,7 @@ this.briefings = [];
   renderBriefingFilters() {
     const barEl = document.getElementById("briefings-category-filter");
     if (!barEl) return;
-    const categories = ["전체", "AI 뉴스·모델", "칩·반도체", "메모리·스토리지", "논문", "특허 아이디어"];
+    const categories = ["전체", "AI 뉴스·모델", "칩·반도체", "메모리·스토리지", "논문"];
     const counts = { "전체": this.briefings.length };
     this.briefings.forEach(b => {
       if (b.category) counts[b.category] = (counts[b.category] || 0) + 1;
