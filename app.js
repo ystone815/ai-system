@@ -2,7 +2,8 @@
 
 class App {
   constructor() {
-    this.data = window.aiSystemData || [];
+this.data = [];
+this.briefings = [];
     this.currentSmallId = null;
     this.favorites = this.loadFavorites();
     this.searchQuery = "";
@@ -39,18 +40,82 @@ class App {
     this.init();
   }
   
-  init() {
-    this.renderTreemap();
+  async init() {
     this.bindEvents();
     this.updateFavoritesCount();
-    this.updateArticlesCountBadge();
     this.setupResizableSplit();
-    
-    // Show welcome screen initially
     this.showScreen("welcome");
-    
-    // Setup Scroll Spy for Table of Contents
     this.setupScrollSpy();
+
+    await this.loadData();
+    this.renderTreemap();
+    this.renderDailyBriefings();
+    this.updateArticlesCountBadge();
+  }
+
+  async loadData() {
+    const statusEl = document.getElementById("daily-briefings-status");
+    const [knowledgeRes, briefingsRes] = await Promise.allSettled([
+      fetch("./data/knowledge.json", { cache: "no-cache" }),
+      fetch("./data/briefings/index.json", { cache: "no-cache" })
+    ]);
+
+    if (knowledgeRes.status === "fulfilled" && knowledgeRes.value.ok) {
+      this.data = await knowledgeRes.value.json();
+    } else {
+      console.error("Failed to load ./data/knowledge.json", knowledgeRes);
+      this.data = [];
+      if (this.treemapContainer) {
+        this.treemapContainer.innerHTML = `<div class="info-box"><h4>데이터 로드 실패</h4><p><code>./data/knowledge.json</code>을 불러오지 못했습니다. 로컬 확인 시 <code>python3 -m http.server</code>를 사용해 주세요.</p></div>`;
+      }
+    }
+
+    if (briefingsRes.status === "fulfilled" && briefingsRes.value.ok) {
+      const manifest = await briefingsRes.value.json();
+      const loaded = await Promise.allSettled(
+        (Array.isArray(manifest) ? manifest : []).map(async entry => {
+          const r = await fetch(entry.file, { cache: "no-cache" });
+          if (!r.ok) throw new Error(`HTTP ${r.status} for ${entry.file}`);
+          const detail = await r.json();
+          return { ...entry, ...detail, id: detail.id || entry.id || `briefing:${entry.date}` };
+        })
+      );
+      this.briefings = loaded
+        .filter(r => r.status === "fulfilled")
+        .map(r => r.value)
+        .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+    } else {
+      this.briefings = [];
+      if (statusEl) statusEl.classList.add("hidden");
+    }
+  }
+
+  renderDailyBriefings() {
+    const statusEl = document.getElementById("daily-briefings-status");
+    const listEl = document.getElementById("daily-briefings-list");
+    if (!listEl) return;
+    listEl.innerHTML = "";
+    if (!this.briefings.length) {
+      if (statusEl) statusEl.classList.add("hidden");
+      return;
+    }
+    if (statusEl) statusEl.classList.add("hidden");
+    this.briefings.forEach(b => {
+      const card = document.createElement("div");
+      card.className = "changelog-card";
+      card.style.cursor = "pointer";
+      const tags = (b.tags || []).slice(0, 3).map(t => `<span class="changelog-tag tag-content">${t}</span>`).join(" ");
+      card.innerHTML = `
+        <div class="changelog-badge-row">
+          ${tags || '<span class="changelog-tag tag-content">Briefing</span>'}
+          <span class="changelog-date">${b.date || ""}</span>
+        </div>
+        <h2 class="changelog-title">${b.title || b.date}</h2>
+        <p class="changelog-summary">${b.summary || ""}</p>
+      `;
+      card.addEventListener("click", () => this.selectArticle(b.id));
+      listEl.appendChild(card);
+    });
   }
   
   setupResizableSplit() {
@@ -352,7 +417,16 @@ class App {
       }
       if (foundItem) break;
     }
-    
+        if (!foundItem) {
+      const briefing = (this.briefings || []).find(b => b.id === smallId);
+      if (briefing) {
+        foundLarge = { title: "Daily Tech Briefings" };
+        foundMiddle = { title: briefing.date || "Briefing" };
+        foundItem = briefing;
+      }
+    }
+
+
     if (!foundItem) return;
     
     // Render breadcrumbs
@@ -568,7 +642,24 @@ class App {
         });
       });
     });
-    
+        // Also search daily briefings
+    (this.briefings || []).forEach(b => {
+      let score = 0;
+      if ((b.title || "").toLowerCase().includes(query)) score += 10;
+      if ((b.summary || "").toLowerCase().includes(query)) score += 5;
+      if ((b.content || "").toLowerCase().includes(query)) score += 2;
+      if ((b.tags || []).some(t => t.toLowerCase().includes(query))) score += 4;
+      if (score > 0) {
+        results.push({
+          large: { title: "Daily Tech Briefings" },
+          middle: { title: b.date || "Briefing" },
+          item: b,
+          score
+        });
+      }
+    });
+
+
     // Sort by score descending
     results.sort((a, b) => b.score - a.score);
     
@@ -682,7 +773,9 @@ class App {
         total += middle.items.length;
       });
     });
-    document.getElementById("articles-count-badge").textContent = `${total} Articles`;
+    const briefingCount = (this.briefings || []).length;
+    const badgeText = briefingCount > 0 ? `${total} Articles · ${briefingCount} Briefings` : `${total} Articles`;
+    document.getElementById("articles-count-badge").textContent = badgeText;
   }
 }
 
