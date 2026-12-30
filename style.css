@@ -2053,3 +2053,46 @@ body.resizing .resize-divider {
   color: var(--text-muted, #9ca3af);
   font-size: 0.95rem;
 }
+
+/* --- Briefing Category Filter Bar --- */
+.briefing-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.briefing-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.briefing-filter-btn:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-color-hover);
+  color: var(--text-main);
+}
+
+.briefing-filter-btn.active {
+  background: var(--accent-glow);
+  border-color: var(--accent-primary);
+  color: var(--text-accent);
+  font-weight: 600;
+}
+
+.briefing-filter-count {
+  font-size: 0.78rem;
+  opacity: 0.8;
+}
