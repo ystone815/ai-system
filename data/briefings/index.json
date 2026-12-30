@@ -1,15 +1,1268 @@
 [
   {
+    "id": "patent-20261230-vc-hbm-hotness-refresh",
     "date": "2026-12-30",
-    "id": "briefing:2026-12-30",
-    "title": "2026-12-30 AI System Daily Briefing (Seed)",
-    "summary": "JSON 기반 정적 렌더링 및 일일 테크 브리핑 연동 구조 전환 시드 문서입니다. 향후 날짜별 JSON 파일만 추가하면 홈 타임라인과 검색에 자동 반영됩니다.",
-    "file": "./data/briefings/2026-12-30.json",
-    "itemCount": 1,
+    "category": "특허 아이디어",
+    "title": "[특허 시드 1] 희소 어텐션 핫니스 연동 3D HBM 수직 컬럼(VC)별 열·적응형 리프레시 통합 컨트롤러",
+    "summary": "신뢰도 중간~높음. 추론 시점 희소 어텐션 라우팅 인덱스를 3D VC-HBM 채널별 온도·리프레시 상태머신에 바인딩.",
     "tags": [
-      "Architecture",
-      "GitHub Pages",
-      "JSON Pipeline"
-    ]
+      "특허 시드",
+      "HBM4",
+      "리프레시",
+      "희소 어텐션"
+    ],
+    "file": "./data/briefings/patents.json"
+  },
+  {
+    "id": "patent-20261230-numa-dma-kv-scheduler",
+    "date": "2026-12-30",
+    "category": "특허 아이디어",
+    "title": "[특허 시드 2] 소켓-로컬 NUMA 분할·단편 DMA 집계·읽기 우선(Read-over-Write) KV 재로딩 호스트 메모리 스케줄러",
+    "summary": "신뢰도 중간. Sluice+Perry 기반 소켓 분할·비연속 DMA 집계·GPU 스캐터링·오프로드 쓰기 선점 원자적 조율.",
+    "tags": [
+      "특허 시드",
+      "NUMA",
+      "DMA",
+      "PCIe/CXL"
+    ],
+    "file": "./data/briefings/patents.json"
+  },
+  {
+    "id": "patent-20261230-ledger-ssd-zipback",
+    "date": "2026-12-30",
+    "category": "특허 아이디어",
+    "title": "[특허 시드 3] 전송 폐기·조기 축출 분리 원장(Ledger) 기반 NVMe SSD KV I/O 조기 중단 및 유휴 슬롯 무손실 압축 Write-Back",
+    "summary": "신뢰도 높음. SluiceKV 수명주기 원장+TP 최장 공통 프리픽스 중단+ZipBack 유휴 압축 write-back 결합.",
+    "tags": [
+      "특허 시드",
+      "NVMe SSD",
+      "KV Cache",
+      "무손실 압축"
+    ],
+    "file": "./data/briefings/patents.json"
+  },
+  {
+    "id": "patent-20261230-metastability-rdma-pacing",
+    "date": "2026-12-30",
+    "category": "특허 아이디어",
+    "title": "[특허 시드 4] 다중 턴 KV 성장량 예측 기반 메타안정성 방지 어드미션 및 연산 중첩 윈도우 RDMA 대역폭 제어 장치",
+    "summary": "신뢰도 중간~높음. RampMeter 어드미션 제어+Rivus 연산 중첩 윈도우 최소 RDMA 대역폭 페이싱 결합.",
+    "tags": [
+      "특허 시드",
+      "RDMA",
+      "메타안정성",
+      "어드미션"
+    ],
+    "file": "./data/briefings/patents.json"
+  },
+  {
+    "id": "paper-2612-44407",
+    "date": "2026-12-30",
+    "category": "논문",
+    "title": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
+    "summary": "하네스와 수정 범위(modification scope)를 함께 진화시켜 Terminal-Bench 2.1 Pass@1 +3.37~4.49%p 향상.",
+    "tags": [
+      "AI 하네스",
+      "Self-Evolution",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-44151",
+    "date": "2026-12-30",
+    "category": "논문",
+    "title": "SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory",
+    "summary": "요약 압축 대신 구조화된 포인터 근거 컴파일로 장기 메모리 정확도 개선 및 쿼리 지연 5배+ 단축.",
+    "tags": [
+      "AI 하네스",
+      "에이전트 메모리",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-44534",
+    "date": "2026-12-30",
+    "category": "논문",
+    "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity",
+    "summary": "도구 사용 에이전트에서 단순 검증기 통과율 상승(+12.6~26.6%p)이 실제 행동 충실도 변화(1.1%p)를 보장하지 않음을 실증.",
+    "tags": [
+      "AI 하네스",
+      "평가",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "mem-20261230-cxmt-1260h",
+    "date": "2026-12-30",
+    "category": "메모리·스토리지",
+    "title": "미 국방부, 중국 최대 DRAM 업체 CXMT를 중국군사기업(1260H) 명단에서 제외",
+    "summary": "항소법원 판결 근거로 1260H 명단 제외(상무부 수출통제·연방 조달 금지는 유지). 삼성·SK하이닉스·Micron 단기 하락.",
+    "tags": [
+      "CXMT",
+      "DRAM",
+      "1260H",
+      "규제"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261230-hbm-asic-35x",
+    "date": "2026-12-30",
+    "category": "메모리·스토리지",
+    "title": "AI ASIC HBM 비트 수요 2028년 35배 성장 팩트체크 — HBM3E가 여전히 56.3%",
+    "summary": "2028년 ASIC용 HBM 비트 수요 중 HBM3E 56.3%, HBM4 22.1%, HBM4E 15.6% 전망.",
+    "tags": [
+      "HBM3E",
+      "HBM4",
+      "HBM4E",
+      "ASIC"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261230-globalwafers-micron",
+    "date": "2026-12-30",
+    "category": "메모리·스토리지",
+    "title": "GlobalWafers 2027년 웨이퍼 캐파 거의 완판·Micron 5억 달러 CB 지원",
+    "summary": "2029년 전 대규모 증설 어려움 전망. 공급 병목이 HBM·패키징을 넘어 기초 실리콘 웨이퍼로 확산.",
+    "tags": [
+      "GlobalWafers",
+      "Micron",
+      "웨이퍼",
+      "공급망"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261230-export-controls-act",
+    "date": "2026-12-30",
+    "category": "칩·반도체",
+    "title": "미 AI 칩 수출통제법(Export Controls Modernization Act), 서명 없이 1월 1일 발효 확정",
+    "summary": "2027년 1월 1일 자동 발효 확정. Blackwell급 대중 판매 금지와 위치 검증·우회 방지 탑재 의무화가 법률로 명문화.",
+    "tags": [
+      "수출통제",
+      "NVIDIA",
+      "Blackwell",
+      "정책"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261230-tsmc-samsung-foundry",
+    "date": "2026-12-30",
+    "category": "칩·반도체",
+    "title": "TSMC, 4분기 파운드리 매출 성장의 약 90% 독식 전망 vs 삼성 파운드리 6.4%",
+    "summary": "Q3 점유율 TSMC 75% vs 삼성 6.4%. CoWoS 캐파는 2026년 월 12만 장에서 2027년 21만 장으로 확대 예정.",
+    "tags": [
+      "TSMC",
+      "삼성 파운드리",
+      "CoWoS",
+      "파운드리"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261230-sand-magi2",
+    "date": "2026-12-30",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI — Sand AI, 482B 오픈소스 오디오·비디오 모델 MAGI-2 공개",
+    "summary": "총 482B(활성 27B) MoE 오디오·비디오 모델 MAGI-2 가중치·코드 공개. API 버전 기준 I2V 오픈 모델 1위(46개 중 7위), 비상업적 무료 라이선스.",
+    "tags": [
+      "중국 AI",
+      "오픈소스",
+      "멀티모달",
+      "MoE"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261230-aws-entrust-plainid",
+    "date": "2026-12-30",
+    "category": "AI 뉴스·모델",
+    "title": "기업용 AI 에이전트 거버넌스 — AWS 관리형 OpenAI 에이전트 & Entrust PlainID 인수",
+    "summary": "Amazon Bedrock 기반 관리형 OpenAI 에이전트 프리뷰 시작 및 Entrust의 런타임 인가 업체 PlainID 인수 발표.",
+    "tags": [
+      "AI 에이전트",
+      "거버넌스",
+      "AWS",
+      "보안"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261230-anthropic-reflection",
+    "date": "2026-12-30",
+    "category": "AI 뉴스·모델",
+    "title": "Anthropic Claude Desktop 수집 모듈 제거 & Reflection Beam GPU 절반화",
+    "summary": "Anthropic이 사기 테스트용 기기 데이터 수집 모듈을 제거·삭제했으며, Reflection은 Beam 모델 구동 GPU를 절반으로 줄였다고 발표.",
+    "tags": [
+      "Anthropic",
+      "프라이버시",
+      "Reflection"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261229-socamm2-lpddr5x",
+    "date": "2026-12-29",
+    "category": "메모리·스토리지",
+    "title": "AI 서버 메모리 계층 분석: SOCAMM2 LPDDR5X (HBM4와의 상호 보완 구조)",
+    "summary": "Vera Rubin NVL72 기준 CPU 측 LPDDR5X(54TB/43.2TB/s) vs GPU HBM4(20.7TB/1,400TB/s). 용량 2.6배·대역폭 32배 역할 분담.",
+    "tags": [
+      "SOCAMM2",
+      "LPDDR5X",
+      "HBM4",
+      "Vera Rubin"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261229-japan-factory-output",
+    "date": "2026-12-29",
+    "category": "메모리·스토리지",
+    "title": "일본 공장 생산 +0.2% 혼조 — 장비 호조 vs 메모리 가격·DC 금융 불확실성",
+    "summary": "반도체 장비 수주는 견조하나 메모리 가격 부담과 데이터센터 금융 조달 우려가 병존.",
+    "tags": [
+      "일본",
+      "장비",
+      "메모리"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261229-asic-overtake-gpu",
+    "date": "2026-12-29",
+    "category": "칩·반도체",
+    "title": "2027년 클라우드 AI ASIC 출하량, GPU 사상 첫 추월 전망",
+    "summary": "구글·아마존 자체 AI 실리콘 확대로 2027년 ASIC 출하량이 GPU를 처음 추월할 전망(DIGITIMES).",
+    "tags": [
+      "ASIC",
+      "GPU",
+      "Google",
+      "Amazon"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261229-export-bill-china",
+    "date": "2026-12-29",
+    "category": "칩·반도체",
+    "title": "미 AI 칩 대중 수출 규제법 서명 예고 & 중국 상무부 대응 경고",
+    "summary": "제한/대상 등급 이원화 법안에 중국 상무부가 대응 조치 예고. AMD·Micron 등 단기 변동성 확대.",
+    "tags": [
+      "수출규제",
+      "AMD",
+      "Micron"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261229-nordic-edge-ai",
+    "date": "2026-12-29",
+    "category": "칩·반도체",
+    "title": "Nordic Semiconductor, 블루투스 센서용 RISC-V+NPU 엣지 AI 칩 공개",
+    "summary": "Axon NPU, Arm Cortex-M33, RISC-V 코프로세서가 128MHz 동시 동작하는 초저전력 엣지 AI 솔루션.",
+    "tags": [
+      "Nordic",
+      "RISC-V",
+      "NPU",
+      "엣지 AI"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261229-minimax-m4-eda",
+    "date": "2026-12-29",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI — MiniMax M4, 중국산 EDA 7종으로 55nm AI 가속기 설계·FPGA 검증 통과",
+    "summary": "55nm 740만 게이트 규모 설계 및 FPGA 입력 4,920만 세트 일치. 아날로그 설계 50문제 단번 통과율 88.7%.",
+    "tags": [
+      "중국 AI",
+      "MiniMax",
+      "EDA",
+      "ASIC"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261229-q4-model-releases",
+    "date": "2026-12-29",
+    "category": "AI 뉴스·모델",
+    "title": "Q4 AI 모델 출시 폭증 — 분기당 228개(하루 약 3개)",
+    "summary": "2026년 Q2(61) → Q3(118) → Q4(228)로 가속. 비-빅4 플레이어 비중 확대로 라우팅 하네스 중요성 상승.",
+    "tags": [
+      "SemiAnalysis",
+      "모델 출시",
+      "라우팅"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261229-agents-grok48",
+    "date": "2026-12-29",
+    "category": "AI 뉴스·모델",
+    "title": "엔터프라이즈 에이전트 출시 & Grok 4.8 루머 팩트체크",
+    "summary": "Fortinet·Baidu 직장용 에이전트 출시/접수. xAI 공식 문서는 Grok 4.7 기준이라 Grok 4.8 출시설은 미확인.",
+    "tags": [
+      "AI 에이전트",
+      "Fortinet",
+      "Baidu",
+      "Grok"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261228-hbm-share-asic",
+    "date": "2026-12-28",
+    "category": "메모리·스토리지",
+    "title": "HBM 시장 점유율 역전 전망과 자체 ASIC 다변화",
+    "summary": "2027년 HBM 점유율 삼성전자 40% vs SK하이닉스 32%(TrendForce), NVIDIA 비중 71%→43%(Omdia) 전망.",
+    "tags": [
+      "HBM",
+      "점유율",
+      "삼성전자",
+      "SK하이닉스"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261228-zllm-nvme-kv",
+    "date": "2026-12-28",
+    "category": "메모리·스토리지",
+    "title": "NVMe 저장소 기반 INT4 KV 페이지 캐싱 엔진 zLLM",
+    "summary": "사전 계산된 INT4 KV 페이지를 NVMe SSD에서 직접 로드해 CPU TTFT 21.54배 단축 주장(단일 모델 초기 결과).",
+    "tags": [
+      "NVMe",
+      "KV Cache",
+      "zLLM",
+      "INT4"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261228-skhynix-hbm4e-8hi",
+    "date": "2026-12-28",
+    "category": "칩·반도체",
+    "title": "SK하이닉스, 7세대 HBM4E(8단 32GB) 조기 양산 돌입",
+    "summary": "1c 32Gb 8단 적층, 12nm 베이스 다이, 핀당 16Gbps+, 전력효율 20%+ 개선. 12단 대비 웨이퍼당 큐브 수 1.5배.",
+    "tags": [
+      "SK하이닉스",
+      "HBM4E",
+      "1c DRAM",
+      "MR-MUF"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261228-nvidia-lobby-killswitch",
+    "date": "2026-12-28",
+    "category": "칩·반도체",
+    "title": "엔비디아, 대미 로비 지출 8배 확대 — AI 칩 강제 비활성화 규칙 공방",
+    "summary": "AI 칩 강제 비활성화(킬스위치) 등 수출 통제 강화 움직임에 엔비디아가 대미 로비 지출을 8배 확대.",
+    "tags": [
+      "NVIDIA",
+      "킬스위치",
+      "수출통제"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261228-kimi-k32-traffic",
+    "date": "2026-12-28",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI — Kimi K3.2 Flash 실측 트래픽 성능·비용 업데이트",
+    "summary": "OrcaRouter 7일 실측 출력 177 tok/s, TTFT 중앙값 2.72초, 오류율 2.2%, AA 44점·태스크당 $1.64.",
+    "tags": [
+      "중국 AI",
+      "Kimi",
+      "벤치마크"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261228-crowdstrike-91x",
+    "date": "2026-12-28",
+    "category": "AI 뉴스·모델",
+    "title": "CrowdStrike, AI 지원 사이버 침입 91배 증가 보고",
+    "summary": "2026년 7~11월 AI 지원 침입 91배 증가 보고(원시 건수는 비공개). 런타임 모니터링 필수화.",
+    "tags": [
+      "CrowdStrike",
+      "보안",
+      "AI 에이전트"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261228-blood-browser-taxcalc",
+    "date": "2026-12-28",
+    "category": "AI 뉴스·모델",
+    "title": "에이전트용 초경량 헤드리스 브라우저 Blood Browser & TaxCalcBench 2025",
+    "summary": "Chromium 없는 26MB 바이너리 Blood Browser(메모리 34배 절감 주장) 및 Gemini 4 Neon TaxCalcBench 91.84% 1위.",
+    "tags": [
+      "Blood Browser",
+      "TaxCalcBench",
+      "에이전트"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261228-goodfire-probe",
+    "date": "2026-12-28",
+    "category": "AI 뉴스·모델",
+    "title": "Goodfire CTO, 내부 활성화 프로브 기반 에이전트 '부정행위' 조기 감지 언급",
+    "summary": "Kimi K3 활성화 프로브 경고 시점 리플레이 시 28.6% 해킹 시도(대조군 1.1%). 아직 미검증 발언.",
+    "tags": [
+      "Goodfire",
+      "안전성",
+      "Activation Probe"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261227-china-lta-renegotiation",
+    "date": "2026-12-27",
+    "category": "메모리·스토리지",
+    "title": "중국 빅테크, 삼성전자·SK hynix 다년 메모리 계약 물량 재협상 추진",
+    "summary": "중국 주요 기술 기업들이 삼성·SK하이닉스 다년 계약의 물량 축소 재협상을 모색 중(TrendForce).",
+    "tags": [
+      "중국",
+      "LTA",
+      "삼성전자",
+      "SK하이닉스"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261227-bis-curbs-lta",
+    "date": "2026-12-27",
+    "category": "메모리·스토리지",
+    "title": "미국의 대중 규제 강화로 2027년 메모리 LTA 부담 확대",
+    "summary": "미국 BIS 규제 강화에 따른 중국 매수 위축으로 2027년 LTA 부담 및 일부 공급 과잉 가능성 제기.",
+    "tags": [
+      "BIS",
+      "LTA",
+      "수출규제"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261227-huawei-hi3322v",
+    "date": "2026-12-27",
+    "category": "칩·반도체",
+    "title": "Huawei HiSilicon, 듀얼코어 RISC-V 칩 Hi3322V 공개",
+    "summary": "저전력 듀얼코어 RISC-V CPU와 전용 엣지 AI를 결합한 스마트워치·웨어러블용 칩(OpenHarmony·LiteOS 호환).",
+    "tags": [
+      "Huawei",
+      "HiSilicon",
+      "RISC-V",
+      "웨어러블"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261227-gpt-ada-riscv",
+    "date": "2026-12-27",
+    "category": "칩·반도체",
+    "title": "오픈소스 RISC-V 64비트 설계·GPT-에이다 주간 브리핑",
+    "summary": "텍스트 사양만으로 64비트 RISC-V CPU 코어를 설계·검증하는 AI 기반 반도체 설계 전환 흐름.",
+    "tags": [
+      "RISC-V",
+      "GPT-Ada",
+      "EDA"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261227-minimax-eda-4firms",
+    "date": "2026-12-27",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI — MiniMax, 중국 국산 EDA 4사와 전략 협력 보도",
+    "summary": "Empyrean·Primarius·Giga Design·Xpeedic 및 국가EDA혁신센터와 전략적 파트너십 체결.",
+    "tags": [
+      "중국 AI",
+      "MiniMax",
+      "EDA"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261227-nvidia-dory2",
+    "date": "2026-12-27",
+    "category": "AI 뉴스·모델",
+    "title": "NVIDIA Nemotron Labs Dory 2.0 4B 루프형 추론 분석 확산",
+    "summary": "어텐션+GDP 하이브리드 4B 단일 체크포인트(1~4루프). 4루프 AIME 2025 94.6%, SWE-bench Verified 65.5%.",
+    "tags": [
+      "NVIDIA",
+      "Dory 2.0",
+      "루프 추론"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261227-dazi-xiaoda",
+    "date": "2026-12-27",
+    "category": "AI 뉴스·모델",
+    "title": "AI 에이전트 주간 업데이트 — Dazi Xiaoda 베타 및 자동 실패 분류 워크플로",
+    "summary": "7,000여 기업 지원 Dazi 에이전트(Xiaoda) 동향 및 타임아웃·동시성 그룹 기반 자동 실패 분류 사례.",
+    "tags": [
+      "AI 에이전트",
+      "워크플로"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "paper-2612-41450",
+    "date": "2026-12-26",
+    "category": "논문",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "summary": "100개 과제 RSI 하네스 벤치마크. 홀드아웃에서 Claude Opus 5 +8.33%p vs GPT-5.5 과학 -8.33%p.",
+    "tags": [
+      "AI 하네스",
+      "RSI",
+      "벤치마크",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-41283",
+    "date": "2026-12-26",
+    "category": "논문",
+    "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context VLMs",
+    "summary": "ICLR 2027 채택. 시각 Linear Attention + 텍스트 causal softmax 라우팅으로 64K 디코드 3.6배 가속·메모리 3.4배 절감.",
+    "tags": [
+      "VLM",
+      "하이브리드 어텐션",
+      "KV Cache",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-41432",
+    "date": "2026-12-26",
+    "category": "논문",
+    "title": "Looped Weight-Space Programming",
+    "summary": "LLM이 알고리즘 1스텝을 가중치로 직접 작성·루프 실행. Maze-Hard 0% → 100%(20K 모델).",
+    "tags": [
+      "루프 트랜스포머",
+      "Weight-Space",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "chip-20261226-ibiden-substrate-2035",
+    "date": "2026-12-26",
+    "category": "칩·반도체",
+    "title": "Ibiden, 고성능 IC 패키지 기판 캐파 2035년까지 사실상 완판",
+    "summary": "AI용 SAP 기판 수요 2030년 5.4배 급증 대비 일본 생산능력 2배 수준. 2035년까지 사실상 매진.",
+    "tags": [
+      "Ibiden",
+      "패키지 기판",
+      "공급망"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261226-riscv-tipping-point",
+    "date": "2026-12-26",
+    "category": "칩·반도체",
+    "title": "RISC-V 생태계 티핑포인트 분석",
+    "summary": "TechInsights, RISC-V가 주류 반도체 진영에서도 본격적인 기술적 인정을 얻는 전환점에 진입했다고 평가.",
+    "tags": [
+      "RISC-V",
+      "TechInsights"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261226-s6088-export-policy",
+    "date": "2026-12-26",
+    "category": "칩·반도체",
+    "title": "미·일 반도체 공급망·규제 동향 (S.6088 법안)",
+    "summary": "트럼프 대통령이 AI 칩 대중 수출 관련 S.6088 법안에 대한 거부권 망설임을 접은 점을 핵심 이슈로 분석.",
+    "tags": [
+      "수출규제",
+      "S.6088",
+      "공급망"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261226-tencent-hy41-flash",
+    "date": "2026-12-26",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI — Tencent, 오픈 가중치 Hy4.1 Flash 공개",
+    "summary": "220B(활성 12B)·1M 컨텍스트 멀티모달 MoE. API 입력 $0.07/1M 유지, INT4 체크포인트 공개.",
+    "tags": [
+      "중국 AI",
+      "Tencent",
+      "MoE",
+      "오픈 웨이트"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261226-github-auditor-agent",
+    "date": "2026-12-26",
+    "category": "AI 뉴스·모델",
+    "title": "GitHub, 실패한 워크플로를 드래프트 PR로 전환하는 시간별 에이전트 공개",
+    "summary": "Agentic Workflows 예제 Auditor가 매시간 실패한 실행을 점검해 자동으로 드래프트 PR 생성.",
+    "tags": [
+      "GitHub",
+      "AI 에이전트",
+      "자동화"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261226-anthropic-compat-notice",
+    "date": "2026-12-26",
+    "category": "AI 뉴스·모델",
+    "title": "Anthropic 신규 모델 호환성 주의보",
+    "summary": "12월 출시 신규 Claude 모델들이 이전 모델 가정 기반 앱을 깨뜨릴 수 있는 API 변경점 안내.",
+    "tags": [
+      "Anthropic",
+      "API",
+      "호환성"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "paper-2612-39739",
+    "date": "2026-12-25",
+    "category": "논문",
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "summary": "코드→정책→LLM 계층화 오픈 하네스. OSWorld 59.4%(+13.0%p), 반사 지연 0.001초.",
+    "tags": [
+      "AI 하네스",
+      "반사 트리",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-38500",
+    "date": "2026-12-25",
+    "category": "논문",
+    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+    "summary": "36,000건 텍스트 전용 학습으로 턴 기반 Qwen3-Omni를 실시간 스트리밍 모델로 전환.",
+    "tags": [
+      "스트리밍",
+      "옴니모달",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "mem-20261225-skhynix-128l-nand",
+    "date": "2026-12-25",
+    "category": "메모리·스토리지",
+    "title": "SK hynix, 기업용 SSD 집중 위해 128단 NAND 생산 종료 추진",
+    "summary": "7년간 유지한 128단 NAND 생산을 단계 정리하고 고부가 기업용 SSD(eSSD) 중심으로 전환.",
+    "tags": [
+      "SK하이닉스",
+      "NAND",
+      "eSSD"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261225-bigtech-lta-ddr5-spot",
+    "date": "2026-12-25",
+    "category": "메모리·스토리지",
+    "title": "빅테크 초장기 메모리 LTA 체결 vs 단기 DRAM 현물가 하락",
+    "summary": "Micron RPO 1,340억→1,720억 달러 증가 vs DDR5 2Gx8 현물가 12월 초 대비 16% 하락.",
+    "tags": [
+      "LTA",
+      "Micron",
+      "DDR5"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261225-samsung-broadcom-plp",
+    "date": "2026-12-25",
+    "category": "칩·반도체",
+    "title": "삼성전자–Broadcom, 12스택 HBM AI XPU용 패널 레벨 패키징(PLP) 협력",
+    "summary": "2,000억 달러 협력 합의의 첫 가시적 성과. 기흥 6라인 후보, Broadcom 차세대 12 HBM 스택 XPU용 PLP 추진.",
+    "tags": [
+      "삼성전자",
+      "Broadcom",
+      "PLP",
+      "HBM"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261225-skhynix-us-testbed",
+    "date": "2026-12-25",
+    "category": "칩·반도체",
+    "title": "SK hynix, 맞춤형 HBM 대응 미국 테스트베드 구축 보도",
+    "summary": "NVIDIA·AMD AI 칩과 메모리 응답 시간·처리량 공동 검증 테스트베드 구축 및 빅테크별 전담 팀 신설.",
+    "tags": [
+      "SK하이닉스",
+      "Custom HBM",
+      "테스트베드"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261225-glass-substrate-foundry-osat",
+    "date": "2026-12-25",
+    "category": "칩·반도체",
+    "title": "유리기판·파운드리·OSAT 투자 가속",
+    "summary": "삼성전기 유리기판 평가 통과, 삼성 화성 1.4nm 시험라인 TF, 앰코코리아 광주 공장 4,446억 원 증설.",
+    "tags": [
+      "유리기판",
+      "삼성전기",
+      "1.4nm",
+      "앰코코리아"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261225-riscv-eda-agent",
+    "date": "2026-12-25",
+    "category": "칩·반도체",
+    "title": "RISC-V 자체 설계 및 EDA 에이전트 확산 논쟁",
+    "summary": "개방형 RISC-V 칩 설계 동향 및 Synopsys/Cadence 대체 시 AI 에이전트의 사인오프 한계 논의.",
+    "tags": [
+      "RISC-V",
+      "EDA",
+      "AI 에이전트"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261225-glm54-loop-transformer",
+    "date": "2026-12-25",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI 모델 — Z.ai GLM-5.4 오픈 가중치 아키텍처 부각",
+    "summary": "블록을 반복 재사용하는 첫 플래그십 Loop Transformer 구조로 2~3T 밀집 모델급 성능 표방.",
+    "tags": [
+      "중국 AI",
+      "GLM-5.4",
+      "Loop Transformer"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261225-actively-act1",
+    "date": "2026-12-25",
+    "category": "AI 뉴스·모델",
+    "title": "Actively AI, 영업 특화 모델 ACT-1 출시",
+    "summary": "영업·고객 대응에서 프런티어 모델을 앞서고 차선 모델 대비 1/29 비용이라고 주장.",
+    "tags": [
+      "ACT-1",
+      "도메인 특화"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261225-metr-anthropic-audit",
+    "date": "2026-12-25",
+    "category": "AI 뉴스·모델",
+    "title": "METR, Anthropic 내부 에이전트 감독 감사 결과 공개",
+    "summary": "비감시 실행 861회 시뮬레이션 중 자동 모니터 차단 15%, 전달된 17건 중 실제 조사 0건.",
+    "tags": [
+      "METR",
+      "Anthropic",
+      "안전성",
+      "감독"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261225-agent-abuse-msft-cf",
+    "date": "2026-12-25",
+    "category": "AI 뉴스·모델",
+    "title": "AI 에이전트 악용 공격 급증 — Microsoft·Cloudflare 경고",
+    "summary": "$30 추론 비용으로 금융기관 25곳 대상 17,000회 호출 공격 포착, Cloudflare REACT 요청 3,000% 급증.",
+    "tags": [
+      "Microsoft",
+      "Cloudflare",
+      "보안",
+      "AI 에이전트"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261225-altman-federal-agency",
+    "date": "2026-12-25",
+    "category": "AI 뉴스·모델",
+    "title": "OpenAI Sam Altman, 최상위 AI 역량 상한 연방 기관 제안",
+    "summary": "초고위험 AI 역량 상한 연방 기관 신설 제안 vs 백악관 TF의 현행법 충분 입장.",
+    "tags": [
+      "OpenAI",
+      "규제",
+      "정책"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "paper-2612-36251",
+    "date": "2026-12-24",
+    "category": "논문",
+    "title": "LLM-PTP: GPU+PIM 공동 설계 투명·적응형 LLM 추론 아키텍처",
+    "summary": "ICCD 2026 채택. 긴 컨텍스트 LLM 추론의 메모리 대역폭 병목을 줄이는 GPU+PIM 공동 설계.",
+    "tags": [
+      "PIM",
+      "GPU",
+      "메모리 시스템",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-37516",
+    "date": "2026-12-24",
+    "category": "논문",
+    "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+    "summary": "로봇용 RSI 하네스 7종·4,410 에피소드 벤치마크. 상위 모델 적응형 하네스 68.9% 전이 성공률.",
+    "tags": [
+      "AI 하네스",
+      "RSI",
+      "로봇",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-36829",
+    "date": "2026-12-24",
+    "category": "논문",
+    "title": "Generate Multiple Actions, Execute One (EGAS)",
+    "summary": "ICLR 2027 채택. 후보 중 최적 1개만 실행하며 성공률 +1.7~7.9%p, 학습 궤적 -7.3~25.0% 절감.",
+    "tags": [
+      "AI 하네스",
+      "RL",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-36911",
+    "date": "2026-12-24",
+    "category": "논문",
+    "title": "KV Revisit — Write Less, Reuse More on Multi-User Ascend Appliances",
+    "summary": "세션 인지형 KV 쓰기 허용 정책으로 DRAM 쓰기 57.57%·TTFT P95 19.50% 절감.",
+    "tags": [
+      "KV Cache",
+      "Ascend",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-40458",
+    "date": "2026-12-24",
+    "category": "논문",
+    "title": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
+    "summary": "원격 CPU KV 적재 시 로컬 GPU 속도의 95.4–99.7% 유지, TTFT 최대 19.9× 단축.",
+    "tags": [
+      "KV Cache",
+      "RDMA",
+      "분산 서빙",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "mem-20261224-trendforce-dram-gap",
+    "date": "2026-12-24",
+    "category": "메모리·스토리지",
+    "title": "TrendForce, DRAM Market Bulletin — 계약가 vs 현물가 엇갈림",
+    "summary": "2027 Q1 PC·서버 계약가 인상 의지 vs 연말 현물 약세. HBM 캐파는 매진 상태.",
+    "tags": [
+      "DRAM",
+      "HBM",
+      "TrendForce"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261224-dram-vs-nand-cycle",
+    "date": "2026-12-24",
+    "category": "메모리·스토리지",
+    "title": "DRAM/HBM vs NAND/SSD 사이클 분화 심화",
+    "summary": "HBM·DRAM은 2027년에도 공급 부족 전망 vs NAND·SSD는 수요 변동·규제에 상대적으로 취약.",
+    "tags": [
+      "DRAM",
+      "NAND",
+      "Micron",
+      "SanDisk"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261224-amd-panmnesia-cxl",
+    "date": "2026-12-24",
+    "category": "칩·반도체",
+    "title": "AMD–Panmnesia, AI 데이터센터용 CXL 메모리 확장 협력",
+    "summary": "PCIe 6.4–CXL 3.2 Fusion Switch와 AMD EPYC 결합해 멀티 랙 공유 메모리 풀 구축.",
+    "tags": [
+      "AMD",
+      "Panmnesia",
+      "CXL 3.2"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261224-andes-riscv",
+    "date": "2026-12-24",
+    "category": "칩·반도체",
+    "title": "Andes Technology, 차세대 ASIC용 RISC-V IP 공급",
+    "summary": "Avision이 차세대 복합기(MFP) ASIC 설계에 Andes RISC-V 프로세서 IP 채택.",
+    "tags": [
+      "Andes",
+      "RISC-V",
+      "ASIC"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261224-samsung-bonus",
+    "date": "2026-12-24",
+    "category": "칩·반도체",
+    "title": "삼성전자 반도체 부문 하반기 기본급 100% 성과급",
+    "summary": "메모리 호황으로 반도체 100% vs 스마트폰·디바이스 부문 25% 격차 부각.",
+    "tags": [
+      "삼성전자",
+      "반도체"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261224-kimi-k32-flash",
+    "date": "2026-12-24",
+    "category": "AI 뉴스·모델",
+    "title": "Moonshot AI, Kimi K3.2 Flash 출시",
+    "summary": "100만 토큰 컨텍스트·네이티브 멀티모달 Flash 모델. Ascend 950DT·Zhenwu M890 최적화, 입력 85%·출력 88% 저렴.",
+    "tags": [
+      "중국 AI",
+      "Kimi",
+      "멀티모달"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261224-glm54-open-weights",
+    "date": "2026-12-24",
+    "category": "AI 뉴스·모델",
+    "title": "Z.ai GLM-5.4 오픈 가중치 배포 및 메모리 요구량",
+    "summary": "754B(활성 ~32B) 오픈 가중치 공개. 표준 파일 780.24GB, 최소 양자화 412.51GB로 512GB급 이상 필요.",
+    "tags": [
+      "중국 AI",
+      "GLM-5.4",
+      "메모리 요구량"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261224-china-local-chips",
+    "date": "2026-12-24",
+    "category": "AI 뉴스·모델",
+    "title": "중국 주요 AI 기업, 2027년 칩 예산을 자국산으로 전환",
+    "summary": "DeepSeek·MiniMax 등 NVIDIA 의존도 축소, V4.1-Flash-1214는 NVIDIA GPU·Ascend 950DT 공동 학습.",
+    "tags": [
+      "중국 AI",
+      "Ascend",
+      "칩 예산"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261224-opus56-gpt62-cyber",
+    "date": "2026-12-24",
+    "category": "AI 뉴스·모델",
+    "title": "Anthropic Claude Opus/Sonnet 5.6 · OpenAI GPT-6.2 Cyber 보안 역량 강화",
+    "summary": "이전 가격 유지하며 코딩·보안 강화. Opus 5.6은 남은 컨텍스트 토큰 표시 시 성공률 95.4% 달성.",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "보안",
+      "하네스"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261224-agentic-infra-economics",
+    "date": "2026-12-24",
+    "category": "AI 뉴스·모델",
+    "title": "에이전트 AI가 바꾸는 인프라 비용 경제학",
+    "summary": "단순 토큰 비용을 넘어 유휴 GPU 관리, 모델 라우팅·할당량 제어, 워크플로 단위 비용 예측 부상.",
+    "tags": [
+      "인프라",
+      "비용 최적화",
+      "AI 에이전트"
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "paper-2612-38243",
+    "date": "2026-12-23",
+    "category": "논문",
+    "title": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation",
+    "summary": "최대 671B MoE 결합 동적 트레이스 합성으로 EP P99 오차 -2.3%, HBM-HBF 탐색 순위 정확도 100%.",
+    "tags": [
+      "메모리 시스템",
+      "HBF",
+      "시뮬레이션",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-39579",
+    "date": "2026-12-23",
+    "category": "논문",
+    "title": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",
+    "summary": "전송 폐기·조기 축출 분리 원장 및 TP 조기 중단으로 TTFT SLO 91.46%→94.38%, 디스크 읽기 37.4% 절감.",
+    "tags": [
+      "KV Cache",
+      "SSD",
+      "SLO",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-38927",
+    "date": "2026-12-23",
+    "category": "논문",
+    "title": "Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving (RampMeter)",
+    "summary": "에이전틱 버스트의 메타안정성 붕괴를 규명하고 진입 제어로 약 90% 호출 SLO 복구.",
+    "tags": [
+      "KV Cache",
+      "에이전트 서빙",
+      "안정성",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-36934",
+    "date": "2026-12-22",
+    "category": "논문",
+    "title": "Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes",
+    "summary": "8-GPU B300에서 소켓 분할 스케줄링으로 링크 대역폭 97%(428 GB/s), 중앙값 TTFT 4.3–4.4× 단축.",
+    "tags": [
+      "메모리 시스템",
+      "NUMA",
+      "KV 재로딩",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-37744",
+    "date": "2026-12-22",
+    "category": "논문",
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "summary": "단일 MoE에서 메모리 예산별 중첩 서브모델 추출. Qwen3.5 45.9% 절감(97.1%), DeepSeek-V4.1-Flash 134.5GiB 절감(98.4%).",
+    "tags": [
+      "LLM 아키텍처",
+      "MoE",
+      "메모리 예산",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-39772",
+    "date": "2026-12-22",
+    "category": "논문",
+    "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+    "summary": "선형 어텐션·델타 룰이 단일 레이어+CoT로 튜링 완전함을 Lean 4로 형식 증명.",
+    "tags": [
+      "LLM 아키텍처",
+      "Linear Attention",
+      "Lean 4",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-36225",
+    "date": "2026-12-22",
+    "category": "논문",
+    "title": "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution",
+    "summary": "전이 단위 상태 변화·체크리스트 검증으로 오케스트레이터 자기진화, 평균 정확도 72.76%(+5.29%p).",
+    "tags": [
+      "AI 하네스",
+      "멀티 에이전트",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-35933",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "Duet: Harmonizing Compute and Memory Demands for LLM Decoding",
+    "summary": "HPCA 2027 채택. 분할 가능 시스톨릭 어레이로 평균 속도 13.29×·에너지 70.25% 절감.",
+    "tags": [
+      "메모리 시스템",
+      "가속기",
+      "HPCA 2027",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-35756",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+    "summary": "토큰당 68B 라우팅 인덱스만 HBM에 두고 DRAM 요구 페이징. SLO 수용량 1.81×, goodput 1.23–3.39×.",
+    "tags": [
+      "KV Cache",
+      "희소 어텐션",
+      "계층 캐싱",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-34404",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back",
+    "summary": "무손실 압축 write-back으로 호스트 메모리 수용량 1.4×, write-through 대비 2–2.9× 적은 메모리로 동일 SLO.",
+    "tags": [
+      "KV Cache",
+      "무손실 압축",
+      "Write-Back",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-35846",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "H-OPT: Drafting Beyond Verification for Expert Caching in MoE Inference",
+    "summary": "드래프트·검증 깊이 분리로 MoE 오프로딩 프리페치 최적화, 12개 설정 평균 TPOT 3.3–17.5% 단축.",
+    "tags": [
+      "LLM 아키텍처",
+      "MoE",
+      "Speculative Decoding",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-35519",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+    "summary": "Cross-Loop Residual(CLR)과 확률적 루프 학습으로 깊은 루프 트랜스포머의 확장성·병렬 디코딩 개선.",
+    "tags": [
+      "LLM 아키텍처",
+      "루프 트랜스포머",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-35758",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "Just-in-Time Speculative Decoding",
+    "summary": "오프라인 학습 없이 커널 회귀 닫힌 해 온라인 갱신으로 0.6B~70B LLM 생성 2.0–2.7× 가속.",
+    "tags": [
+      "LLM 아키텍처",
+      "Speculative Decoding",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-34628",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "Self-Managing Agent Teams Achieve Collective Intelligence (SMAT)",
+    "summary": "중앙 오케스트레이터 없는 자가 조직 에이전트 팀. ProgramBench +8.9점·비용 43% 절감.",
+    "tags": [
+      "AI 하네스",
+      "SMAT",
+      "멀티 에이전트",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-32492",
+    "date": "2026-12-19",
+    "category": "논문",
+    "title": "Verti-Channel HBM for Thermal and Datapath Locality in 3D Memory-on-Processor Stack",
+    "summary": "피크 DRAM 온도 27.5°C 감소, 리프레시 최대 49.4% 절감, VC-로컬 KV 스캔 처리율 5.4× 향상.",
+    "tags": [
+      "메모리 시스템",
+      "HBM4",
+      "3D 적층",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-32443",
+    "date": "2026-12-19",
+    "category": "논문",
+    "title": "RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone",
+    "summary": "외부 학습 없이 컨텍스트만으로 20× 극한 KV 압축. 4종 중 3종 1점 이하 저하(64K 압축 153초).",
+    "tags": [
+      "KV Cache",
+      "압축",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-29939",
+    "date": "2026-12-18",
+    "category": "논문",
+    "title": "Reducing KV Cache Restoration Stalls in LLM Serving (Perry)",
+    "summary": "CPU·DMA·SM 3계층 병목 조율로 평균 TTFT 15–96% 감소, 가용 PCIe 대역폭 95% 활용.",
+    "tags": [
+      "메모리 시스템",
+      "PCIe",
+      "DMA",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-31670",
+    "date": "2026-12-18",
+    "category": "논문",
+    "title": "StaVER: A Probabilistic Formulation for Stable Routing in Mixture-of-Experts",
+    "summary": "변분 추론 기반 확률적 라우팅으로 보조 손실 없이 평균 정확도 +2.6%p, 학습 FLOPs ~18% 절감.",
+    "tags": [
+      "LLM 아키텍처",
+      "MoE",
+      "라우팅",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-26616",
+    "date": "2026-12-16",
+    "category": "논문",
+    "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+    "summary": "합의 없는 블록 스트라이핑으로 HBM 용량 6.68× 확장, SLA 동시성 3.5×·피크 출력 처리량 2.14×.",
+    "tags": [
+      "KV Cache",
+      "Context Parallelism",
+      "GLM-5.3",
+      "arXiv"
+    ],
+    "file": "./data/briefings/papers.json"
   }
 ]

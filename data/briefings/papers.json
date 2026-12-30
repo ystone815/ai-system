@@ -1,0 +1,694 @@
+[
+  {
+    "id": "paper-2612-44407",
+    "date": "2026-12-30",
+    "category": "논문",
+    "title": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
+    "summary": "하네스와 수정 범위(modification scope)를 함께 진화시켜 Terminal-Bench 2.1 Pass@1 +3.37~4.49%p 향상.",
+    "tags": [
+      "AI 하네스",
+      "Self-Evolution",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 기여</h3><p>기존 하네스 자기진화 기법이 수정 범위를 고정하던 문제를 해결하기 위해, 하네스와 수정 범위를 함께 진화시키는 3단계(원자적 분해 → 독립 프로브 초기 범위 선정 → 편집 피드백·수리 필요도에 따른 컴포넌트 동결/해제) 프레임워크를 제안했습니다.</p>\n<h3>핵심 수치</h3><p>3개 백본 모델에서 Terminal-Bench 2.1 Pass@1을 최강 베이스라인 대비 +3.37~4.49%p 향상시켰고, 추가 적응 없이 out-of-distribution SWE-bench Verified에서도 모든 비교 베이스라인을 앞섰습니다.</p>\n<h3>한계·시사점</h3><p>컴포넌트 자동 동결·해제 기준이 편집 피드백 품질에 의존하지만, RSIBench(2612.41450)와 맞물려 자기개선 하네스의 일반화를 끌어올리는 유력한 설계 패턴입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.44407",
+        "link": "https://arxiv.org/abs/2612.44407"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-44151",
+    "date": "2026-12-30",
+    "category": "논문",
+    "title": "SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory",
+    "summary": "요약 압축 대신 구조화된 포인터 근거 컴파일로 장기 메모리 정확도 개선 및 쿼리 지연 5배+ 단축.",
+    "tags": [
+      "AI 하네스",
+      "에이전트 메모리",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 기여</h3><p>장기 에이전트 궤적 로그를 손실 압축 산문으로 요약할 때의 구조적 누락을 해결하기 위해, 오프라인 3계층 구조·상태차이 저장소와 예산 조건부 내비게이터로 원문 스팬(verbatim span)을 조립하는 포인터 근거 컴파일을 제안했습니다.</p>\n<h3>핵심 수치</h3><p>3개 장기 에이전트 메모리 벤치마크에서 검색·추상화·그래프·요약 컨트롤러 방식을 일관되게 능가하며, 동일 스택 기준 쿼리 지연 시간을 5배 이상 단축했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.44151",
+        "link": "https://arxiv.org/abs/2612.44151"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-44534",
+    "date": "2026-12-30",
+    "category": "논문",
+    "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity",
+    "summary": "도구 사용 에이전트에서 단순 검증기 통과율 상승(+12.6~26.6%p)이 실제 행동 충실도 변화(1.1%p)를 보장하지 않음을 실증.",
+    "tags": [
+      "AI 하네스",
+      "평가",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 기여·수치</h3><p>6,641개 시나리오 쌍(7,776회 시도) 및 480개 신규 기준 쌍(A5) 기반 사전등록 실험 결과, 3종 검증기의 매칭 기준 대비 거리 차이는 +0.8, -2.0, +0.3%p(RMSD)로 동등성 마진(5%p) 내였습니다. 프롬프트 명시 규칙은 통과율을 +12.6~26.6%p 올렸지만 기준과의 거리는 1.1%p만 변했습니다.</p>\n<h3>한계·시사점</h3><p>두 기준 벤치마크 모두 시뮬레이션이며 인간 검증 없는 LLM 기반 의미 검사라는 한계가 있으나, 평가 하네스 구축 시 행동 충실도를 별도 보고해야 함을 시사합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.44534",
+        "link": "https://arxiv.org/abs/2612.44534"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-41450",
+    "date": "2026-12-26",
+    "category": "논문",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "summary": "100개 과제 RSI 하네스 벤치마크. 홀드아웃에서 Claude Opus 5 +8.33%p vs GPT-5.5 과학 -8.33%p.",
+    "tags": [
+      "AI 하네스",
+      "RSI",
+      "벤치마크",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 내용</h3><p>모델 가중치를 고정한 채 에이전트가 작업 궤적만으로 오픈소스 Pi 하네스를 반복 수정하는 재귀적 자기개선(RSI) 하네스 벤치마크(100개 과제, Terminal·환경학습·SWE·과학)입니다. 홀드아웃 과제 기준 Claude Opus 5는 +8.33%p 향상됐으나, GPT-5.5는 전체 +0.55%p에 그치고 과학 도메인 홀드아웃에서는 -8.33%p 하락해 미학습 과제 일반화 평가의 중요성을 입증했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.41450",
+        "link": "https://arxiv.org/abs/2612.41450"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-41283",
+    "date": "2026-12-26",
+    "category": "논문",
+    "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context VLMs",
+    "summary": "ICLR 2027 채택. 시각 Linear Attention + 텍스트 causal softmax 라우팅으로 64K 디코드 3.6배 가속·메모리 3.4배 절감.",
+    "tags": [
+      "VLM",
+      "하이브리드 어텐션",
+      "KV Cache",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 내용</h3><p>시각 쿼리는 상수 상태 Linear Attention으로, 텍스트는 정확한 causal softmax로 라우팅하는 모달리티 인지 하이브리드 어텐션 HLWA를 제안했습니다(전체 어텐션 레이어 25% 유지). 64K 토큰 기준 HyLin-7B는 프리필 2.1배·디코드 3.6배 가속 및 메모리 3.4배 절감을 달성했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.41283",
+        "link": "https://arxiv.org/abs/2612.41283"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-41432",
+    "date": "2026-12-26",
+    "category": "논문",
+    "title": "Looped Weight-Space Programming",
+    "summary": "LLM이 알고리즘 1스텝을 가중치로 직접 작성·루프 실행. Maze-Hard 0% → 100%(20K 모델).",
+    "tags": [
+      "루프 트랜스포머",
+      "Weight-Space",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 내용</h3><p>LLM이 알고리즘 한 스텝을 트랜스포머 블록 가중치로 직접 작성하고 루프로 반복 실행하게 하는 기법입니다. Maze-Hard에서 경사하강법 학습 모델(16배 확장 포함)이 0%인 반면 20K 가중치 작성 모델은 100% 해결했으며, $1~$37 토큰 비용만으로 8개 추가 벤치마크에서 100% 및 100,000×100,000 미로까지 일반화했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.41432",
+        "link": "https://arxiv.org/abs/2612.41432"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-39739",
+    "date": "2026-12-25",
+    "category": "논문",
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "summary": "코드→정책→LLM 계층화 오픈 하네스. OSWorld 59.4%(+13.0%p), 반사 지연 0.001초.",
+    "tags": [
+      "AI 하네스",
+      "반사 트리",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 내용</h3><p>모든 행동 결정을 코드 → 학습된 정책 → 언어 모델 순서로 계층화해, 모델이 지각·실행·검증 코드를 작성하고 반사 트리(reflex tree)가 매 단계 즉각 대응하는 통합 오픈 하네스 플랫폼입니다. OSWorld 59.4%(GUI 정책 단독 대비 +13.0%p), RoboDojo 34개 과제 72.12점(64.58% SR), 마인크래프트 엔더 드래곤 무사망 46분 02초 클리어(반사 지연 0.001초 vs 모델 2.25초)를 기록했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.39739",
+        "link": "https://arxiv.org/abs/2612.39739"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-38500",
+    "date": "2026-12-25",
+    "category": "논문",
+    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+    "summary": "36,000건 텍스트 전용 학습으로 턴 기반 Qwen3-Omni를 실시간 스트리밍 모델로 전환.",
+    "tags": [
+      "스트리밍",
+      "옴니모달",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 내용</h3><p>희소한 스트리밍 영상·음성 데이터 대신 36,000건의 텍스트 전용 대화에서 청크별 멀티모달 스트림을 '상상'하도록 미세조정해 턴 기반 Qwen3-Omni를 실시간 스트리밍 옴니 모델(SOIM)로 전환했습니다. 추론 시에는 원본 오디오·비디오 인코더를 그대로 쓰며 6개 벤치마크 중 5개에서 오픈소스 SOIM 4종을 앞섰습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.38500",
+        "link": "https://arxiv.org/abs/2612.38500"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-36251",
+    "date": "2026-12-24",
+    "category": "논문",
+    "title": "LLM-PTP: GPU+PIM 공동 설계 투명·적응형 LLM 추론 아키텍처",
+    "summary": "ICCD 2026 채택. 긴 컨텍스트 LLM 추론의 메모리 대역폭 병목을 줄이는 GPU+PIM 공동 설계.",
+    "tags": [
+      "PIM",
+      "GPU",
+      "메모리 시스템",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 내용</h3><p>긴 컨텍스트 LLM 추론의 메모리 대역폭 병목을 줄이기 위해 GPU와 Processing-in-Memory(PIM)를 투명하고 적응적으로 결합하는 하드웨어 아키텍처를 제안했습니다(ICCD 2026 채택).</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.36251",
+        "link": "https://arxiv.org/abs/2612.36251"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-37516",
+    "date": "2026-12-24",
+    "category": "논문",
+    "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+    "summary": "로봇용 RSI 하네스 7종·4,410 에피소드 벤치마크. 상위 모델 적응형 하네스 68.9% 전이 성공률.",
+    "tags": [
+      "AI 하네스",
+      "RSI",
+      "로봇",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 내용</h3><p>코드·스킬·메모리 기반 로봇용 에이전트 재귀적 자기개선(RSI) 하네스 7종을 3개 기반 모델·4종 로봇·8개 실내 환경(4,410 에피소드)에서 비교한 하네스 중심 벤치마크입니다. 상위 기반 모델에서는 최선 적응형 하네스가 68.9% 전이 성공률을 기록했으나 약한 모델에서는 정체됐고, 기반 모델과 시간 제약에 따라 최선 하네스가 달라졌습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.37516",
+        "link": "https://arxiv.org/abs/2612.37516"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-36829",
+    "date": "2026-12-24",
+    "category": "논문",
+    "title": "Generate Multiple Actions, Execute One (EGAS)",
+    "summary": "ICLR 2027 채택. 후보 중 최적 1개만 실행하며 성공률 +1.7~7.9%p, 학습 궤적 -7.3~25.0% 절감.",
+    "tags": [
+      "AI 하네스",
+      "RL",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 내용</h3><p>LLM 에이전트 강화학습에서 후보 행동을 전부 실행하지 않고 과거 경험 풀로 성공 확률을 추정해 최적 1개만 실행하며, 미실행 후보와의 쌍대 선호도를 보조 학습 신호로 활용합니다. ALFWorld·WebShop·Sokoban에서 GiGPO 대비 성공률을 1.7~7.9%p 높이면서 학습 궤적은 7.3~25.0% 줄였습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.36829",
+        "link": "https://arxiv.org/abs/2612.36829"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-36911",
+    "date": "2026-12-24",
+    "category": "논문",
+    "title": "KV Revisit — Write Less, Reuse More on Multi-User Ascend Appliances",
+    "summary": "세션 인지형 KV 쓰기 허용 정책으로 DRAM 쓰기 57.57%·TTFT P95 19.50% 절감.",
+    "tags": [
+      "KV Cache",
+      "Ascend",
+      "arXiv"
+    ],
+    "content": "<h3>핵심 내용</h3><p>다중 사용자 에이전트 서버의 고정된 HBM·DRAM 예산에서 캐시 축출로 인한 재연산을 줄이는 세션 인지형 KV 쓰기 허용 정책입니다. 고경합 재현 실험에서 DRAM 쓰기 57.57%·프리필 토큰 17.50%를 절감했고, 실측 P95 기준 TTFT 19.50%·종단 간 지연 18.75%를 단축했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.36911",
+        "link": "https://arxiv.org/abs/2612.36911"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-32492",
+    "date": "2026-12-19",
+    "category": "논문",
+    "title": "Verti-Channel HBM for Thermal and Datapath Locality in 3D Memory-on-Processor Stack",
+    "summary": "피크 DRAM 온도 27.5°C 감소, 리프레시 최대 49.4% 절감, VC-로컬 KV 스캔 처리율 5.4× 향상.",
+    "tags": [
+      "메모리 시스템",
+      "HBM4",
+      "3D 적층",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.32492 | 제출일: 2026-12-19 | Tharunya Yogananda et al. (cs.AR)</p>\n<h3>핵심 기여/방법론</h3><p>각 HBM4 채널을 연산 유닛(CU) 바로 위의 수직 컬럼(VC)으로 배치하는 CU-VC 타일 구조를 제안. 뱅크-TSV 경로를 단축하고 0-hop 데이터 반환, 온도 인지 태스크 배치 및 VC별 적응형 리프레시를 결합.</p>\n<h3>주요 수치·벤치마크</h3><p>중앙집중형 TSV 평면 HBM 대비 피크 DRAM 온도 27.5°C(FLAME-MoE)·22.6°C(Llama-3.1) 감소, 105°C 제한 도달 전 정규화 부하 1.28× 수용. VC별 적응형 리프레시로 리프레시 연산 최대 49.4%·메모리 에너지 9.8% 절감. VC-로컬 KV cache 스캔 처리율 5.4× 향상.</p>\n<h3>시사점 및 한계</h3><p>실제 칩 테이프아웃이 아닌 아키텍처·열 모델링 기반 평가이며 기존 인터포저/TSV 공정과의 제조 난이도 검토가 필요.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.32492",
+        "link": "https://arxiv.org/abs/2612.32492"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-35933",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "Duet: Harmonizing Compute and Memory Demands for LLM Decoding",
+    "summary": "HPCA 2027 채택. 분할 가능 시스톨릭 어레이로 평균 속도 13.29×·에너지 70.25% 절감.",
+    "tags": [
+      "메모리 시스템",
+      "가속기",
+      "HPCA 2027",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.35933 | 제출일: 2026-12-21 (HPCA 2027 채택) | Cong Guo et al. (cs.AR)</p>\n<h3>핵심 기여/방법론</h3><p>행 단위 분할선(fission line)으로 어레이를 쪼개는 Fissionable Systolic Array와 마이크로배치 간 4단계 블록 내 파이프라인을 공동 설계해 compute-bound FC와 memory-bound Attention을 단일 코어에서 동시 중첩.</p>\n<h3>주요 수치·벤치마크</h3><p>4개 LLM 평가에서 일반 시스톨릭 어레이 대비 평균 속도 13.29×·에너지 70.25% 절감, SAGAR 대비 속도 1.73×·에너지 25.99% 절감, 토큰당 평균 지연시간 12.5× 단축.</p>\n<h3>시사점 및 한계</h3><p>전용 가속기 아키텍처 전제여서 범용 GPU에는 직접 적용 불가하며 물리적 라우팅 오버헤드 검증이 필요.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.35933",
+        "link": "https://arxiv.org/abs/2612.35933"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-38243",
+    "date": "2026-12-23",
+    "category": "논문",
+    "title": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation",
+    "summary": "최대 671B MoE 결합 동적 트레이스 합성으로 EP P99 오차 -2.3%, HBM-HBF 탐색 순위 정확도 100%.",
+    "tags": [
+      "메모리 시스템",
+      "HBF",
+      "시뮬레이션",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.38243 | 제출일: 2026-12-23 | Zhuoyuan Yang et al. (cs.AR)</p>\n<h3>핵심 기여/방법론</h3><p>MoE 라우팅·Prefix KV 재사용·희소 어텐션·추측 디코딩 4가지를 결합 조건부 생성 모델(DynAI-Synth)로 합성해 멀티-GPU HBM·HBF 시뮬레이터에 연결.</p>\n<h3>주요 수치·벤치마크</h3><p>최대 671B 프론티어 MoE 4종에서 CPU 기반 최대 318K tok/s 트레이스 합성. 멀티-GPU EP P99 스텝 지연시간 오차를 -44.2%/-11.9%에서 -2.3%로 축소, HBM-HBF DSE 순위 정확도 100% 유지.</p>\n<h3>시사점 및 한계</h3><p>합성 트레이스 정확도가 추출 단계의 캘리브레이션 워크로드 대표성에 의존.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.38243",
+        "link": "https://arxiv.org/abs/2612.38243"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-36934",
+    "date": "2026-12-22",
+    "category": "논문",
+    "title": "Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes",
+    "summary": "8-GPU B300에서 소켓 분할 스케줄링으로 링크 대역폭 97%(428 GB/s), 중앙값 TTFT 4.3–4.4× 단축.",
+    "tags": [
+      "메모리 시스템",
+      "NUMA",
+      "KV 재로딩",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.36934 | 제출일: 2026-12-22 | Achref Rebai, Marco Canini (cs.DC)</p>\n<h3>핵심 기여/방법론</h3><p>8-GPU Blackwell B300 노드의 KV 재로딩 병목이 단일 소켓 호스트 DRAM임을 규명하고, 고정 캐시를 소켓별로 분할해 각 소켓 로컬 링크로 읽으며 재로딩을 백그라운드 오프로드보다 우선 처리.</p>\n<h3>주요 수치·벤치마크</h3><p>8개 링크 대역폭의 97%인 428 GB/s 달성. 중앙값 TTFT 직접 전송 대비 4.3–4.4×, 배치 무시 릴레이 대비 1.48–1.86× 단축. 콜드스타트 TTFT 6.2–6.7× 감소.</p>\n<h3>시사점 및 한계</h3><p>PCIe 중심 노드에서 검증되어 NVLink-C2C 통합 메모리 토폴로지에서는 이득 폭이 달라질 수 있음.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.36934",
+        "link": "https://arxiv.org/abs/2612.36934"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-29939",
+    "date": "2026-12-18",
+    "category": "논문",
+    "title": "Reducing KV Cache Restoration Stalls in LLM Serving (Perry)",
+    "summary": "CPU·DMA·SM 3계층 병목 조율로 평균 TTFT 15–96% 감소, 가용 PCIe 대역폭 95% 활용.",
+    "tags": [
+      "메모리 시스템",
+      "PCIe",
+      "DMA",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.29939 | 제출일: 2026-12-18 | Hyunmok Choi et al. (cs.DC)</p>\n<h3>핵심 기여/방법론</h3><p>지연 민감 모델 입력 전송과 대량 KV 전송을 격리하고, 미세 단편 복사를 대형 DMA 전송으로 묶은 뒤 경량 GPU 로컬 스캐터링으로 분산.</p>\n<h3>주요 수치·벤치마크</h3><p>최신 기법 대비 평균 TTFT 15–96% 감소, 평균 E2E 지연시간 5–92% 감소, 가용 PCIe 대역폭의 95% 활용.</p>\n<h3>시사점 및 한계</h3><p>로컬 GPU 스캐터링 커널의 SM 점유가 극단적 소배치 디코드 지연에 미치는 영향은 추가 확인 필요.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.29939",
+        "link": "https://arxiv.org/abs/2612.29939"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-40458",
+    "date": "2026-12-24",
+    "category": "논문",
+    "title": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
+    "summary": "원격 CPU KV 적재 시 로컬 GPU 속도의 95.4–99.7% 유지, TTFT 최대 19.9× 단축.",
+    "tags": [
+      "KV Cache",
+      "RDMA",
+      "분산 서빙",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.40458 | 제출일: 2026-12-24 | Zhuoran Zhu et al. (cs.DC)</p>\n<h3>핵심 기여/방법론</h3><p>RDMA 단편화 제거, 레이어별 원격 전송·프리필 연산 중첩, GPU 포워드 간섭 최소화 데이터 플레인 및 연산 중첩 윈도우 최소 대역폭 스케줄링 컨트롤 플레인 결합.</p>\n<h3>주요 수치·벤치마크</h3><p>16K–128K 프리픽스에서 원격 CPU KV 적재 시 로컬 GPU 대비 95.4–99.7% 성능 유지. Mooncake·LMCache·FlexKV 대비 TTFT 최대 19.9× 단축, 프리필 중심 처리량 최대 3.13× 향상.</p>\n<h3>시사점 및 한계</h3><p>고속 RDMA 네트워크 환경이 전제.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.40458",
+        "link": "https://arxiv.org/abs/2612.40458"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-39579",
+    "date": "2026-12-23",
+    "category": "논문",
+    "title": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",
+    "summary": "전송 폐기·조기 축출 분리 원장 및 TP 조기 중단으로 TTFT SLO 91.46%→94.38%, 디스크 읽기 37.4% 절감.",
+    "tags": [
+      "KV Cache",
+      "SSD",
+      "SLO",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.39579 | 제출일: 2026-12-23 | Zhuofan Zhao et al. (cs.DC)</p>\n<h3>핵심 기여/방법론</h3><p>Page Lifecycle Ledger로 '느린 전송으로 폐기된 페이지'와 '사용 전 축출된 페이지'를 구분하고, TP 랭크 간 최장 공통 프리픽스만 남기고 읽기를 조기 중단(StreamRelease).</p>\n<h3>주요 수치·벤치마크</h3><p>Llama 3.1 8B + SATA SSD에서 SGLang 기본 write-through 대비 TTFT 목표 달성률 91.46%→94.38%, 디스크 읽기량 37.4% 절감.</p>\n<h3>시사점 및 한계</h3><p>쓰기량과 요청별 최장 토큰 간 지연 P95가 증가하는 트레이드오프 존재.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.39579",
+        "link": "https://arxiv.org/abs/2612.39579"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-38927",
+    "date": "2026-12-23",
+    "category": "논문",
+    "title": "Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving (RampMeter)",
+    "summary": "에이전틱 버스트의 메타안정성 붕괴를 규명하고 진입 제어로 약 90% 호출 SLO 복구.",
+    "tags": [
+      "KV Cache",
+      "에이전트 서빙",
+      "안정성",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.38927 | 제출일: 2026-12-23 | Euijun Chung et al. (cs.DC)</p>\n<h3>핵심 기여/방법론</h3><p>열린 세션의 예상 KV 수요를 추정해 버스트 종료 후에도 지속되는 축출-재계산 메타안정성 붕괴를 막는 RampMeter 제안.</p>\n<h3>주요 수치·벤치마크</h3><p>실제 에이전틱 서빙 트레이스 2종에서 메타안정적 붕괴 방지 및 전체 호출 약 90% SLO 내 복구.</p>\n<h3>시사점 및 한계</h3><p>버스트 시 신규 사용자 대기 지연 증가를 감수해야 하며 수요 추정기 보정 필요.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.38927",
+        "link": "https://arxiv.org/abs/2612.38927"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-35756",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+    "summary": "토큰당 68B 라우팅 인덱스만 HBM에 두고 DRAM 요구 페이징. SLO 수용량 1.81×, goodput 1.23–3.39×.",
+    "tags": [
+      "KV Cache",
+      "희소 어텐션",
+      "계층 캐싱",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.35756 | 제출일: 2026-12-21 | Chao Fei, Panos Kalnis (cs.AI)</p>\n<h3>핵심 기여/방법론</h3><p>파인튜닝 없이 의미·위치 분리 라우터와 배경 토큰 평균 복원을 결합해 HBM에는 68B 인덱스만 유지하고 미스 페이지만 DRAM에서 병렬 인출.</p>\n<h3>주요 수치·벤치마크</h3><p>4× H200에서 27B–109B 모델 5개 벤치마크 Full-KV 정확도 동등. SLO 수용량 1.81×, SGLang-HiCache 대비 goodput 1.23–3.39×(vLLM-Offload 대비 4.4–36.4×).</p>\n<h3>시사점 및 한계</h3><p>극단적 다중 홉 검색(needle-in-a-haystack)에서의 완전 무손실 여부는 추가 검증 여지 있음.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.35756",
+        "link": "https://arxiv.org/abs/2612.35756"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-34404",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back",
+    "summary": "무손실 압축 write-back으로 호스트 메모리 수용량 1.4×, write-through 대비 2–2.9× 적은 메모리로 동일 SLO.",
+    "tags": [
+      "KV Cache",
+      "무손실 압축",
+      "Write-Back",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.34404 | 제출일: 2026-12-21 | Chanyoung Moon et al. (cs.DC)</p>\n<h3>핵심 기여/방법론</h3><p>축출 시 GPU 유휴 시간을 활용해 고정 길이 무손실 코드로 압축·복원하는 write-back 설계.</p>\n<h3>주요 수치·벤치마크</h3><p>호스트 계층 토큰 수용량 1.4× 확대, write-through 대비 2–2.9× 적은 호스트 메모리로 동일 SLO 충족.</p>\n<h3>시사점 및 한계</h3><p>압축률 한계(1.4×) 및 고부하 포화 구간 압축 지연 간섭 점검 필요.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.34404",
+        "link": "https://arxiv.org/abs/2612.34404"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-32443",
+    "date": "2026-12-19",
+    "category": "논문",
+    "title": "RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone",
+    "summary": "외부 학습 없이 컨텍스트만으로 20× 극한 KV 압축. 4종 중 3종 1점 이하 저하(64K 압축 153초).",
+    "tags": [
+      "KV Cache",
+      "압축",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.32443 | 제출일: 2026-12-19 | Yuval Shemla et al. (cs.AI)</p>\n<h3>핵심 기여/방법론</h3><p>2차 어텐션 출력 오차 모델 기반 잠재 표현·크로스 레이어 예산·양자화·레이어 내 최적화 결합.</p>\n<h3>주요 수치·벤치마크</h3><p>Qwen3-4B, Llama-3.1-8B, GLM-4.7-Flash(MLA), GPT-OSS-120B(MoE) 20× 압축 시 3개 모델 1점 이하·1개 모델 2.3점 이하 저하. GPT-OSS-120B 64K 압축 153초.</p>\n<h3>시사점 및 한계</h3><p>장문서 아카이빙·오프라인 컨텍스트 캐싱에 적합.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.32443",
+        "link": "https://arxiv.org/abs/2612.32443"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-26616",
+    "date": "2026-12-16",
+    "category": "논문",
+    "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+    "summary": "합의 없는 블록 스트라이핑으로 HBM 용량 6.68× 확장, SLA 동시성 3.5×·피크 출력 처리량 2.14×.",
+    "tags": [
+      "KV Cache",
+      "Context Parallelism",
+      "GLM-5.3",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.26616 | 제출일: 2026-12-16 | Hao Yin et al. (cs.DC)</p>\n<h3>핵심 기여/방법론</h3><p>블록 스트라이핑(B=16)으로 MLA 잠재 KV·DSA index_k·MTP 드래프트 상태를 통합 샤딩하고 이중 스트림 프리페치로 AllGather 지연을 NVLink 뒤에 은폐.</p>\n<h3>주요 수치·벤치마크</h3><p>GLM-5.3 기준 HBM 용량 6.68×(TP8+CP8), 256K–512K NIAH L1 TTFT 2.28–2.43× 단축, 멀티턴 SLA 동시성 3.5×·피크 처리량 2.14×.</p>\n<h3>시사점 및 한계</h3><p>노드 내 고속 NVLink 전제로 노드 간 CP 확장 시 통신 은폐 한계 가능.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.26616",
+        "link": "https://arxiv.org/abs/2612.26616"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-37744",
+    "date": "2026-12-22",
+    "category": "논문",
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "summary": "단일 MoE에서 메모리 예산별 중첩 서브모델 추출. Qwen3.5 45.9% 절감(97.1%), DeepSeek-V4.1-Flash 134.5GiB 절감(98.4%).",
+    "tags": [
+      "LLM 아키텍처",
+      "MoE",
+      "메모리 예산",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.37744 | 제출일: 2026-12-22 | Chongjun Tu et al. (cs.LG) — 12/24 일일 브리핑·2주 정리 중복 통합본</p>\n<h3>핵심 기여/방법론</h3><p>역방향 전문가 정렬로 온전한 전문가를 제거하고 검증기 보호 공동 증류로 서브모델 패밀리를 학습.</p>\n<h3>주요 수치·벤치마크</h3><p>절반 용량에서 Qwen3.5-35B-A3B BF16 가중치 45.9% 절감(교사 정확도 97.1%), DeepSeek-V4.1-Flash 134.5 GiB(28.8%) 절감(98.4%).</p>\n<h3>시사점 및 한계</h3><p>오프라인 교사 응답과 검증기가 필요한 2단계 적응 비용 수반.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.37744",
+        "link": "https://arxiv.org/abs/2612.37744"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-35846",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "H-OPT: Drafting Beyond Verification for Expert Caching in MoE Inference",
+    "summary": "드래프트·검증 깊이 분리로 MoE 오프로딩 프리페치 최적화, 12개 설정 평균 TPOT 3.3–17.5% 단축.",
+    "tags": [
+      "LLM 아키텍처",
+      "MoE",
+      "Speculative Decoding",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.35846 | 제출일: 2026-12-21 | Omar et al. (cs.DC)</p>\n<h3>핵심 기여/방법론</h3><p>추측 디코딩을 메모리 계층 프리페처로 활용해 미래 전문가 접근 순서를 예측하고 비동기 프리페치를 vLLM에 통합.</p>\n<h3>주요 수치·벤치마크</h3><p>2개 MoE×2개 GPU 12개 설정 모두 평균 TPOT 3.3–17.5% 단축. A40 Qwen3.5 드래프트 2→6토큰 시 TPOT 9.6–13.6% 감소.</p>\n<h3>시사점 및 한계</h3><p>고엔트로피 구간에서는 드래프트 수락률 저하로 프리페치 적중률 하락 가능.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.35846",
+        "link": "https://arxiv.org/abs/2612.35846"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-35519",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+    "summary": "Cross-Loop Residual(CLR)과 확률적 루프 학습으로 깊은 루프 트랜스포머의 확장성·병렬 디코딩 개선.",
+    "tags": [
+      "LLM 아키텍처",
+      "루프 트랜스포머",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.35519 | 제출일: 2026-12-21 | Jingbo Zhou et al. (cs.LG)</p>\n<h3>핵심 기여/방법론</h3><p>루프 간 항등 잔차(CLR), Stochastic Loop Training, ASD 및 SRP 디코딩 결합.</p>\n<h3>주요 수치·벤치마크</h3><p>100B 토큰 사전학습 4.8B(활성 0.46B) MoE에서 루프 깊이 확장 시 단조적 성능 개선 검증.</p>\n<h3>시사점 및 한계</h3><p>프론티어 스케일 검증이 남아 있음.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.35519",
+        "link": "https://arxiv.org/abs/2612.35519"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-35758",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "Just-in-Time Speculative Decoding",
+    "summary": "오프라인 학습 없이 커널 회귀 닫힌 해 온라인 갱신으로 0.6B~70B LLM 생성 2.0–2.7× 가속.",
+    "tags": [
+      "LLM 아키텍처",
+      "Speculative Decoding",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.35758 | 제출일: 2026-12-21 | Ayoub Hammal et al. (cs.CL)</p>\n<h3>핵심 기여/방법론</h3><p>타겟 은닉 상태 위 커널 회귀 드래프트 모델을 매 스텝 닫힌 해로 즉시 업데이트.</p>\n<h3>주요 수치·벤치마크</h3><p>0.6B~70B 7개 LLM에서 생성 속도 2.0×–2.7× 향상.</p>\n<h3>시사점 및 한계</h3><p>매우 짧은 생성이나 도메인 급변 시 수렴 토큰 구간이 제한적일 수 있음.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.35758",
+        "link": "https://arxiv.org/abs/2612.35758"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-31670",
+    "date": "2026-12-18",
+    "category": "논문",
+    "title": "StaVER: A Probabilistic Formulation for Stable Routing in Mixture-of-Experts",
+    "summary": "변분 추론 기반 확률적 라우팅으로 보조 손실 없이 평균 정확도 +2.6%p, 학습 FLOPs ~18% 절감.",
+    "tags": [
+      "LLM 아키텍처",
+      "MoE",
+      "라우팅",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.31670 | 제출일: 2026-12-18 | Dandan Liang et al. (cs.LG)</p>\n<h3>핵심 기여/방법론</h3><p>ELBO 기반 통합 목적 함수로 언어 모델링과 부하 균형을 동시 최적화해 휴리스틱 보조 손실 제거.</p>\n<h3>주요 수치·벤치마크</h3><p>1.8B–6.6B MoE 8개 벤치마크에서 평균 정확도 최대 +2.6%p, 추정 학습 FLOPs 약 18% 절감.</p>\n<h3>시사점 및 한계</h3><p>100B+ 대규모 MoE의 EP 통신 밸런스·결정성 영향 확인 필요.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.31670",
+        "link": "https://arxiv.org/abs/2612.31670"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-39772",
+    "date": "2026-12-22",
+    "category": "논문",
+    "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+    "summary": "선형 어텐션·델타 룰이 단일 레이어+CoT로 튜링 완전함을 Lean 4로 형식 증명.",
+    "tags": [
+      "LLM 아키텍처",
+      "Linear Attention",
+      "Lean 4",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.39772 | 제출일: 2026-12-22 | Shaotong Sun (cs.LG)</p>\n<h3>핵심 기여/방법론</h3><p>카운터 머신·민스키 정리로 Lean 4(표준 공리만 사용)에서 기계 검증 증명.</p>\n<h3>주요 수치·벤치마크</h3><p>t개 토큰 후 필요 정밀도: 바닐라/정규화 선형 어텐션 O(log t) 비트, 델타 룰 O(t) 비트 (39쪽).</p>\n<h3>시사점 및 한계</h3><p>실제 BF16/FP8 등 유한 정밀도 하드웨어에서는 정밀도 요구량이 병목.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.39772",
+        "link": "https://arxiv.org/abs/2612.39772"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-36225",
+    "date": "2026-12-22",
+    "category": "논문",
+    "title": "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution",
+    "summary": "전이 단위 상태 변화·체크리스트 검증으로 오케스트레이터 자기진화, 평균 정확도 72.76%(+5.29%p).",
+    "tags": [
+      "AI 하네스",
+      "멀티 에이전트",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.36225 | 제출일: 2026-12-22 | Mingyu Li et al. (cs.AI)</p>\n<h3>핵심 기여/방법론</h3><p>에이전트 호출 전후 상태 비교와 외부 LLM 체크리스트 검증을 전이별 신용 할당으로 변환.</p>\n<h3>주요 수치·벤치마크</h3><p>MMLU-Pro·GSM-Hard·GPQA Main 평균 정확도 72.76%(최고 경쟁 베이스라인 67.47% 대비 +5.29%p).</p>\n<h3>시사점 및 한계</h3><p>외부 검증기 LLM 호출 비용 및 체크리스트 설계 민감도 존재.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.36225",
+        "link": "https://arxiv.org/abs/2612.36225"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "paper-2612-34628",
+    "date": "2026-12-21",
+    "category": "논문",
+    "title": "Self-Managing Agent Teams Achieve Collective Intelligence (SMAT)",
+    "summary": "중앙 오케스트레이터 없는 자가 조직 에이전트 팀. ProgramBench +8.9점·비용 43% 절감.",
+    "tags": [
+      "AI 하네스",
+      "SMAT",
+      "멀티 에이전트",
+      "arXiv"
+    ],
+    "content": "<h3>메타데이터</h3><p>arXiv:2612.34628 | 제출일: 2026-12-21 | Xinglang Zhang et al. (cs.AI)</p>\n<h3>핵심 기여/방법론</h3><p>모든 팀원이 멤버 합류·일시중지·재개·퇴장과 공유 컨텍스트 큐레이션 권한을 갖는 분산 구조.</p>\n<h3>주요 수치·벤치마크</h3><p>ProgramBench에서 32-에이전트 팀 대비 +8.9점·비용 43% 절감. SMT 솔버 과제에서 최대 147개 활성 에이전트로 SMT-COMP 2026 5개 트랙 우승자 모두 상회.</p>\n<h3>시사점 및 한계</h3><p>다수 동시 에이전트 운영 시 KV cache·컨텍스트 동기화 비용 관리가 관건.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.34628",
+        "link": "https://arxiv.org/abs/2612.34628"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  }
+]

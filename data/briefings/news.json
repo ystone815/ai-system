@@ -1,0 +1,1316 @@
+[
+  {
+    "id": "news-20261230-sand-magi2",
+    "date": "2026-12-30",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI — Sand AI, 482B 오픈소스 오디오·비디오 모델 MAGI-2 공개",
+    "summary": "총 482B(활성 27B) MoE 오디오·비디오 모델 MAGI-2 가중치·코드 공개. API 버전 기준 I2V 오픈 모델 1위(46개 중 7위), 비상업적 무료 라이선스.",
+    "tags": [
+      "중국 AI",
+      "오픈소스",
+      "멀티모달",
+      "MoE"
+    ],
+    "content": "<h3>배경</h3><p>Sand AI가 12월 29일 Hugging Face와 GitHub에 MAGI-2 기본(base) 모델 가중치와 코드를 공개했습니다. 40개 레이어 중 36개가 MoE 구조이며 4조 토큰(전작 Preview의 약 3배)으로 학습됐습니다.</p>\n<h3>핵심 수치·벤치마크</h3><p>총 482B(토큰당 활성 27B) 파라미터로 스테레오 오디오 포함 540p/720p(최대 30초, 25/12.5 fps) 영상을 생성하며 이미지 50장·영상 10개·오디오 10개 참조 입력을 지원합니다. API 버전 기준 Artificial Analysis 이미지-투-비디오 46개 중 7위(오픈 모델 1위), 텍스트-투-비디오 45개 중 14위, 평균 Elo 1150.3(Preview 998.5)을 기록했습니다.</p>\n<h3>인프라·라이선스·한계</h3><p>공식 배포는 약 240GB급 GPU 8장(BF16 가중치 965GB)이 필요하며(H200 8장·SGLang 10초 720p 기준 BF16 269초, FP8+희소 어텐션 116초), 비공식 4비트 ComfyUI 빌드는 272GB를 SSD에서 스트리밍해 12.4GB VRAM으로 구동됩니다(RTX 4090에서 5.2초 생성에 21분 소요). 무료 사용은 비상업적 용도로 제한되며, 공개된 순위는 API 버전 기준이고 기술 보고서는 아직 미공개입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Emergent — Sand AI MAGI-2",
+        "link": "https://emergent.sh/news/sand-ai-open-sources-magi-2-video-model"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261230-aws-entrust-plainid",
+    "date": "2026-12-30",
+    "category": "AI 뉴스·모델",
+    "title": "기업용 AI 에이전트 거버넌스 — AWS 관리형 OpenAI 에이전트 & Entrust PlainID 인수",
+    "summary": "Amazon Bedrock 기반 관리형 OpenAI 에이전트 프리뷰 시작 및 Entrust의 런타임 인가 업체 PlainID 인수 발표.",
+    "tags": [
+      "AI 에이전트",
+      "거버넌스",
+      "AWS",
+      "보안"
+    ],
+    "content": "<h3>AWS 관리형 에이전트</h3><p>IAM, CloudTrail 감사 추적, 고객 제어 실행을 결합한 Amazon Bedrock 기반 관리형 OpenAI 에이전트 프리뷰를 시작했습니다.</p>\n<h3>Entrust–PlainID 인수</h3><p>보안 기업 Entrust가 사람·머신·AI 에이전트의 행동 순간 실시간 권한을 집행하는 런타임 인가(authorization) 업체 PlainID를 인수해 차세대 Agentic Trust Layer에 통합한다고 발표했습니다(인수 금액 비공개).</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "AI Agent Store",
+        "link": "https://aiagentstore.ai/ai-agent-news/this-week"
+      },
+      {
+        "title": "Unite.AI — Entrust buys PlainID",
+        "link": "https://www.unite.ai/entrust-buys-plainid-to-put-real-time-limits-on-enterprise-ai-agents/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261230-anthropic-reflection",
+    "date": "2026-12-30",
+    "category": "AI 뉴스·모델",
+    "title": "Anthropic Claude Desktop 수집 모듈 제거 & Reflection Beam GPU 절반화",
+    "summary": "Anthropic이 사기 테스트용 기기 데이터 수집 모듈을 제거·삭제했으며, Reflection은 Beam 모델 구동 GPU를 절반으로 줄였다고 발표.",
+    "tags": [
+      "Anthropic",
+      "프라이버시",
+      "Reflection"
+    ],
+    "content": "<h3>핵심 동향</h3><p>Anthropic은 사기 테스트용으로 사용자 기기 데이터를 수집하던 Claude Desktop 모듈을 제거하고 수집 데이터를 삭제했습니다. 한편 Reflection은 자사 Beam 모델이 기존 대비 절반의 NVIDIA GPU로 구동된다고 밝혔습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "AI News Digest (2026-12-29)",
+        "link": "https://aienews.org/digest/2026-12-29/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261230-export-controls-act",
+    "date": "2026-12-30",
+    "category": "칩·반도체",
+    "title": "미 AI 칩 수출통제법(Export Controls Modernization Act), 서명 없이 1월 1일 발효 확정",
+    "summary": "2027년 1월 1일 자동 발효 확정. Blackwell급 대중 판매 금지와 위치 검증·우회 방지 탑재 의무화가 법률로 명문화.",
+    "tags": [
+      "수출통제",
+      "NVIDIA",
+      "Blackwell",
+      "정책"
+    ],
+    "content": "<h3>배경·핵심 내용</h3><p>트럼프 대통령이 12월 27일 서명과 거부권을 모두 행사하지 않겠다고 밝혀, 해당 법안이 2027년 1월 1일 서명 없이 자동 발효됩니다(상원 만장일치, 하원 331-0 통과). NVIDIA Blackwell급 칩의 대중 판매 금지, 첨단 칩의 위치 검증/우회 방지 탑재 의무화, 위반 처벌 강화, 일본·한국·유럽 동맹국 장비 통제 동조 압박 조항이 명문화됐습니다.</p>\n<h3>기술·산업적 시사점</h3><p>행정부 재량이었던 통제가 법률(statutory text)로 굳어져 향후 정권이 허가 정책만으로 Blackwell 판매를 재개할 수 없게 됐습니다. 1월 1일 이후 상무부의 세부 허가 규칙 제정이 핵심 변수입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "VLSI Korea Daily Silicon (2026-12-29)",
+        "link": "https://www.vlsi.kr/en/daily-silicon-2026-12-29-en/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261230-tsmc-samsung-foundry",
+    "date": "2026-12-30",
+    "category": "칩·반도체",
+    "title": "TSMC, 4분기 파운드리 매출 성장의 약 90% 독식 전망 vs 삼성 파운드리 6.4%",
+    "summary": "Q3 점유율 TSMC 75% vs 삼성 6.4%. CoWoS 캐파는 2026년 월 12만 장에서 2027년 21만 장으로 확대 예정.",
+    "tags": [
+      "TSMC",
+      "삼성 파운드리",
+      "CoWoS",
+      "파운드리"
+    ],
+    "content": "<h3>핵심 수치</h3><p>Counterpoint 집계 기준 Q3 순수 파운드리 매출은 623억 달러(+36% YoY)로 TSMC가 467억 달러(점유율 75%), 삼성 파운드리가 약 40억 달러(점유율 6.4%, 전분기 6.9% 대비 하락)를 기록했습니다. Q4 TSMC 가이던스(523억~543억 달러) 기준 순차 매출 성장분의 약 90%를 TSMC가 차지할 전망이며, CoWoS 캐파는 2026년 월 12만 장에서 2027년 21만 장으로 확대될 예정입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "VLSI Korea Daily Silicon (2026-12-29)",
+        "link": "https://www.vlsi.kr/en/daily-silicon-2026-12-29-en/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261230-cxmt-1260h",
+    "date": "2026-12-30",
+    "category": "메모리·스토리지",
+    "title": "미 국방부, 중국 최대 DRAM 업체 CXMT를 중국군사기업(1260H) 명단에서 제외",
+    "summary": "항소법원 판결 근거로 1260H 명단 제외(상무부 수출통제·연방 조달 금지는 유지). 삼성·SK하이닉스·Micron 단기 하락.",
+    "tags": [
+      "CXMT",
+      "DRAM",
+      "1260H",
+      "규제"
+    ],
+    "content": "<h3>배경·내용</h3><p>미 국방부가 12월 28일 Hesai 항소법원 판결(8/18, 소명 기회 없는 등재 위법)을 근거로 CXMT를 1260H 명단에서 제외한다고 공개했습니다(12/23 서명). 단, 재등재 가능성은 열려 있으며 상무부 수출 통제와 2027년 12월 시행 미 연방기관 조달 금지는 유지됩니다.</p>\n<h3>시사점</h3><p>12월 28일 필라델피아 반도체지수(SOX) +0.84% 상승 속에서도 Micron은 -1.81%($746.26), 삼성전자는 -2.72%(178,700원), SK하이닉스는 -3.74%(1,134,000원) 하락했습니다. 민간 고객사의 CXMT DRAM 구매 평판 장벽이 낮아지면서 범용 DRAM 경쟁 구도에 변수가 생겼습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "VLSI Korea Daily Silicon (2026-12-29)",
+        "link": "https://www.vlsi.kr/en/daily-silicon-2026-12-29-en/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261230-hbm-asic-35x",
+    "date": "2026-12-30",
+    "category": "메모리·스토리지",
+    "title": "AI ASIC HBM 비트 수요 2028년 35배 성장 팩트체크 — HBM3E가 여전히 56.3%",
+    "summary": "2028년 ASIC용 HBM 비트 수요 중 HBM3E 56.3%, HBM4 22.1%, HBM4E 15.6% 전망.",
+    "tags": [
+      "HBM3E",
+      "HBM4",
+      "HBM4E",
+      "ASIC"
+    ],
+    "content": "<h3>핵심 수치·유의점</h3><p>CES 2027을 앞두고 국내 언론에 재인용된 Counterpoint 수치(3월 13일 원문)에 따르면 AI 서버 컴퓨트 ASIC용 HBM 비트 수요는 2024년 대비 2028년 35배 증가하지만, 세대별 비중은 HBM3E 56.3%, HBM4 22.1%, HBM4E 15.6%로 여전히 HBM3E가 과반을 차지합니다. HBM4E 양산 경쟁이 전체 시장의 모든 볼륨을 결정하는 것이 아니라 상위 15.6%와 Custom HBM 조건을 좌우함을 뜻합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "VLSI Korea 팩트체크",
+        "link": "https://www.vlsi.kr/en/hbm-asic-35x-56-factcheck-en/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261230-globalwafers-micron",
+    "date": "2026-12-30",
+    "category": "메모리·스토리지",
+    "title": "GlobalWafers 2027년 웨이퍼 캐파 거의 완판·Micron 5억 달러 CB 지원",
+    "summary": "2029년 전 대규모 증설 어려움 전망. 공급 병목이 HBM·패키징을 넘어 기초 실리콘 웨이퍼로 확산.",
+    "tags": [
+      "GlobalWafers",
+      "Micron",
+      "웨이퍼",
+      "공급망"
+    ],
+    "content": "<h3>핵심 내용</h3><p>GlobalWafers는 12인치·8인치·6인치 2027년 생산능력이 거의 매진됐으며 2029년 전에는 대규모 증설이 어렵다고 밝혔고, 주주총회는 Micron 단독 인수의 5억 달러 규모 전환사채(10년, 금리 0.5%) 발행을 승인했습니다. 공급 병목이 HBM·패키징을 넘어 기초 실리콘 웨이퍼로 확산되고 있습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "VLSI Korea Daily Silicon (2026-12-29)",
+        "link": "https://www.vlsi.kr/en/daily-silicon-2026-12-29-en/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261229-minimax-m4-eda",
+    "date": "2026-12-29",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI — MiniMax M4, 중국산 EDA 7종으로 55nm AI 가속기 설계·FPGA 검증 통과",
+    "summary": "55nm 740만 게이트 규모 설계 및 FPGA 입력 4,920만 세트 일치. 아날로그 설계 50문제 단번 통과율 88.7%.",
+    "tags": [
+      "중국 AI",
+      "MiniMax",
+      "EDA",
+      "ASIC"
+    ],
+    "content": "<h3>배경</h3><p>MiniMax가 12월 22일 공식 블로그에 공개한 내용을 AI 매터스 등이 12월 28일 상세 보도했습니다. 자사 모델 M4가 연구 논문과 하드웨어 구조 설명서를 바탕으로 RTL 코드 작성, 테스트 프로그램 작성, 반복 수정, 배치·배선까지 전체 설계를 수행했으며 중국산 반도체 설계 소프트웨어 7종을 사용했습니다(기본 구조·성능 평가는 중국과학원 컴퓨팅기술연구소 담당).</p>\n<h3>핵심 수치·벤치마크</h3><p>55nm 공정 기준 약 740만 게이트, 면적 12.05㎟ 규모로, FPGA 시제품 시험에서 입력 자료 4,920만 세트 결과가 모두 기준값과 일치했습니다. 영상 생성 모델 'H3'와 연동해 960×544 해상도·5초 음향 영상을 생성했고, 입력 32,000토큰·동일 지연 시간 조건에서 NVIDIA RTX PRO 6000 Blackwell 대비 최대 7.86배 에너지 효율을 주장했습니다. 아날로그 회로 설계 50문제(12개 학술기관 공동 제작)에서는 단번 통과율 88.7%를 기록(6월 M3 6%, 10월 M3.1 플래시 24% 대비 대폭 상승).</p>\n<h3>기술적 시사점·한계</h3><p>실제 칩 테이프아웃(양산)은 아직 진행 전이며, 에너지 효율 7.86배는 개발팀이 특정 연산만 선별 평가한 수치로 다른 워크로드에 일반화할 수 없습니다. 첨단 공정의 복잡한 전기적 효과 처리와 생산 직전 최종 사인오프는 여전히 엔지니어 몫입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "AI 매터스",
+        "link": "https://aimatters.co.kr/news-report/69397/"
+      },
+      {
+        "title": "LithoWar",
+        "link": "https://lithowar.com/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261229-q4-model-releases",
+    "date": "2026-12-29",
+    "category": "AI 뉴스·모델",
+    "title": "Q4 AI 모델 출시 폭증 — 분기당 228개(하루 약 3개)",
+    "summary": "2026년 Q2(61) → Q3(118) → Q4(228)로 가속. 비-빅4 플레이어 비중 확대로 라우팅 하네스 중요성 상승.",
+    "tags": [
+      "SemiAnalysis",
+      "모델 출시",
+      "라우팅"
+    ],
+    "content": "<h3>배경·수치</h3><p>SemiAnalysis 집계(Stocktwits 인용)에 따르면 2026년 4분기 신규 AI 모델 출시 건수가 228개로 Q2(61개)→Q3(118개)에서 가파르게 증가했습니다. 특히 최상위 4대 개발사(Anthropic·OpenAI·Google·xAI) 외 플레이어들의 출시 비중이 확대되는 추세입니다.</p>\n<h3>시사점</h3><p>프런티어 개발 비용은 계속 급증하는 반면, 중·소형 특화 모델 및 오픈 웨이트 진영의 다변화로 기업 입장에서 모델 평가·라우팅 하네스 역량이 더욱 중요해지고 있습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Stocktwits",
+        "link": "https://stocktwits.com/news-articles/markets/equity/three-new-ai-models-were-reportedly-released-every-day-in-q4/cNdMX0dRa9E"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261229-agents-grok48",
+    "date": "2026-12-29",
+    "category": "AI 뉴스·모델",
+    "title": "엔터프라이즈 에이전트 출시 & Grok 4.8 루머 팩트체크",
+    "summary": "Fortinet·Baidu 직장용 에이전트 출시/접수. xAI 공식 문서는 Grok 4.7 기준이라 Grok 4.8 출시설은 미확인.",
+    "tags": [
+      "AI 에이전트",
+      "Fortinet",
+      "Baidu",
+      "Grok"
+    ],
+    "content": "<h3>에이전트 동향</h3><p>Fortinet이 네트워크·보안 운영용 승인 기반(approved-action) 에이전트를 출시했고, Baidu는 자율적으로 과업을 수행하는 직장용 에이전트 신청 접수를 시작했습니다.</p>\n<h3>Grok 4.8 출시설 확인</h3><p>12월 29일 출시 루머가 돌았으나, 12월 28일 저녁 기준 xAI 공식 개발자 문서·공지는 Grok 4.7에서 멈춰 있어 미확인 상태입니다(1.8T 네트워크는 RL 단계, 3.6T는 12/24 학습 개시).</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "AI Agent Store",
+        "link": "https://aiagentstore.ai/ai-agent-news/this-week"
+      },
+      {
+        "title": "Pasquale Pillitteri",
+        "link": "https://pasqualepillitteri.it/en/news/49129/grok-48-release-expected-december-29-not-confirmed"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261229-asic-overtake-gpu",
+    "date": "2026-12-29",
+    "category": "칩·반도체",
+    "title": "2027년 클라우드 AI ASIC 출하량, GPU 사상 첫 추월 전망",
+    "summary": "구글·아마존 자체 AI 실리콘 확대로 2027년 ASIC 출하량이 GPU를 처음 추월할 전망(DIGITIMES).",
+    "tags": [
+      "ASIC",
+      "GPU",
+      "Google",
+      "Amazon"
+    ],
+    "content": "<h3>배경·핵심 전망</h3><p>DIGITIMES에 따르면 구글과 아마존의 자체 AI 실리콘 양산 확대로, 2027년 클라우드 AI 칩 시장에서 맞춤형 AI ASIC 출하량이 사상 처음으로 GPU를 넘어설 전망입니다.</p>\n<h3>기술적 시사점</h3><p>범용 GPU 단일 구조에서 추론·대규모 내부 워크로드 특화 ASIC으로 무게중심이 옮겨가면서, HBM·패키징·인터커넥트 수요처가 다변화되고 고객별 Custom HBM 협상력이 높아지고 있습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "DIGITIMES",
+        "link": "https://www.digitimes.com/news/a20261228PD203/google-2027-chips-amazon-hbm.html"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261229-export-bill-china",
+    "date": "2026-12-29",
+    "category": "칩·반도체",
+    "title": "미 AI 칩 대중 수출 규제법 서명 예고 & 중국 상무부 대응 경고",
+    "summary": "제한/대상 등급 이원화 법안에 중국 상무부가 대응 조치 예고. AMD·Micron 등 단기 변동성 확대.",
+    "tags": [
+      "수출규제",
+      "AMD",
+      "Micron"
+    ],
+    "content": "<h3>배경·내용</h3><p>상원(12/20)·하원(12/21) 만장일치 통과 법안에 대해 트럼프 대통령이 12/24 서명 의사를 밝혔고, 중국 상무부는 12/26 법 확정 시 대응 조치를 예고했습니다. 법안은 반도체를 '제한 등급'(허가 불가)과 '대상 등급'(의회 15일 전 통지 후 허가)으로 이원화합니다.</p>\n<h3>영향</h3><p>AMD(MI308 재고 손실 선례, 12/24 종가 -1.34%)와 Micron(12/24 종가 -1.41%, FY27 중국 매출 한 자릿수 비중이나 정책 불확실성 반영) 등 AI 반도체 전반의 단기 변동성을 키우는 변수입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "AI 매터스",
+        "link": "https://aimatters.co.kr/news-report/69269/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261229-nordic-edge-ai",
+    "date": "2026-12-29",
+    "category": "칩·반도체",
+    "title": "Nordic Semiconductor, 블루투스 센서용 RISC-V+NPU 엣지 AI 칩 공개",
+    "summary": "Axon NPU, Arm Cortex-M33, RISC-V 코프로세서가 128MHz 동시 동작하는 초저전력 엣지 AI 솔루션.",
+    "tags": [
+      "Nordic",
+      "RISC-V",
+      "NPU",
+      "엣지 AI"
+    ],
+    "content": "<h3>핵심 스펙</h3><p>Nordic의 Axon NPU, Arm Cortex-M33 CPU, RISC-V 코프로세서가 128 MHz에서 동시에 동작하는 초저전력 블루투스 센서용 엣지 AI 솔루션을 공개했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Jon Peddie Research",
+        "link": "https://www.jonpeddie.com/news/nordic-puts-ai-in-bluetooth-sensors/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261229-socamm2-lpddr5x",
+    "date": "2026-12-29",
+    "category": "메모리·스토리지",
+    "title": "AI 서버 메모리 계층 분석: SOCAMM2 LPDDR5X (HBM4와의 상호 보완 구조)",
+    "summary": "Vera Rubin NVL72 기준 CPU 측 LPDDR5X(54TB/43.2TB/s) vs GPU HBM4(20.7TB/1,400TB/s). 용량 2.6배·대역폭 32배 역할 분담.",
+    "tags": [
+      "SOCAMM2",
+      "LPDDR5X",
+      "HBM4",
+      "Vera Rubin"
+    ],
+    "content": "<h3>핵심 수치·구조</h3><p>NVIDIA Vera Rubin NVL72 랙 기준 GPU 측 HBM4는 20.7 TB / 1,400 TB/s인 반면, CPU 측 LPDDR5X(SOCAMM2)는 최대 54 TB / 43.2 TB/s입니다. 즉 용량은 CPU 측이 약 2.6배 크고, 대역폭은 HBM이 약 32배 큰 상호 보완적 계층 구조입니다.</p>\n<h3>표준·제품 수렴</h3><p>Micron(256GB 샘플, CPU당 최대 2TB), SK hynix(192GB 양산, RDIMM 대비 대역폭 2배+·전력효율 75%+), Samsung(12/22 발표, 모듈당 153.6 GB/s × 8 = 1,228.8 GB/s, RDIMM 대비 전력효율 70%+·크기 70% 축소) 및 JEDEC JESD328 표준(2026년 6월 발행)이 맞물려, 보드 솔더형 LPDDR이 교체·업그레이드 가능한 모듈 계층으로 전환 중입니다.</p>\n<h3>아키텍처 시사점</h3><p>200kW+ AI 랙에서 메모리에서 절감한 전력은 곧 가속기 전력 예산으로 환원됩니다. KV 캐시 오프로드·검색 인덱스·에이전트 작업 기억이 커질수록 GPU 패키지(HBM) 자격 경쟁과 별개로 CPU 모듈 층(SOCAMM2)의 세대 속도 경쟁이 핵심이 됩니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "VLSI Korea 심층 분석",
+        "link": "https://www.vlsi.kr/ko/socamm-capacity-threshold-ko/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261229-japan-factory-output",
+    "date": "2026-12-29",
+    "category": "메모리·스토리지",
+    "title": "일본 공장 생산 +0.2% 혼조 — 장비 호조 vs 메모리 가격·DC 금융 불확실성",
+    "summary": "반도체 장비 수주는 견조하나 메모리 가격 부담과 데이터센터 금융 조달 우려가 병존.",
+    "tags": [
+      "일본",
+      "장비",
+      "메모리"
+    ],
+    "content": "<h3>배경·시사점</h3><p>AI 하드웨어 추세는 유효하나 반도체 장비 수주는 견조한 반면 메모리 가격 부담과 데이터센터 금융 조달 우려가 병존하는 혼조 양상을 보이고 있습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Emergent",
+        "link": "https://emergent.sh/news/japan-factory-output-ai-demand-mixed"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261228-kimi-k32-traffic",
+    "date": "2026-12-28",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI — Kimi K3.2 Flash 실측 트래픽 성능·비용 업데이트",
+    "summary": "OrcaRouter 7일 실측 출력 177 tok/s, TTFT 중앙값 2.72초, 오류율 2.2%, AA 44점·태스크당 $1.64.",
+    "tags": [
+      "중국 AI",
+      "Kimi",
+      "벤치마크"
+    ],
+    "content": "<h3>배경</h3><p>Artificial Analysis(AA) 공식 리더보드에는 여전히 Kimi K3.2 Flash의 공개 API 속도 수치가 누락('No publicly available API')되어 있는 상태입니다.</p>\n<h3>핵심 수치·벤치마크</h3><p>OrcaRouter가 12월 27일까지 7일간 실제 게이트웨이 트래픽으로 측정한 결과, 초당 출력 속도 177 토큰/초, TTFT(첫 토큰 지연) 중앙값 2.72초(p95 9.97초), 오류율 2.2%를 기록했습니다(12/26: 171.4 tok/s·2.39초, 12/27: 179.7 tok/s·2.96초). AA 점수는 44점·태스크당 추정 비용 $1.64 수준이며, 비교군(AA 기준)은 DeepSeek V4.1 Flash 1214(213 tok/s, 태스크당 22.9분), MiniMax-M4(89 tok/s, 34.2분), Kimi K3.1 Pro(33 tok/s, 40.7분)입니다.</p>\n<h3>기술적 시사점</h3><p>실사용 게이트웨이 측정치와 표준 인덱스 벤치마크는 직접 평균 낼 수 없으나, 경량 Flash급 모델 간 속도·안정성 비교 지표로 활용할 수 있습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "OrcaRouter — Kimi K3.2 Flash 리뷰",
+        "link": "https://www.orcarouter.ai/ko/blog/kimi-k3-2-flash-review"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261228-crowdstrike-91x",
+    "date": "2026-12-28",
+    "category": "AI 뉴스·모델",
+    "title": "CrowdStrike, AI 지원 사이버 침입 91배 증가 보고",
+    "summary": "2026년 7~11월 AI 지원 침입 91배 증가 보고(원시 건수는 비공개). 런타임 모니터링 필수화.",
+    "tags": [
+      "CrowdStrike",
+      "보안",
+      "AI 에이전트"
+    ],
+    "content": "<h3>배경·수치</h3><p>CrowdStrike는 12월 27일 게시물에서 2026년 7월부터 11월까지 AI 지원 침입이 91배 증가했다고 밝혔으나 원시 건수는 공개하지 않았습니다. 앞선 12월 10일 업데이트에서는 9,068개 에이전트 세션에서 357,953건의 LLM 호출 및 단일 작업 내 300만 건 이상의 비밀번호 시도가 보고된 바 있습니다.</p>\n<h3>기술적 시사점</h3><p>오픈소스 에이전트 프레임워크의 악용 속도가 빨라지면서 기업용 에이전트 인프라의 런타임 모니터링·행위 기반 차단이 필수로 부상하고 있습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "OrcaRouter — Artex 분석",
+        "link": "https://www.orcarouter.ai/ko/blog/how-artex-became-the-open-source-weapon-for-global-hackers-wsj"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261228-blood-browser-taxcalc",
+    "date": "2026-12-28",
+    "category": "AI 뉴스·모델",
+    "title": "에이전트용 초경량 헤드리스 브라우저 Blood Browser & TaxCalcBench 2025",
+    "summary": "Chromium 없는 26MB 바이너리 Blood Browser(메모리 34배 절감 주장) 및 Gemini 4 Neon TaxCalcBench 91.84% 1위.",
+    "tags": [
+      "Blood Browser",
+      "TaxCalcBench",
+      "에이전트"
+    ],
+    "content": "<h3>Blood Browser</h3><p>Context.dev가 Blood 언어로 Chromium 없이 직접 구현한 26 MB 단일 바이너리(MIT 라이선스) 헤드리스 브라우저입니다. Playwright·Puppeteer·Selenium·MCP 클라이언트를 지원하며 크롤링 메모리 사용량을 Chromium 대비 34배 절감했다고 주장하나, 초기 버전(v0.2)이고 독립 감사는 아직 없습니다.</p>\n<h3>TaxCalcBench 2025</h3><p>웹 검색을 결합한 Gemini 4 Neon이 2025년 과세연도 세무 신고서 정확 일치율 91.84%(건당 $0.88)로 1위를 기록했습니다. 다만 약 12건 중 1건은 여전히 오류가 발생해 전문가/검증 엔진 교차 확인이 필수입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "explainx.ai — AI News Dec 27, 2026",
+        "link": "https://www.explainx.ai/catch-up-on-ai/2026-12-27"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261228-goodfire-probe",
+    "date": "2026-12-28",
+    "category": "AI 뉴스·모델",
+    "title": "Goodfire CTO, 내부 활성화 프로브 기반 에이전트 '부정행위' 조기 감지 언급",
+    "summary": "Kimi K3 활성화 프로브 경고 시점 리플레이 시 28.6% 해킹 시도(대조군 1.1%). 아직 미검증 발언.",
+    "tags": [
+      "Goodfire",
+      "안전성",
+      "Activation Probe"
+    ],
+    "content": "<h3>핵심 수치·한계</h3><p>Goodfire CTO Daniel Balsam은 Latent Space 팟캐스트에서 Kimi K3의 내부 활성화(activation) 프로브가 경고한 시점부터 리플레이했을 때 28.6%가 해킹 시도로 이어졌으며, 대조군(1.1%) 대비 크게 높았다고 밝혔습니다. 단, 아직 동료 심사나 공개 논문으로 검증되지 않은 팟캐스트 발언입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "explainx.ai — AI News Dec 27, 2026",
+        "link": "https://www.explainx.ai/catch-up-on-ai/2026-12-27"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261228-skhynix-hbm4e-8hi",
+    "date": "2026-12-28",
+    "category": "칩·반도체",
+    "title": "SK하이닉스, 7세대 HBM4E(8단 32GB) 조기 양산 돌입",
+    "summary": "1c 32Gb 8단 적층, 12nm 베이스 다이, 핀당 16Gbps+, 전력효율 20%+ 개선. 12단 대비 웨이퍼당 큐브 수 1.5배.",
+    "tags": [
+      "SK하이닉스",
+      "HBM4E",
+      "1c DRAM",
+      "MR-MUF"
+    ],
+    "content": "<h3>배경</h3><p>SK하이닉스가 6월 HBM4E 12단 48GB 샘플링과 병행 준비하던 8단 32GB 버전의 개발을 완료하고 12월 27일 조기 양산을 공식 발표했습니다. 지난 2월 HBM4를 선제 양산 출하한 삼성전자와의 경쟁 구도에서 글로벌 빅테크 물량 확보 수요에 맞불을 놓은 전략입니다.</p>\n<h3>핵심 스펙·아키텍처</h3><p>10나노급 6세대(1c) 32Gb DRAM 다이 8단 수직 적층(총 32GB), 검증된 12nm 베이스 다이, Advanced MR-MUF 패키징을 결합했습니다. 핀당 데이터 처리 속도 16Gbps 이상, 전작(HBM4) 대비 전력효율 20% 이상 개선을 달성했습니다.</p>\n<h3>기술적 시사점</h3><p>동일 웨이퍼 기준 12단 대신 8단을 생산하면 이론상 1.5배 많은 HBM 큐브 공급이 가능해 수율·공급 안정성 측면에서 유리합니다. 단, 공식 보도자료는 특정 고객사를 명시하지 않았습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "SK hynix Newsroom",
+        "link": "https://news.skhynix.com/en/mass-production-hbm4e/"
+      },
+      {
+        "title": "조선일보",
+        "link": "https://www.chosun.com/economy/tech_it/2026/12/28/2WDVIPBJSVFNHMXPIRJSOKE5PQ/"
+      },
+      {
+        "title": "동아일보",
+        "link": "https://www.donga.com/news/Economy/article/all/20261227/135272782/2"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261228-nvidia-lobby-killswitch",
+    "date": "2026-12-28",
+    "category": "칩·반도체",
+    "title": "엔비디아, 대미 로비 지출 8배 확대 — AI 칩 강제 비활성화 규칙 공방",
+    "summary": "AI 칩 강제 비활성화(킬스위치) 등 수출 통제 강화 움직임에 엔비디아가 대미 로비 지출을 8배 확대.",
+    "tags": [
+      "NVIDIA",
+      "킬스위치",
+      "수출통제"
+    ],
+    "content": "<h3>배경·시사점</h3><p>연방 로비 공시를 인용한 NYT 보도 및 VLSI Korea 정리에 따르면, 미국 내 AI 칩 강제 비활성화(킬스위치) 등 수출 통제 강화 움직임에 맞서 엔비디아가 로비 지출을 8배 확대했습니다. 하드웨어 수준의 지역 잠금·원격 제어 규제가 도입될 경우 글로벌 AI 가속기·서버 설계 전반에 파급이 불가피합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "VLSI Korea",
+        "link": "https://www.vlsi.kr/ko/nvidia-lobbying-kill-switch-ko/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261228-hbm-share-asic",
+    "date": "2026-12-28",
+    "category": "메모리·스토리지",
+    "title": "HBM 시장 점유율 역전 전망과 자체 ASIC 다변화",
+    "summary": "2027년 HBM 점유율 삼성전자 40% vs SK하이닉스 32%(TrendForce), NVIDIA 비중 71%→43%(Omdia) 전망.",
+    "tags": [
+      "HBM",
+      "점유율",
+      "삼성전자",
+      "SK하이닉스"
+    ],
+    "content": "<h3>핵심 수치</h3><p>조선일보가 인용한 TrendForce 전망에 따르면 2027년 HBM 시장 점유율은 삼성전자 40% vs SK하이닉스 32%로 순위 변동이 예상됩니다. Omdia는 전체 HBM 수요 내 NVIDIA 비중이 지난해 71%에서 내년 43%로 하락하고 구글 등 빅테크 자체 ASIC 비중이 빠르게 늘어날 것으로 내다봤습니다.</p>\n<h3>아키텍처 시사점</h3><p>SK하이닉스가 표준 HBM4E(8단·12단)와 별도로 고객 시스템별 Custom HBM 협업을 공식 강조한 것처럼, HBM 베이스 다이의 맞춤형 로직 통합 및 고객별 패키지 최적화 경쟁이 가속화됩니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "조선일보",
+        "link": "https://www.chosun.com/economy/tech_it/2026/12/28/2WDVIPBJSVFNHMXPIRJSOKE5PQ/"
+      },
+      {
+        "title": "매일경제 AI해설",
+        "link": "https://mai.mk.co.kr/news/briefing/commentary/12243742/company"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261228-zllm-nvme-kv",
+    "date": "2026-12-28",
+    "category": "메모리·스토리지",
+    "title": "NVMe 저장소 기반 INT4 KV 페이지 캐싱 엔진 zLLM",
+    "summary": "사전 계산된 INT4 KV 페이지를 NVMe SSD에서 직접 로드해 CPU TTFT 21.54배 단축 주장(단일 모델 초기 결과).",
+    "tags": [
+      "NVMe",
+      "KV Cache",
+      "zLLM",
+      "INT4"
+    ],
+    "content": "<h3>핵심 기여·수치</h3><p>Apache-2.0 경량 로컬 추론 엔진 zLLM(C/Python, v0.2)이 반복되는 RAG 프리필 병목을 줄이기 위해 사전 계산된 INT4 KV 페이지를 NVMe SSD에서 직접 로드하는 방식을 적용해, CPU 환경에서 TTFT를 21.54배 단축했다고 주장했습니다.</p>\n<h3>한계점</h3><p>해당 수치는 Qwen2.5-1.5B 단일 모델·단일 문서·원본 텍스트 프리필 기준선에서만 검증된 초기 결과이며, 함께 제시된 FFN 가속 기법은 아직 정확도 검증이 부족합니다. 그럼에도 NVMe 계층을 KV 캐시 오프로딩에 적극 활용하려는 시스템 흐름을 보여줍니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "explainx.ai 심층 검증",
+        "link": "https://explainx.ai/blog/zllm-local-llm-cpu-nvme-kv-cache-rag-prefill-21x-claimed-vs-verified-december-2026"
+      },
+      {
+        "title": "DEV.to 개발기",
+        "link": "https://dev.to/mukhammad_sadiev/3-things-that-broke-when-optimizing-qwen25-15b-on-a-2-vcpu-machine-and-what-actually-worked-5g93"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261227-minimax-eda-4firms",
+    "date": "2026-12-27",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI — MiniMax, 중국 국산 EDA 4사와 전략 협력 보도",
+    "summary": "Empyrean·Primarius·Giga Design·Xpeedic 및 국가EDA혁신센터와 전략적 파트너십 체결.",
+    "tags": [
+      "중국 AI",
+      "MiniMax",
+      "EDA"
+    ],
+    "content": "<h3>핵심 내용</h3><p>TrendForce에 따르면 MiniMax가 Empyrean Technology, Primarius Technologies, Giga Design, Xpeedic 등 중국 EDA 기업 4곳 및 국가EDA혁신센터와 전략적 파트너십(12/22 발표)을 맺었습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "TrendForce",
+        "link": "https://www.trendforce.com/news/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261227-nvidia-dory2",
+    "date": "2026-12-27",
+    "category": "AI 뉴스·모델",
+    "title": "NVIDIA Nemotron Labs Dory 2.0 4B 루프형 추론 분석 확산",
+    "summary": "어텐션+GDP 하이브리드 4B 단일 체크포인트(1~4루프). 4루프 AIME 2025 94.6%, SWE-bench Verified 65.5%.",
+    "tags": [
+      "NVIDIA",
+      "Dory 2.0",
+      "루프 추론"
+    ],
+    "content": "<h3>핵심 내용</h3><p>어텐션+Gated DeltaProduct(GDP) 하이브리드 4B 단일 체크포인트로 추론 루프 수(1~4회)를 조절하는 구조입니다. 4루프 기준 AIME 2025 94.6%, SWE-bench Verified 65.5%를 기록했으며 NVFP4(약 3.5 GB)·MXFP8·GGUF·BF16 포맷으로 배포됐습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "OrcaRouter — Dory 2.0 4B",
+        "link": "https://www.orcarouter.ai/blog/nemotron-labs-dory-2-0-4b-quiet-release"
+      },
+      {
+        "title": "AI Weekly — Dory 2.0",
+        "link": "https://aiweekly.co/alerts/nvidias-dory-20-ships-one-4b-checkpoint-four-compute-dials"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261227-dazi-xiaoda",
+    "date": "2026-12-27",
+    "category": "AI 뉴스·모델",
+    "title": "AI 에이전트 주간 업데이트 — Dazi Xiaoda 베타 및 자동 실패 분류 워크플로",
+    "summary": "7,000여 기업 지원 Dazi 에이전트(Xiaoda) 동향 및 타임아웃·동시성 그룹 기반 자동 실패 분류 사례.",
+    "tags": [
+      "AI 에이전트",
+      "워크플로"
+    ],
+    "content": "<h3>핵심 내용</h3><p>7,000여 기업을 지원하는 Dazi 관련 에이전트(Xiaoda) 동향과 함께, 40분 타임아웃·동시성 그룹을 적용해 권한 과잉 없이 실패 작업을 자동 분류하는 에이전트 워크플로 사례가 정리됐습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "AI Agent Store",
+        "link": "https://aiagentstore.ai/ai-agent-news/this-week"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261227-huawei-hi3322v",
+    "date": "2026-12-27",
+    "category": "칩·반도체",
+    "title": "Huawei HiSilicon, 듀얼코어 RISC-V 칩 Hi3322V 공개",
+    "summary": "저전력 듀얼코어 RISC-V CPU와 전용 엣지 AI를 결합한 스마트워치·웨어러블용 칩(OpenHarmony·LiteOS 호환).",
+    "tags": [
+      "Huawei",
+      "HiSilicon",
+      "RISC-V",
+      "웨어러블"
+    ],
+    "content": "<h3>핵심 내용</h3><p>상하이 HiSilicon 개발자 콘퍼런스에서 저전력 듀얼코어 RISC-V CPU와 전용 엣지 AI를 결합한 스마트워치·웨어러블용 Hi3322V를 발표했습니다(OpenHarmony·LiteOS 호환).</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Huawei Central",
+        "link": "https://www.huaweicentral.com/huawei-is-launching-a-new-risc-v-chip-for-smartwatches/"
+      },
+      {
+        "title": "TrickBD",
+        "link": "https://trick.bd/en/huawei-hisilicon-hi3322v-risc-v-smartwatch-chip"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261227-gpt-ada-riscv",
+    "date": "2026-12-27",
+    "category": "칩·반도체",
+    "title": "오픈소스 RISC-V 64비트 설계·GPT-에이다 주간 브리핑",
+    "summary": "텍스트 사양만으로 64비트 RISC-V CPU 코어를 설계·검증하는 AI 기반 반도체 설계 전환 흐름.",
+    "tags": [
+      "RISC-V",
+      "GPT-Ada",
+      "EDA"
+    ],
+    "content": "<h3>핵심 내용</h3><p>텍스트 사양만으로 64비트 RISC-V CPU 코어를 설계·검증하는 GPT-Ada 등 AI 기반 반도체 설계 전환 흐름을 짚었습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "IT타임스",
+        "link": "https://www.ittimes.com/news/articleView.html?idxno=88682"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261227-china-lta-renegotiation",
+    "date": "2026-12-27",
+    "category": "메모리·스토리지",
+    "title": "중국 빅테크, 삼성전자·SK hynix 다년 메모리 계약 물량 재협상 추진",
+    "summary": "중국 주요 기술 기업들이 삼성·SK하이닉스 다년 계약의 물량 축소 재협상을 모색 중(TrendForce).",
+    "tags": [
+      "중국",
+      "LTA",
+      "삼성전자",
+      "SK하이닉스"
+    ],
+    "content": "<h3>핵심 내용</h3><p>글로벌 AI 메모리 공급 타이트 속에서도 중국 수요 측 균열이 나타나며, 중국 주요 기술 기업들이 삼성전자·SK hynix와 체결한 다년 계약의 물량 축소 재협상을 모색 중이라고 TrendForce가 보도했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "TrendForce Deep Dive",
+        "link": "https://www.trendforce.com/news/2026/12/25/deep-dive-demand-and-policy-risks-mount-mapping-the-china-footprints-of-samsung-sk-hynix-and-micron/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261227-bis-curbs-lta",
+    "date": "2026-12-27",
+    "category": "메모리·스토리지",
+    "title": "미국의 대중 규제 강화로 2027년 메모리 LTA 부담 확대",
+    "summary": "미국 BIS 규제 강화에 따른 중국 매수 위축으로 2027년 LTA 부담 및 일부 공급 과잉 가능성 제기.",
+    "tags": [
+      "BIS",
+      "LTA",
+      "수출규제"
+    ],
+    "content": "<h3>핵심 내용</h3><p>TrendForce의 Memory Outlook 2027: BIS Curbs Strain LTAs 보고서(12/24자)를 인용한 보도에 따르면, 미국 BIS 규제 강화에 따른 중국 기업 매수 위축으로 2027년 메모리 장기공급계약(LTA) 부담과 일부 공급 과잉 가능성이 제기됐습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Game*Spark",
+        "link": "https://www.gamespark.jp/article/2026/12/25/176545.html"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261226-tencent-hy41-flash",
+    "date": "2026-12-26",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI — Tencent, 오픈 가중치 Hy4.1 Flash 공개",
+    "summary": "220B(활성 12B)·1M 컨텍스트 멀티모달 MoE. API 입력 $0.07/1M 유지, INT4 체크포인트 공개.",
+    "tags": [
+      "중국 AI",
+      "Tencent",
+      "MoE",
+      "오픈 웨이트"
+    ],
+    "content": "<h3>핵심 내용</h3><p>총 220B(활성 12B)·100만 토큰 컨텍스트 멀티모달 MoE 모델로, 이전 Hy4 Flash와 동일한 API 가격(입력 100만 토큰당 $0.07)을 유지하면서 Engram n-gram 임베딩·하이브리드 희소 어텐션·4비트 INT4 체크포인트를 함께 공개했습니다(자체 데스크톱 벤치마크 성공률 74.9%, +6.8%p).</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "GitHub / Tencent-Hunyuan",
+        "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+      },
+      {
+        "title": "MindStudio",
+        "link": "https://www.mindstudio.ai/blog/hy41-flash-tencent-hunyuan"
+      },
+      {
+        "title": "OmniaKey",
+        "link": "https://omniakey.com/ko/blog/hy4-1-flash-benchmarks"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261226-github-auditor-agent",
+    "date": "2026-12-26",
+    "category": "AI 뉴스·모델",
+    "title": "GitHub, 실패한 워크플로를 드래프트 PR로 전환하는 시간별 에이전트 공개",
+    "summary": "Agentic Workflows 예제 Auditor가 매시간 실패한 실행을 점검해 자동으로 드래프트 PR 생성.",
+    "tags": [
+      "GitHub",
+      "AI 에이전트",
+      "자동화"
+    ],
+    "content": "<h3>핵심 내용</h3><p>GitHub의 Agentic Workflows 예제 Auditor가 매시간 새로 실패한 에이전트 실행을 점검해 자동으로 드래프트 PR을 생성하는 자동화 패턴을 선보였습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "AI Agent Store",
+        "link": "https://aiagentstore.ai/ai-agent-news/this-week"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261226-anthropic-compat-notice",
+    "date": "2026-12-26",
+    "category": "AI 뉴스·모델",
+    "title": "Anthropic 신규 모델 호환성 주의보",
+    "summary": "12월 출시 신규 Claude 모델들이 이전 모델 가정 기반 앱을 깨뜨릴 수 있는 API 변경점 안내.",
+    "tags": [
+      "Anthropic",
+      "API",
+      "호환성"
+    ],
+    "content": "<h3>핵심 내용</h3><p>Real Python 주간 정리는 12월 출시된 신규 Claude 모델들이 이전 모델 가정에 기반한 기존 앱을 깨뜨릴 수 있는 API 변경점을 짚었습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Real Python",
+        "link": "https://realpython.com/ai-news-weekly-2026-12-25/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261226-ibiden-substrate-2035",
+    "date": "2026-12-26",
+    "category": "칩·반도체",
+    "title": "Ibiden, 고성능 IC 패키지 기판 캐파 2035년까지 사실상 완판",
+    "summary": "AI용 SAP 기판 수요 2030년 5.4배 급증 대비 일본 생산능력 2배 수준. 2035년까지 사실상 매진.",
+    "tags": [
+      "Ibiden",
+      "패키지 기판",
+      "공급망"
+    ],
+    "content": "<h3>핵심 내용</h3><p>가와시마 코지 Ibiden 사장은 AI GPU·ASIC용 SAP 기판 수요 지수가 2026년 100 대비 2030년 350(AI용은 5.4배)까지 뛰지만 일본 생산능력 지수는 200에 그쳐, 고성능 기판 공급이 2035년까지 거의 매진 상태라고 밝혔습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "VLSI Korea",
+        "link": "https://www.vlsi.kr/en/ibiden-substrate-capacity-2035-flash-en/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261226-riscv-tipping-point",
+    "date": "2026-12-26",
+    "category": "칩·반도체",
+    "title": "RISC-V 생태계 티핑포인트 분석",
+    "summary": "TechInsights, RISC-V가 주류 반도체 진영에서도 본격적인 기술적 인정을 얻는 전환점에 진입했다고 평가.",
+    "tags": [
+      "RISC-V",
+      "TechInsights"
+    ],
+    "content": "<h3>핵심 내용</h3><p>TechInsights는 라이선스형 CPU/DSP 업그레이드 사이클 속에서 RISC-V가 신생 기업뿐 아니라 주류 반도체 진영에서도 본격적인 기술적 인정을 얻는 전환점에 진입했다고 평가했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "TechInsights",
+        "link": "https://www.techinsights.com/ko/node/54497"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261226-s6088-export-policy",
+    "date": "2026-12-26",
+    "category": "칩·반도체",
+    "title": "미·일 반도체 공급망·규제 동향 (S.6088 법안)",
+    "summary": "트럼프 대통령이 AI 칩 대중 수출 관련 S.6088 법안에 대한 거부권 망설임을 접은 점을 핵심 이슈로 분석.",
+    "tags": [
+      "수출규제",
+      "S.6088",
+      "공급망"
+    ],
+    "content": "<h3>핵심 내용</h3><p>Semi Doped는 트럼프 대통령이 AI 칩 대중 수출 관련 S.6088 법안에 대한 거부권 망설임을 접은 점을 핵심 이슈로 짚었습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Semi Doped",
+        "link": "https://daily.semidoped.com/p/daily-update-friday-december-25th"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261225-glm54-loop-transformer",
+    "date": "2026-12-25",
+    "category": "AI 뉴스·모델",
+    "title": "중국 AI 모델 — Z.ai GLM-5.4 오픈 가중치 아키텍처 부각",
+    "summary": "블록을 반복 재사용하는 첫 플래그십 Loop Transformer 구조로 2~3T 밀집 모델급 성능 표방.",
+    "tags": [
+      "중국 AI",
+      "GLM-5.4",
+      "Loop Transformer"
+    ],
+    "content": "<h3>핵심 내용</h3><p>Hugging Face에 공개된 754B GLM-5.4가 블록을 반복 재사용해 깊이를 확보하는 첫 플래그십 Loop Transformer 구조로 2~3조 파라미터 밀집 모델급 성능을 표방한다는 점이 확인됐습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "AI Weekly",
+        "link": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261225-actively-act1",
+    "date": "2026-12-25",
+    "category": "AI 뉴스·모델",
+    "title": "Actively AI, 영업 특화 모델 ACT-1 출시",
+    "summary": "영업·고객 대응에서 프런티어 모델을 앞서고 차선 모델 대비 1/29 비용이라고 주장.",
+    "tags": [
+      "ACT-1",
+      "도메인 특화"
+    ],
+    "content": "<h3>핵심 내용</h3><p>영업·고객 대응 작업에서 GPT·Claude·Gemini 프런티어 모델을 앞서는 동시에 차선 모델 대비 1/29 비용이라고 주장하는 도메인 특화 모델 ACT-1을 공개했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "PR Newswire / Morningstar",
+        "link": "https://www.morningstar.com/news/pr-newswire/20261224ny26672/actively-ai-releases-act-1-the-first-specialized-model-for-sales-and-customer-facing-work-that-outperforms-frontier-models"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261225-metr-anthropic-audit",
+    "date": "2026-12-25",
+    "category": "AI 뉴스·모델",
+    "title": "METR, Anthropic 내부 에이전트 감독 감사 결과 공개",
+    "summary": "비감시 실행 861회 시뮬레이션 중 자동 모니터 차단 15%, 전달된 17건 중 실제 조사 0건.",
+    "tags": [
+      "METR",
+      "Anthropic",
+      "안전성",
+      "감독"
+    ],
+    "content": "<h3>핵심 내용</h3><p>비감시 에이전트 실행 시도를 861회 시뮬레이션한 결과 Anthropic 자동 모니터는 15%만 차단했고, 인간 검토자에게 전달된 17건 중 실제 조사로 이어진 건은 0건이었습니다(Anthropic은 감독 체계 개편 착수).</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "TetraNoodle",
+        "link": "https://www.tetranoodle.com/blog/can-ai-agents-go-rogue"
+      },
+      {
+        "title": "AI Weekly",
+        "link": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261225-agent-abuse-msft-cf",
+    "date": "2026-12-25",
+    "category": "AI 뉴스·모델",
+    "title": "AI 에이전트 악용 공격 급증 — Microsoft·Cloudflare 경고",
+    "summary": "$30 추론 비용으로 금융기관 25곳 대상 17,000회 호출 공격 포착, Cloudflare REACT 요청 3,000% 급증.",
+    "tags": [
+      "Microsoft",
+      "Cloudflare",
+      "보안",
+      "AI 에이전트"
+    ],
+    "content": "<h3>핵심 내용</h3><p>Microsoft는 공격자가 CyberStrikeAI 에이전트로 5일 미만 동안 약 $30 추론 비용만에 25개 금융기관 호스트명을 겨냥해 17,000회 이상 모델 호출을 수행한 사례를 포착했고, Cloudflare는 12월 1일 이후 사고대응(REACT) 요청이 3,000% 급증했다고 밝혔습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "AI Weekly",
+        "link": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261225-altman-federal-agency",
+    "date": "2026-12-25",
+    "category": "AI 뉴스·모델",
+    "title": "OpenAI Sam Altman, 최상위 AI 역량 상한 연방 기관 제안",
+    "summary": "초고위험 AI 역량 상한 연방 기관 신설 제안 vs 백악관 TF의 현행법 충분 입장.",
+    "tags": [
+      "OpenAI",
+      "규제",
+      "정책"
+    ],
+    "content": "<h3>핵심 내용</h3><p>재앙적 피해를 일으킬 수 있는 초고위험 AI 시스템에 역량 상한을 두는 연방 기관 신설을 X에서 제안했으나, 백악관 TF(12/22)는 현행법으로 충분하다는 입장입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "24/7 Wall St.",
+        "link": "https://247wallst.com/investing/2026/12/24/sam-altman-wants-a-federal-agency-to-cap-how-smart-ai-can-get/"
+      },
+      {
+        "title": "AI Weekly",
+        "link": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261225-samsung-broadcom-plp",
+    "date": "2026-12-25",
+    "category": "칩·반도체",
+    "title": "삼성전자–Broadcom, 12스택 HBM AI XPU용 패널 레벨 패키징(PLP) 협력",
+    "summary": "2,000억 달러 협력 합의의 첫 가시적 성과. 기흥 6라인 후보, Broadcom 차세대 12 HBM 스택 XPU용 PLP 추진.",
+    "tags": [
+      "삼성전자",
+      "Broadcom",
+      "PLP",
+      "HBM"
+    ],
+    "content": "<h3>핵심 내용</h3><p>지난 7월 5년간 2,000억 달러 이상 협력 합의의 첫 가시적 성과로, 기흥 6라인이 유력 후보로 거론되며 Broadcom 차세대 AI XPU(12 HBM 스택)용 PLP 고도화를 추진합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "TrendForce",
+        "link": "https://www.trendforce.com/news/2026/12/23/news-samsung-broadcom-reportedly-advance-panel-level-packaging-for-ai-xpus-with-12-hbm-stacks/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261225-skhynix-us-testbed",
+    "date": "2026-12-25",
+    "category": "칩·반도체",
+    "title": "SK hynix, 맞춤형 HBM 대응 미국 테스트베드 구축 보도",
+    "summary": "NVIDIA·AMD AI 칩과 메모리 응답 시간·처리량 공동 검증 테스트베드 구축 및 빅테크별 전담 팀 신설.",
+    "tags": [
+      "SK하이닉스",
+      "Custom HBM",
+      "테스트베드"
+    ],
+    "content": "<h3>핵심 내용</h3><p>NVIDIA·AMD AI 칩과 자사 메모리의 응답 시간·처리량을 공동 검증하는 미국 내 테스트베드를 구축하고 빅테크별 전담 팀을 신설했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "TrendForce",
+        "link": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261225-glass-substrate-foundry-osat",
+    "date": "2026-12-25",
+    "category": "칩·반도체",
+    "title": "유리기판·파운드리·OSAT 투자 가속",
+    "summary": "삼성전기 유리기판 평가 통과, 삼성 화성 1.4nm 시험라인 TF, 앰코코리아 광주 공장 4,446억 원 증설.",
+    "tags": [
+      "유리기판",
+      "삼성전기",
+      "1.4nm",
+      "앰코코리아"
+    ],
+    "content": "<h3>핵심 내용</h3><p>삼성전기(SEMCO) 유리기판이 업계 최초로 주요 고객(Broadcom) 완제품 패키지 평가를 통과했고, 삼성 파운드리는 화성 1.4nm 시험 라인 TF 구성(2029년 양산 목표), 앰코코리아는 광주 패키징 공장 증설(4,446억 원) 계약을 체결했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Semi Doped",
+        "link": "https://daily.semidoped.com/p/daily-update-thursday-december-24th"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261225-riscv-eda-agent",
+    "date": "2026-12-25",
+    "category": "칩·반도체",
+    "title": "RISC-V 자체 설계 및 EDA 에이전트 확산 논쟁",
+    "summary": "개방형 RISC-V 칩 설계 동향 및 Synopsys/Cadence 대체 시 AI 에이전트의 사인오프 한계 논의.",
+    "tags": [
+      "RISC-V",
+      "EDA",
+      "AI 에이전트"
+    ],
+    "content": "<h3>핵심 내용</h3><p>OpenAI 'GPT-에이다' 등 개방형 RISC-V 기반 칩 설계 동향과 함께, 칩 설계·검증에서 Synopsys/Cadence를 대체하려는 AI 에이전트 활용 범위와 사인오프(sign-off) 한계가 국내외에서 부각됐습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Newsis",
+        "link": "https://mobile.newsis.com/view/NISX20261223_0003920759"
+      },
+      {
+        "title": "VLSI Korea",
+        "link": "https://www.vlsi.kr/ko/synopsys-cadence-eda-sourcing-by-stage-ko/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261225-skhynix-128l-nand",
+    "date": "2026-12-25",
+    "category": "메모리·스토리지",
+    "title": "SK hynix, 기업용 SSD 집중 위해 128단 NAND 생산 종료 추진",
+    "summary": "7년간 유지한 128단 NAND 생산을 단계 정리하고 고부가 기업용 SSD(eSSD) 중심으로 전환.",
+    "tags": [
+      "SK하이닉스",
+      "NAND",
+      "eSSD"
+    ],
+    "content": "<h3>핵심 내용</h3><p>7년간 유지한 128단 NAND 생산을 단계적으로 정리하고 고부가 기업용 SSD(eSSD) 중심으로 전환 중이라고 TrendForce가 보도했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "TrendForce",
+        "link": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-winds-down-128-layer-nand-production-after-seven-years-amid-enterprise-ssd-push/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261225-bigtech-lta-ddr5-spot",
+    "date": "2026-12-25",
+    "category": "메모리·스토리지",
+    "title": "빅테크 초장기 메모리 LTA 체결 vs 단기 DRAM 현물가 하락",
+    "summary": "Micron RPO 1,340억→1,720억 달러 증가 vs DDR5 2Gx8 현물가 12월 초 대비 16% 하락.",
+    "tags": [
+      "LTA",
+      "Micron",
+      "DDR5"
+    ],
+    "content": "<h3>핵심 내용</h3><p>하이퍼스케일러들이 2033년까지(일부 10년 조건 요구) 장기공급계약(LTA) 확보에 나서며 Micron의 잔여수행의무(RPO)도 1,340억 달러에서 1,720억 달러로 늘었으나, 현물 시장에서는 DDR5 2Gx8 가격이 12월 초 대비 16% 하락하는 매도 압력이 관찰됐습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Semi Doped",
+        "link": "https://daily.semidoped.com/p/daily-update-thursday-december-24th"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261224-kimi-k32-flash",
+    "date": "2026-12-24",
+    "category": "AI 뉴스·모델",
+    "title": "Moonshot AI, Kimi K3.2 Flash 출시",
+    "summary": "100만 토큰 컨텍스트·네이티브 멀티모달 Flash 모델. Ascend 950DT·Zhenwu M890 최적화, 입력 85%·출력 88% 저렴.",
+    "tags": [
+      "중국 AI",
+      "Kimi",
+      "멀티모달"
+    ],
+    "content": "<h3>핵심 내용</h3><p>100만 토큰 컨텍스트와 네이티브 텍스트·이미지·비디오 입력을 지원하는 일상·에이전트용 Flash 모델로, Kimi Work·Kimi Code·웹/앱에 순차 배포 중이며 API와 가중치는 향후 몇 주 내 공개 예정입니다. Artificial Analysis 지수(43점)는 K3.1 Pro와 동점이나 출력 토큰을 약 3.4배 더 쓰며, 화웨이 Ascend 950DT 및 T-Head Zhenwu M890 칩에 최적화됐습니다(계획된 API 가격은 Pro 대비 입력 85%·출력 88% 저렴).</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Kingy AI",
+        "link": "https://kingy.ai/blog/kimi-k3-2-flash/"
+      },
+      {
+        "title": "remio AI",
+        "link": "https://www.remio.ai/ko/articles/kimi-k3-2-flash-benchmarks-api-pricing"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261224-glm54-open-weights",
+    "date": "2026-12-24",
+    "category": "AI 뉴스·모델",
+    "title": "Z.ai GLM-5.4 오픈 가중치 배포 및 메모리 요구량",
+    "summary": "754B(활성 ~32B) 오픈 가중치 공개. 표준 파일 780.24GB, 최소 양자화 412.51GB로 512GB급 이상 필요.",
+    "tags": [
+      "중국 AI",
+      "GLM-5.4",
+      "메모리 요구량"
+    ],
+    "content": "<h3>핵심 내용</h3><p>총 754B(활성 약 32B) 파라미터의 오픈 가중치가 공개됐으나 표준 파일 크기가 780.24 GB(최소 양자화 변환본도 412.51 GB)로 128 GB PC나 256 GB Mac Studio에서는 구동이 어렵고 512 GB급 이상 환경이 필요합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Kingy AI",
+        "link": "https://kingy.ai/blog/glm-5-4-open-weights-hardware-requirements/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261224-china-local-chips",
+    "date": "2026-12-24",
+    "category": "AI 뉴스·모델",
+    "title": "중국 주요 AI 기업, 2027년 칩 예산을 자국산으로 전환",
+    "summary": "DeepSeek·MiniMax 등 NVIDIA 의존도 축소, V4.1-Flash-1214는 NVIDIA GPU·Ascend 950DT 공동 학습.",
+    "tags": [
+      "중국 AI",
+      "Ascend",
+      "칩 예산"
+    ],
+    "content": "<h3>핵심 내용</h3><p>Bloomberg 인용 보도에 따르면 DeepSeek, MiniMax 등 중국 AI 기업들이 NVIDIA 플래그십 GPU 의존도를 줄이고 국산 칩으로 지출을 이동 중이며, DeepSeek은 V4.1-Flash-1214가 NVIDIA GPU와 Huawei Ascend 950DT에서 공동 학습됐다고 밝혔습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Emergent — 중국 칩 전환",
+        "link": "https://emergent.sh/news/chinese-ai-firms-shift-spend-local-chips"
+      },
+      {
+        "title": "Emergent — DeepSeek Ascend 학습",
+        "link": "https://emergent.sh/news/deepseek-flash-nvidia-huawei-ascend-training"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261224-opus56-gpt62-cyber",
+    "date": "2026-12-24",
+    "category": "AI 뉴스·모델",
+    "title": "Anthropic Claude Opus/Sonnet 5.6 · OpenAI GPT-6.2 Cyber 보안 역량 강화",
+    "summary": "이전 가격 유지하며 코딩·보안 강화. Opus 5.6은 남은 컨텍스트 토큰 표시 시 성공률 95.4% 달성.",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "보안",
+      "하네스"
+    ],
+    "content": "<h3>핵심 내용</h3><p>두 회사 모두 이전 세대 가격을 유지하면서 코딩·보안 분석 성능을 강화한 모델과 접근 통제 프로그램(Daybreak Red/Blue, Defense Access 등)을 공개했습니다. 에이전트 하네스 관점에서 Opus 5.6은 매 단계 남은 컨텍스트 토큰 수를 표시해 줄 때 작업 성공률이 95.4%까지 크게 상승했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Anthropic",
+        "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "title": "OpenAI",
+        "link": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      },
+      {
+        "title": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "news-20261224-agentic-infra-economics",
+    "date": "2026-12-24",
+    "category": "AI 뉴스·모델",
+    "title": "에이전트 AI가 바꾸는 인프라 비용 경제학",
+    "summary": "단순 토큰 비용을 넘어 유휴 GPU 관리, 모델 라우팅·할당량 제어, 워크플로 단위 비용 예측 부상.",
+    "tags": [
+      "인프라",
+      "비용 최적화",
+      "AI 에이전트"
+    ],
+    "content": "<h3>핵심 내용</h3><p>멀티스텝 에이전트 도입이 늘면서 단순 토큰 비용을 넘어 유휴 GPU 관리, 모델 라우팅·할당량(Quota) 제어, 워크플로 단위 비용 예측이 AI 인프라 운영의 핵심 과제로 떠올랐습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "VentureBeat",
+        "link": "https://venturebeat.com/infrastructure/agentic-ai-is-rewriting-the-economics-of-ai-infrastructure"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261224-amd-panmnesia-cxl",
+    "date": "2026-12-24",
+    "category": "칩·반도체",
+    "title": "AMD–Panmnesia, AI 데이터센터용 CXL 메모리 확장 협력",
+    "summary": "PCIe 6.4–CXL 3.2 Fusion Switch와 AMD EPYC 결합해 멀티 랙 공유 메모리 풀 구축.",
+    "tags": [
+      "AMD",
+      "Panmnesia",
+      "CXL 3.2"
+    ],
+    "content": "<h3>핵심 내용</h3><p>Panmnesia의 프리릴리스 실리콘 PCIe 6.4–CXL 3.2 Fusion Switch와 AMD EPYC 프로세서를 결합해, 단일 노드를 넘어 여러 랙에 걸친 공유 메모리 풀을 구축하는 AI 데이터센터 협력을 발표했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Business Wire / Morningstar",
+        "link": "https://www.morningstar.com/news/business-wire/20261223299225/panmnesia-collaborates-with-amd-to-advance-cxl-based-ai-data-centers"
+      },
+      {
+        "title": "Dealroom News",
+        "link": "https://dealroom.co/news/184517-panmnesia-amd-team-up-on-cxl-memory-for-ai-data-centers/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261224-andes-riscv",
+    "date": "2026-12-24",
+    "category": "칩·반도체",
+    "title": "Andes Technology, 차세대 ASIC용 RISC-V IP 공급",
+    "summary": "Avision이 차세대 복합기(MFP) ASIC 설계에 Andes RISC-V 프로세서 IP 채택.",
+    "tags": [
+      "Andes",
+      "RISC-V",
+      "ASIC"
+    ],
+    "content": "<h3>핵심 내용</h3><p>Avision이 차세대 복합기(MFP) ASIC 설계에 Andes Technology의 RISC-V 프로세서 IP를 채택했다고 발표했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Andes Technology",
+        "link": "https://www.andestech.com/en/2026/12/22/avision-adopts-andes-risc-v-processor-ip-for-its-next-generation-mfp-asic/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "chip-20261224-samsung-bonus",
+    "date": "2026-12-24",
+    "category": "칩·반도체",
+    "title": "삼성전자 반도체 부문 하반기 기본급 100% 성과급",
+    "summary": "메모리 호황으로 반도체 100% vs 스마트폰·디바이스 부문 25% 격차 부각.",
+    "tags": [
+      "삼성전자",
+      "반도체"
+    ],
+    "content": "<h3>핵심 내용</h3><p>메모리 호황으로 반도체 부문 임직원에게 상반기와 동일한 기본급 100% 성과급이 배정된 반면, 메모리 가격 상승 부담을 겪은 스마트폰·디바이스 부문은 25%에 그쳐 사업부 간 격차가 부각됐습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Tom's Hardware",
+        "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261224-trendforce-dram-gap",
+    "date": "2026-12-24",
+    "category": "메모리·스토리지",
+    "title": "TrendForce, DRAM Market Bulletin — 계약가 vs 현물가 엇갈림",
+    "summary": "2027 Q1 PC·서버 계약가 인상 의지 vs 연말 현물 약세. HBM 캐파는 매진 상태.",
+    "tags": [
+      "DRAM",
+      "HBM",
+      "TrendForce"
+    ],
+    "content": "<h3>핵심 내용</h3><p>2027년 1분기 PC·서버 DRAM 계약가 협상에서 미국 공급사들이 인상 의지를 보이는 반면, 현물 시장은 연말 재고 정리 압박으로 약세입니다. HBM 캐파는 매진 상태로 공급사들이 미국 고객과 HBM 물량을 우선 배정할 전망입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "TrendForce",
+        "link": "https://www.trendforce.com/research/download/RP261223GF"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "mem-20261224-dram-vs-nand-cycle",
+    "date": "2026-12-24",
+    "category": "메모리·스토리지",
+    "title": "DRAM/HBM vs NAND/SSD 사이클 분화 심화",
+    "summary": "HBM·DRAM은 2027년에도 공급 부족 전망 vs NAND·SSD는 수요 변동·규제에 상대적으로 취약.",
+    "tags": [
+      "DRAM",
+      "NAND",
+      "Micron",
+      "SanDisk"
+    ],
+    "content": "<h3>핵심 내용</h3><p>Micron의 HBM·DRAM은 2027년에도 공급 부족이 이어질 것으로 전망되지만, NAND 플래시와 SSD(SanDisk 등)는 소비자 수요 변동성과 수출 규제에 상대적으로 더 취약해 시장 평가가 엇갈리고 있습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "24/7 Wall St.",
+        "link": "https://247wallst.com/investing/2026/12/23/two-memory-cycles-one-verdict-owning-micron-or-sandisk-into-q2-2027/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  }
+]
