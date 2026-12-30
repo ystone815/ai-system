@@ -1,1 +1,15 @@
-
+[
+  {
+    "date": "2026-12-30",
+    "id": "briefing:2026-12-30",
+    "title": "2026-12-30 AI System Daily Briefing (Seed)",
+    "summary": "JSON 기반 정적 렌더링 및 일일 테크 브리핑 연동 구조 전환 시드 문서입니다. 향후 날짜별 JSON 파일만 추가하면 홈 타임라인과 검색에 자동 반영됩니다.",
+    "file": "./data/briefings/2026-12-30.json",
+    "itemCount": 1,
+    "tags": [
+      "Architecture",
+      "GitHub Pages",
+      "JSON Pipeline"
+    ]
+  }
+]
