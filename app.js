@@ -72,18 +72,38 @@ this.briefings = [];
 
     if (briefingsRes.status === "fulfilled" && briefingsRes.value.ok) {
       const manifest = await briefingsRes.value.json();
-      const loaded = await Promise.allSettled(
-        (Array.isArray(manifest) ? manifest : []).map(async entry => {
-          const r = await fetch(entry.file, { cache: "no-cache" });
-          if (!r.ok) throw new Error(`HTTP ${r.status} for ${entry.file}`);
-          const detail = await r.json();
-          return { ...entry, ...detail, id: detail.id || entry.id || `briefing:${entry.date}` };
+      const entries = Array.isArray(manifest) ? manifest : [];
+      const uniqueFiles = [...new Set(entries.map(e => e.file).filter(Boolean))];
+      const fileCache = new Map();
+
+      await Promise.allSettled(
+        uniqueFiles.map(async fileUrl => {
+          const r = await fetch(fileUrl, { cache: "no-cache" });
+          if (!r.ok) throw new Error(`HTTP ${r.status} for ${fileUrl}`);
+          const json = await r.json();
+          fileCache.set(fileUrl, json);
         })
       );
-      this.briefings = loaded
-        .filter(r => r.status === "fulfilled")
-        .map(r => r.value)
-        .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+
+      const resolved = [];
+      const seenIds = new Set();
+      entries.forEach(entry => {
+        const payload = fileCache.get(entry.file);
+        if (!payload) return;
+        let detail = null;
+        if (Array.isArray(payload)) {
+          detail = payload.find(item => item && item.id === entry.id) || null;
+        } else if (typeof payload === "object") {
+          detail = payload;
+        }
+        if (!detail) return;
+        const merged = { ...entry, ...detail, id: detail.id || entry.id || `briefing:${entry.date}` };
+        if (seenIds.has(merged.id)) return;
+        seenIds.add(merged.id);
+        resolved.push(merged);
+      });
+
+      this.briefings = resolved.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
     } else {
       this.briefings = [];
       if (statusEl) statusEl.classList.add("hidden");
@@ -104,7 +124,12 @@ this.briefings = [];
       const card = document.createElement("div");
       card.className = "changelog-card";
       card.style.cursor = "pointer";
-      const tags = (b.tags || []).slice(0, 3).map(t => `<span class="changelog-tag tag-content">${t}</span>`).join(" ");
+      const tagList = [];
+      if (b.category) tagList.push(b.category);
+      (b.tags || []).forEach(t => {
+        if (t && !tagList.includes(t) && tagList.length < 3) tagList.push(t);
+      });
+      const tags = tagList.map(t => `<span class="changelog-tag tag-content">${t}</span>`).join(" ");
       card.innerHTML = `
         <div class="changelog-badge-row">
           ${tags || '<span class="changelog-tag tag-content">Briefing</span>'}
@@ -421,7 +446,7 @@ this.briefings = [];
       const briefing = (this.briefings || []).find(b => b.id === smallId);
       if (briefing) {
         foundLarge = { title: "Daily Tech Briefings" };
-        foundMiddle = { title: briefing.date || "Briefing" };
+        foundMiddle = { title: [briefing.category, briefing.date].filter(Boolean).join(" · ") || "Briefing" };
         foundItem = briefing;
       }
     }
@@ -647,12 +672,13 @@ this.briefings = [];
       let score = 0;
       if ((b.title || "").toLowerCase().includes(query)) score += 10;
       if ((b.summary || "").toLowerCase().includes(query)) score += 5;
+      if ((b.category || "").toLowerCase().includes(query)) score += 4;
       if ((b.content || "").toLowerCase().includes(query)) score += 2;
       if ((b.tags || []).some(t => t.toLowerCase().includes(query))) score += 4;
       if (score > 0) {
         results.push({
           large: { title: "Daily Tech Briefings" },
-          middle: { title: b.date || "Briefing" },
+          middle: { title: [b.category, b.date].filter(Boolean).join(" · ") || "Briefing" },
           item: b,
           score
         });
@@ -744,6 +770,16 @@ this.briefings = [];
           }
         });
       });
+    });
+
+    (this.briefings || []).forEach(b => {
+      if (this.favorites.includes(b.id)) {
+        favItems.push({
+          large: { title: "Daily Tech Briefings" },
+          middle: { title: [b.category, b.date].filter(Boolean).join(" · ") || "Briefing" },
+          item: b
+        });
+      }
     });
     
     if (favItems.length > 0) {
