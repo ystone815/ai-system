@@ -20,7 +20,7 @@
   <!-- MathJax for rendering equations in papers/notes -->
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
   
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body class="dark-theme">
   <!-- App Container -->
@@ -123,6 +123,16 @@
             </div>
             
             <div class="changelog-divider"></div>
+                  <!-- Daily Tech Briefings (loaded dynamically from ./data/briefings/index.json) -->
+      <div id="daily-briefings-section" class="changelog-timeline" style="margin-bottom: 24px;">
+        <div class="changelog-card" id="daily-briefings-status">
+          <div class="changelog-badge-row">
+              <span class="changelog-tag tag-content">Daily Briefings</span>
+          </div>
+          <p class="changelog-summary">지식 데이터 및 일일 브리핑을 불러오는 중입니다...</p>
+        </div>
+        <div id="daily-briefings-list"></div>
+      </div>
             
             <!-- Timeline of changelog cards -->
             <div class="changelog-timeline">
@@ -307,7 +317,6 @@
   </div>
 
   <!-- Scripts -->
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>

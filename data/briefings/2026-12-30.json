@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "id": "briefing:2026-12-30",
+  "title": "2026-12-30 AI System Daily Briefing (Seed)",
+  "summary": "JSON 기반 정적 렌더링 및 일일 테크 브리핑 연동 구조 전환 시드 문서입니다. 향후 날짜별 JSON 파일만 추가하면 홈 타임라인과 검색에 자동 반영됩니다.",
+  "tags": [
+    "Architecture",
+    "GitHub Pages",
+    "JSON Pipeline"
+  ],
+  "content": "<h3>JSON 기반 지식 베이스 전환 요약</h3><p>기존 <code>data.js</code> 전역 스크립트 로딩 방식을 <code>./data/knowledge.json</code>과 <code>./data/briefings/index.json</code> 비동기 <code>fetch()</code> 구조로 분리했습니다. 루트의 <code>.nojekyll</code> 파일로 불필요한 Jekyll 빌드 단계를 생략하도록 준비했습니다.</p><div class=\"info-box\"><h4>일일 브리핑 추가 방법</h4><ul><li><code>data/briefings/YYYY-MM-DD.json</code> 파일을 생성합니다.</li><li><code>data/briefings/index.json</code> 배열 상단에 메타데이터(<code>date</code>, <code>title</code>, <code>summary</code>, <code>file</code>, <code>itemCount</code>, <code>tags</code>)를 추가합니다.</li><li>커밋 후 배포되면 홈 화면 Daily Tech Briefings 섹션과 통합 검색에 자동 노출됩니다.</li></ul></div><h3>스키마 예시 (핵심 필드)</h3><p>각 브리핑 JSON은 기존 지식 항목과 동일하게 <code>title</code>, <code>summary</code>, <code>content</code>(HTML), <code>papers</code>, <code>resources</code> 필드를 사용해 기존 아티클 뷰어와 TOC를 그대로 재사용합니다.</p>",
+  "papers": [],
+  "resources": [
+    {
+      "title": "AI System Knowledge Base (GitHub Pages)",
+      "link": "https://ystone815.github.io/ai-system/"
+    }
+  ]
+}
