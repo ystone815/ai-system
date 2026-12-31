@@ -112,10 +112,22 @@ this.briefings = [];
     }
   }
 
+  getBriefingCategories() {
+    const preferred = ["AI 뉴스·모델", "칩·반도체", "메모리·스토리지", "논문"];
+    const found = new Set();
+    (this.briefings || []).forEach(b => {
+      const cat = (b.category || "").trim();
+      if (cat && !cat.includes("특허")) found.add(cat);
+    });
+    const ordered = preferred.filter(c => found.has(c));
+    const extras = [...found].filter(c => !preferred.includes(c)).sort();
+    return [...ordered, ...extras];
+  }
+
   renderBriefingFilters() {
     const barEl = document.getElementById("briefings-category-filter");
     if (!barEl) return;
-    const categories = ["전체", "AI 뉴스·모델", "칩·반도체", "메모리·스토리지", "논문"];
+    const categories = ["전체", ...this.getBriefingCategories()];
     const counts = { "전체": this.briefings.length };
     this.briefings.forEach(b => {
       if (b.category) counts[b.category] = (counts[b.category] || 0) + 1;
@@ -408,6 +420,52 @@ this.briefings = [];
       this.treemapContainer.appendChild(sectorDiv);
     });
     
+    // Dynamic Briefing Categories (auto-updated from data/briefings/index.json)
+    const briefingCats = this.getBriefingCategories();
+    if (briefingCats.length > 0) {
+      const counts = {};
+      (this.briefings || []).forEach(b => {
+        const cat = (b.category || "").trim();
+        if (cat) counts[cat] = (counts[cat] || 0) + 1;
+      });
+      const bSector = document.createElement("div");
+      bSector.className = "treemap-sector sector-briefings";
+      const bHeader = document.createElement("div");
+      bHeader.className = "treemap-sector-header";
+      bHeader.innerHTML = `<i data-lucide="newspaper"></i><span>Daily Tech Briefings (${this.briefings.length})</span>`;
+      bSector.appendChild(bHeader);
+
+      const bGrid = document.createElement("div");
+      bGrid.className = "treemap-sector-grid";
+      briefingCats.forEach(cat => {
+        const block = document.createElement("div");
+        block.className = `treemap-block${this.activeBriefingCategory === cat ? " active" : ""}`;
+        block.setAttribute("data-briefing-category", cat);
+        block.innerHTML = `
+          <div class="treemap-block-label">${cat}</div>
+          <div class="treemap-block-count">
+            <i data-lucide="file-text" style="width: 12px; height: 12px;"></i>
+            <span>${counts[cat] || 0} 건</span>
+          </div>
+        `;
+        block.addEventListener("click", () => {
+          this.activeBriefingCategory = cat;
+          this.showScreen("welcome");
+          this.renderBriefingFilters();
+          this.renderDailyBriefings();
+          document.querySelectorAll(".treemap-block[data-briefing-category]").forEach(el => {
+            el.classList.toggle("active", el.getAttribute("data-briefing-category") === cat);
+          });
+          const sec = document.getElementById("recent-items-section");
+          if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+          this.closeMobileDrawer();
+        });
+        bGrid.appendChild(block);
+      });
+      bSector.appendChild(bGrid);
+      this.treemapContainer.appendChild(bSector);
+    }
+
     if (window.lucide) {
       window.lucide.createIcons();
     }
