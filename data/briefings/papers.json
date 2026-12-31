@@ -1,4 +1,210 @@
-[{"id":"2026-12-31-zerolattice-2612-47041","date":"2026-12-31","category":"논문","title":"ZeroLattice: 단일 32GB RTX 5090에서 95B 모델 2M 문맥 추론","summary":"2-bit 회전·벡터 양자화 KV(3.71배 축소), HugeTLB DRAM + io_uring NVMe 3계층 메모리 및 롤백 안전 스크래치 버퍼.","tags":["Memory System","KV Cache","NVMe","Speculative Decoding"],"content":"<p>2-bit 회전·벡터 양자화 KV(3.71배 축소), HugeTLB DRAM + io_uring NVMe 3계층 메모리 및 롤백 안전 스크래치 버퍼를 통해 단일 32GB RTX 5090에서 95B 모델의 2M 문맥 추론을 구현했습니다.</p>","papers":[],"resources":[{"title":"arXiv:2612.47041","link":"https://arxiv.org/html/2612.47041v1"}],"file":"./data/briefings/papers.json"},{"id":"2026-12-31-memgist-2612-45943","date":"2026-12-31","category":"논문","title":"MemGist: LLM을 위한 자율 하이브리드 네이티브 메모리 아키텍처","summary":"히스토리를 선택된 메모리 토큰 은닉 상태로 압축해 128K 문맥에서 전체 KV 대비 디코딩 3.66배 가속(지연시간 -38%).","tags":["Memory System","KV Cache","LLM Architecture"],"content":"<p>히스토리를 선택된 메모리 토큰 은닉 상태로 압축해 128K 문맥에서 전체 KV 대비 디코딩 3.66배 가속(지연시간 -38%)을 달성한 자율 하이브리드 네이티브 메모리 아키텍처입니다.</p>","papers":[],"resources":[{"title":"arXiv:2612.45943","link":"https://arxiv.org/html/2612.45943v1"}],"file":"./data/briefings/papers.json"},{"id":"2026-12-31-lend-2612-45079","date":"2026-12-31","category":"논문","title":"LEND: 단 하나의 Reader 헤드 그룹으로 1M 문맥 추측 디코딩","summary":"Qwen3.5-4B 기준 KV cache를 20 GiB에서 2.5 MiB로 고정하며 SGLang 32K~1M 구간 3.1~3.6배 가속.","tags":["KV Cache","Speculative Decoding","Long Context"],"content":"<p>단 하나의 Reader 헤드 그룹으로 1M 문맥 추측 디코딩을 수행해 Qwen3.5-4B 기준 KV cache를 20 GiB에서 2.5 MiB로 고정하며 SGLang 32K~1M 구간 3.1~3.6배 가속을 기록했습니다.</p>","papers":[],"resources":[{"title":"arXiv:2612.45079","link":"https://arxiv.org/html/2612.45079v1"}],"file":"./data/briefings/papers.json"},{"id":"2026-12-31-lossslice-2612-46746","date":"2026-12-31","category":"논문","title":"LossSlice: Shared-KV 트랜스포머의 문맥 접근·토큰 업데이트 분리","summary":"32K LoRA 업데이트 1.54배, Gemma-4-E4B 검색·코딩 파인튜닝 1.47배·1.37배 가속.","tags":["KV Cache","Shared-KV","Training"],"content":"<p>Shared-KV 트랜스포머에서 문맥 접근과 토큰 업데이트를 분리하여 32K LoRA 업데이트 1.54배, Gemma-4-E4B 검색·코딩 파인튜닝 1.47배·1.37배 가속을 달성했습니다.</p>","papers":[],"resources":[{"title":"arXiv:2612.46746","link":"https://arxiv.org/html/2612.46746v1"}],"file":"./data/briefings/papers.json"},{"id":"2026-12-31-dstream-2612-46599","date":"2026-12-31","category":"논문","title":"DStream: 스트리밍 타깃 특징 기반 병렬 추측 디코딩","summary":"검증 중 스트리밍되는 타깃 특징을 점진 반영해 병렬 초안과 정제를 단일 검증 패스에 중첩.","tags":["LLM Architecture","Speculative Decoding"],"content":"<p>검증 중 스트리밍되는 타깃 특징을 점진 반영해 병렬 초안 생성과 정제를 단일 검증 패스에 중첩하는 병렬 추측 디코딩 기법입니다.</p>","papers":[],"resources":[{"title":"arXiv:2612.46599","link":"https://arxiv.org/html/2612.46599"}],"file":"./data/briefings/papers.json"},{"id":"2026-12-31-ruler-si-2612-43788","date":"2026-12-31","category":"논문","title":"Ruler-SI: 자기개선 에이전트를 위한 노이즈 보정 적응형 검증","summary":"평가 노이즈에 따라 검증 태스크 예산을 적응 배분해 평가 토큰 35% 절감.","tags":["AI Harness","Self-Improvement","Evaluation"],"content":"<p>자기개선 에이전트 검증에서 평가 노이즈에 따라 검증 태스크 예산을 적응 배분해 평가 토큰을 35% 절감합니다.</p>","papers":[],"resources":[{"title":"HF Papers 2612.43788","link":"https://huggingface.co/papers/2612.43788"}],"file":"./data/briefings/papers.json"},{"id":"2026-12-31-streamevolve-2612-46088","date":"2026-12-31","category":"논문","title":"StreamEvolve: 메모리 증강 스트리밍 비디오 에이전트 하네스 진화","summary":"도구·스킬 하네스 자율 진화로 벤치마크 특화 튜닝 없이 전이 가능한 메모리 접근 역량 확보.","tags":["AI Harness","Memory System"],"content":"<p>도구·스킬 하네스의 자율 진화를 통해 벤치마크 특화 튜닝 없이도 전이 가능한 메모리 접근 역량을 확보한 스트리밍 비디오 에이전트입니다.</p>","papers":[],"resources":[{"title":"arXiv:2612.46088","link":"https://arxiv.org/abs/2612.46088"}],"file":"./data/briefings/papers.json"},{"id":"2026-12-31-wetrain-2612-45090","date":"2026-12-31","category":"논문","title":"WeTrain: 에이전트 네이티브 학습 제어 평면 분리","summary":"분산 학습 엔진과 외부 에이전트 개입 제어 평면을 분리해 복제본 간 파라미터 불일치를 0으로 제거.","tags":["AI Harness","Distributed Training"],"content":"<p>분산 학습 엔진과 외부 에이전트 개입 제어 평면을 분리해 복제본 간 파라미터 불일치를 0으로 제거하는 에이전트 네이티브 학습 구조입니다.</p>","papers":[],"resources":[{"title":"HF Papers 2612.45090","link":"https://huggingface.co/papers/2612.45090"}],"file":"./data/briefings/papers.json"},{"id":"2026-12-31-echocua-2612-47105","date":"2026-12-31","category":"논문","title":"EchoCUA: 토큰·스크린샷 무손실 추측 기반 CUA 가속","summary":"초기 응답 재사용(EchoTree)으로 디코딩 1.55~3.09배 가속, 엔드투엔드 작업 시간 39.7~53.8% 단축.","tags":["AI Harness","Speculative Decoding"],"content":"<p>초기 응답 재사용(EchoTree)과 토큰·스크린샷 무손실 추측을 통해 디코딩을 1.55~3.09배 가속하고 엔드투엔드 작업 시간을 39.7~53.8% 단축했습니다.</p>","papers":[],"resources":[{"title":"arXiv:2612.47105","link":"https://arxiv.org/html/2612.47105v1"}],"file":"./data/briefings/papers.json"},{"id":"2026-12-31-tandemmem-2612-46241","date":"2026-12-31","category":"논문","title":"TandemMem: 다자간 대화를 위한 희소 쓰기·병렬 읽기 메모리","summary":"희소 쓰기와 병렬 읽기 구조로 장기 다자간 대화의 맥락 정확도와 메모리 효율 개선.","tags":["Memory System","LLM Architecture"],"content":"<p>희소 쓰기와 병렬 읽기 메모리 구조를 적용해 장기 다자간 대화의 맥락 정확도와 메모리 효율을 개선했습니다.</p>","papers":[],"resources":[{"title":"arXiv:2612.46241","link":"https://arxiv.org/html/2612.46241v1"}],"file":"./data/briefings/papers.json"},
+[
+  {
+    "id": "2026-12-31-zerolattice-2612-47041",
+    "date": "2026-12-31",
+    "category": "논문",
+    "title": "ZeroLattice: 단일 32GB RTX 5090에서 95B 모델 2M 문맥 추론",
+    "summary": "2-bit 회전·벡터 양자화 KV(3.71배 축소), HugeTLB DRAM + io_uring NVMe 3계층 메모리 및 롤백 안전 스크래치 버퍼.",
+    "tags": [
+      "Memory System",
+      "KV Cache",
+      "NVMe",
+      "Speculative Decoding"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p><strong>ZeroLattice</strong>는 가중치만 MXFP4 기준 <strong>58.1 GB</strong>인 <strong>Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview)</strong>를 <strong>단일 32 GB GDDR7 RTX 5090</strong>에서 <strong>2M 문맥</strong>으로 구동하는 코디자인 추론 시스템입니다. 기본 오프로딩(3.28 tok/s) 대비 병목을 3개의 벽으로 분해하고, 커널부터 Linux 메모리 계층까지 통합 설계해 순수 디코딩 <strong>320~333 tok/s</strong>(스톡 420W)를 달성했습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 212\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">ZeroLattice 3계층 메모리 &amp; 2-Stream 실행 구조 (RTX 5090 32GB · 95B · 2M)</text>\n  <rect x=\"20\" y=\"44\" width=\"198\" height=\"108\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.6\"/>\n  <text x=\"119\" y=\"68\" fill=\"#a5b4fc\" font-size=\"11.5\" font-weight=\"700\" text-anchor=\"middle\">Tier 1: GDDR7 VRAM (32 GB)</text>\n  <text x=\"119\" y=\"90\" fill=\"#e5e7eb\" font-size=\"10.2\" text-anchor=\"middle\">2-bit 회전·벡터 양자화 KV (3.71× 축소)</text>\n  <text x=\"119\" y=\"108\" fill=\"#e5e7eb\" font-size=\"10.2\" text-anchor=\"middle\">128K까지 무손실 FP8 기본 유지</text>\n  <text x=\"119\" y=\"126\" fill=\"#34d399\" font-size=\"10\" text-anchor=\"middle\">C++20 런타임 (+1.3 GiB 회수)</text>\n\n  <line x1=\"218\" y1=\"98\" x2=\"241\" y2=\"98\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <polygon points=\"241,94 249,98 241,102\" fill=\"#818cf8\"/>\n\n  <rect x=\"249\" y=\"44\" width=\"198\" height=\"108\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.6\"/>\n  <text x=\"348\" y=\"68\" fill=\"#34d399\" font-size=\"11.5\" font-weight=\"700\" text-anchor=\"middle\">Tier 2: HugeTLB Host DRAM</text>\n  <text x=\"348\" y=\"90\" fill=\"#e5e7eb\" font-size=\"10.2\" text-anchor=\"middle\">Pinned 대용량 페이지 스왑</text>\n  <text x=\"348\" y=\"108\" fill=\"#e5e7eb\" font-size=\"10.2\" text-anchor=\"middle\">별도 CPU 칩렛 사이드카 격리</text>\n  <text x=\"348\" y=\"126\" fill=\"#a5b4fc\" font-size=\"10\" text-anchor=\"middle\">롤백 안전 스크래치 버퍼</text>\n\n  <line x1=\"447\" y1=\"98\" x2=\"470\" y2=\"98\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"470,94 478,98 470,102\" fill=\"#34d399\"/>\n\n  <rect x=\"478\" y=\"44\" width=\"182\" height=\"108\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.6\"/>\n  <text x=\"569\" y=\"68\" fill=\"#fbbf24\" font-size=\"11.5\" font-weight=\"700\" text-anchor=\"middle\">Tier 3: io_uring NVMe SSD</text>\n  <text x=\"569\" y=\"90\" fill=\"#e5e7eb\" font-size=\"10.2\" text-anchor=\"middle\">Direct Slab 비동기 입출력</text>\n  <text x=\"569\" y=\"108\" fill=\"#e5e7eb\" font-size=\"10.2\" text-anchor=\"middle\">500K 토큰 문맥 ms 단위 복구</text>\n  <text x=\"569\" y=\"126\" fill=\"#9ca3af\" font-size=\"10\" text-anchor=\"middle\">최대 2M 문맥 수용</text>\n\n  <rect x=\"20\" y=\"166\" width=\"640\" height=\"32\" rx=\"6\" fill=\"#1f2337\" stroke=\"rgba(255,255,255,0.08)\"/>\n  <text x=\"340\" y=\"186\" fill=\"#e5e7eb\" font-size=\"10.5\" text-anchor=\"middle\">2-Stream 병렬 오버랩: Routed MoE(12.3%) || Dense Mixer(32 GDP + 8 DSA) + Shared Experts + 4-bit Vocab Screening(262K→0.1%)</text>\n</svg></div>\n<h3>해결한 3가지 병목</h3>\n<ul>\n  <li><strong>오프로드 절벽 (Offload Cliff):</strong> PCIe로 레이어를 스왑할 때 디코딩 속도가 <strong>3.28 tok/s</strong>까지 붕괴합니다.</li>\n  <li><strong>87.7% 비-MoE 벽:</strong> 토큰당 실제 읽는 바이트 프로파일링 결과, 활성화된 10개 라우티드 MoE 전문가는 전체의 <strong>12.3%</strong>에 불과하고 나머지 <strong>87.7%</strong>는 Dense Mixer, 공유 전문가, Dense FFN, <strong>806 MB 출력 헤드</strong>에 집중돼 있습니다.</li>\n  <li><strong>런타임·롤백 오버헤드:</strong> Python/PyTorch가 <strong>1.3 GiB+ VRAM</strong>을 점유하고, 추측 디코딩 거부 시 선형 순환(GDP) 상태가 손상되는 문제가 있었습니다.</li>\n</ul>\n<h3>6가지 핵심 엔지니어링 기법</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:0.9rem;\">\n  <thead><tr style=\"border-bottom:1px solid rgba(255,255,255,0.16);text-align:left;\"><th style=\"padding:7px;\">기법</th><th style=\"padding:7px;\">메커니즘 및 검증 수치</th></tr></thead>\n  <tbody>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">2-Stream 병렬 오버랩</td><td style=\"padding:7px;\">잔차 독립성을 활용해 CUDA Graph 안에서 라우티드 전문가와 믹서·공유 전문가를 동시 실행</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">고속 어휘 스크리닝</td><td style=\"padding:7px;\">4-bit 드래프트 패스로 262K 어휘 중 <strong>99.9%+ 가지치기</strong> 후 정확한 FP8 재점수화</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">2-bit 희소 KV 압축</td><td style=\"padding:7px;\">Key/Value/Indexer Key 회전·벡터 양자화로 KV <strong>3.71× 축소</strong>(128K 이하 FP8 무손실 기본)</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">정확한 롤백 추측</td><td style=\"padding:7px;\"><strong>0.495 GiB</strong> 압축 드래프터 + 스크래치 버퍼 격리로 순환 상태 오염 방지</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">Zero-PyTorch C++20</td><td style=\"padding:7px;\"><strong>1.3 GiB VRAM 회수</strong>, 부팅 시간 <strong>~3.5초</strong></td></tr>\n    <tr><td style=\"padding:7px;\">3계층 Linux 메모리</td><td style=\"padding:7px;\">Pinned HugeTLB RAM + Direct <code>io_uring</code> NVMe 슬랩으로 500K 문맥을 ms 단위 복구</td></tr>\n  </tbody>\n</table>\n<h3>대상 모델 구조 &amp; 한계</h3>\n<p>Mistral 5 Nano는 <strong>32개 Gated DeltaProduct(GDP) 선형 순환 레이어 + 8개 DeepSeek Sparse Attention(DSA) 레이어 + 512개 MoE 전문가(활성 6.7B)</strong> 구조입니다. v1.0.0은 텍스트·코드만 지원하며 30레이어 Pixtral 비전 타워는 v1.1 예정입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.47041",
+        "link": "https://arxiv.org/html/2612.47041v1"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "2026-12-31-memgist-2612-45943",
+    "date": "2026-12-31",
+    "category": "논문",
+    "title": "MemGist: LLM을 위한 자율 하이브리드 네이티브 메모리 아키텍처",
+    "summary": "히스토리를 선택된 메모리 토큰 은닉 상태로 압축해 128K 문맥에서 전체 KV 대비 디코딩 3.66배 가속(지연시간 -38%).",
+    "tags": [
+      "Memory System",
+      "KV Cache",
+      "LLM Architecture"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p><strong>MemGist</strong>는 LLM 포워드 패스 내부에 압축 잠재 벡터(latent vector)와 원문(verbatim text)을 함께 유지해, 모델이 스스로 무엇을 저장·회상할지 결정하는 <strong>자율 하이브리드 네이티브 메모리</strong>입니다. 128K 문맥에서 전체 KV 대비 지연시간을 <strong>38%(19.1s → 11.9s)</strong> 줄이고 디코딩 속도를 <strong>3.66배(94.1 tok/s)</strong> 높였습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 188\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">MemGist 4K~128K 디코딩 처리량 유지 &amp; 지연시간 비교</text>\n  <rect x=\"20\" y=\"46\" width=\"300\" height=\"126\" rx=\"8\" fill=\"#181b2a\" stroke=\"rgba(129,140,248,0.4)\"/>\n  <text x=\"36\" y=\"68\" fill=\"#a5b4fc\" font-size=\"11\" font-weight=\"600\">128K End-to-End 지연시간 (↓ 낮을수록 우수)</text>\n  <text x=\"36\" y=\"96\" fill=\"#9ca3af\" font-size=\"10.5\">Full-Context</text>\n  <rect x=\"120\" y=\"83\" width=\"180\" height=\"18\" rx=\"4\" fill=\"#4b5563\"/>\n  <text x=\"294\" y=\"96\" fill=\"#f3f4f6\" font-size=\"10\" text-anchor=\"end\">19.1s</text>\n  <text x=\"36\" y=\"130\" fill=\"#34d399\" font-size=\"10.5\">MemGist</text>\n  <rect x=\"120\" y=\"117\" width=\"112\" height=\"18\" rx=\"4\" fill=\"#34d399\"/>\n  <text x=\"238\" y=\"130\" fill=\"#34d399\" font-size=\"10.5\" font-weight=\"700\">11.9s (-38%)</text>\n  <text x=\"36\" y=\"158\" fill=\"#9ca3af\" font-size=\"9.5\">디코딩: 94.1 tok/s (Full 대비 3.66×)</text>\n\n  <rect x=\"342\" y=\"46\" width=\"318\" height=\"126\" rx=\"8\" fill=\"#181b2a\" stroke=\"rgba(52,211,153,0.4)\"/>\n  <text x=\"358\" y=\"68\" fill=\"#34d399\" font-size=\"11\" font-weight=\"600\">~159K 추가 토큰 후 초기 성능 유지율</text>\n  <text x=\"358\" y=\"96\" fill=\"#9ca3af\" font-size=\"10.5\">MemT-Nano</text>\n  <rect x=\"442\" y=\"83\" width=\"28\" height=\"18\" rx=\"4\" fill=\"#6b7280\"/>\n  <text x=\"478\" y=\"96\" fill=\"#d1d5db\" font-size=\"10.5\">10.12%</text>\n  <text x=\"358\" y=\"130\" fill=\"#818cf8\" font-size=\"10.5\">MemGist</text>\n  <rect x=\"442\" y=\"117\" width=\"196\" height=\"18\" rx=\"4\" fill=\"#818cf8\"/>\n  <text x=\"644\" y=\"130\" fill=\"#a5b4fc\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"end\">71.70%</text>\n  <text x=\"358\" y=\"158\" fill=\"#9ca3af\" font-size=\"9.5\">4K(89.2) ~ 128K(94.1 tok/s) 평탄한 처리량</text>\n</svg></div>\n<h3>주요 벤치마크 수치</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:0.9rem;\">\n  <thead><tr style=\"border-bottom:1px solid rgba(255,255,255,0.16);text-align:left;\"><th style=\"padding:7px;\">지표</th><th style=\"padding:7px;\">MemGist 결과</th><th style=\"padding:7px;\">비교 기준</th></tr></thead>\n  <tbody>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">128K E2E 지연시간</td><td style=\"padding:7px;\"><strong>11.9초 (-38%)</strong></td><td style=\"padding:7px;\">Full-Context 19.1초</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">128K 디코딩 처리량</td><td style=\"padding:7px;\"><strong>94.1 tok/s (3.66×)</strong></td><td style=\"padding:7px;\">4K(89.2 tok/s)와 거의 동일</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">5개 장기 메모리 평균</td><td style=\"padding:7px;\"><strong>+7.4점</strong></td><td style=\"padding:7px;\">MemOnce(네이티브 베이스라인)</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">~159K 추가 토큰 유지율</td><td style=\"padding:7px;\"><strong>71.70%</strong></td><td style=\"padding:7px;\">MemT-Nano 10.12%</td></tr>\n    <tr><td style=\"padding:7px;\">LoCoMo 메모리 쌍 절감</td><td style=\"padding:7px;\"><strong>-78.08%</strong> (손실 -2.34%p)</td><td style=\"padding:7px;\">저어휘 중복 검색 68.33% (+19.6%p)</td></tr>\n  </tbody>\n</table>\n<h3>주의점</h3>\n<p>공개 시점 기준 저자 보고 수치이며 독립 재현 및 패키지화된 배포 체크포인트는 아직 확인되지 않았습니다. 외부 RAG 대비 정확한 고유명사 회상률을 자체 워크로드에서 검증해야 합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.45943",
+        "link": "https://arxiv.org/html/2612.45943v1"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "2026-12-31-lend-2612-45079",
+    "date": "2026-12-31",
+    "category": "논문",
+    "title": "LEND: 단 하나의 Reader 헤드 그룹으로 1M 문맥 추측 디코딩",
+    "summary": "Qwen3.5-4B 기준 KV cache를 20 GiB에서 2.5 MiB로 고정하며 SGLang 32K~1M 구간 3.1~3.6배 가속.",
+    "tags": [
+      "KV Cache",
+      "Speculative Decoding",
+      "Long Context"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p><strong>LEND</strong>는 1M 토큰 초장문 추측 디코딩(Speculative Decoding)에서 드래프터가 <strong>단 하나의 Reader 헤드 그룹</strong>만 유지하도록 설계해, <strong>Qwen3.5-4B</strong> 기준 드래프터 KV cache를 입력 길이와 무관하게 <strong>2.5 MiB</strong>로 고정합니다. SGLang 32K~1M 구간에서 타깃 단독 대비 <strong>3.1~3.4× 가속</strong>(뉴스 요약 3.6× 상단)을 보고했습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 180\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">LEND vs DSpark: 1M 문맥 드래프터 KV Cache 점유량 (Qwen3.5-4B)</text>\n  <text x=\"20\" y=\"64\" fill=\"#d1d5db\" font-size=\"11.5\">DSpark (1M)</text>\n  <rect x=\"130\" y=\"48\" width=\"510\" height=\"24\" rx=\"5\" fill=\"#6b7280\"/>\n  <text x=\"630\" y=\"64\" fill=\"#f3f4f6\" font-size=\"11\" font-weight=\"700\" text-anchor=\"end\">20 GiB (= 20,480 MiB)</text>\n  <text x=\"20\" y=\"106\" fill=\"#34d399\" font-size=\"11.5\" font-weight=\"600\">LEND (32K~1M 고정)</text>\n  <rect x=\"130\" y=\"90\" width=\"4\" height=\"24\" rx=\"2\" fill=\"#34d399\"/>\n  <text x=\"144\" y=\"106\" fill=\"#34d399\" font-size=\"11.5\" font-weight=\"700\">2.5 MiB (약 8,192× 축소)</text>\n  <rect x=\"20\" y=\"130\" width=\"640\" height=\"38\" rx=\"6\" fill=\"#181b2a\" stroke=\"rgba(129,140,248,0.35)\"/>\n  <text x=\"340\" y=\"153\" fill=\"#a5b4fc\" font-size=\"10.8\" text-anchor=\"middle\">SGLang 실측: 32K ~ 1M 전 구간 타깃 단독 대비 3.1–3.4× 디코딩 가속 (오픈소스: github.com/TUDa-HWAI/LEND)</text>\n</svg></div>\n<h3>메커니즘·의의</h3>\n<p>초장문 추측 디코딩의 핵심 병목은 작은 드래프터 모델조차 문맥이 1M에 도달하면 KV cache가 수십 GiB로 비대해져 메모리 대역폭 이득을 잠식한다는 점입니다. LEND는 단 하나의 Reader 헤드 그룹 구조로 드래프터 KV를 상수(2.5 MiB)로 묶어, 타깃 모델의 단일 검증 패스 효율을 장문 끝까지 유지합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.45079",
+        "link": "https://arxiv.org/html/2612.45079v1"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "2026-12-31-lossslice-2612-46746",
+    "date": "2026-12-31",
+    "category": "논문",
+    "title": "LossSlice: Shared-KV 트랜스포머의 문맥 접근·토큰 업데이트 분리",
+    "summary": "32K LoRA 업데이트 1.54배, Gemma-4-E4B 검색·코딩 파인튜닝 1.47배·1.37배 가속.",
+    "tags": [
+      "KV Cache",
+      "Shared-KV",
+      "Training"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>멀티턴 에이전트 학습(검색·코딩)에서는 전체 토큰의 <strong>9~15%</strong>만 실제 loss에 기여하고 나머지는 긴 도구 출력입니다. <strong>LossSlice</strong>는 Shared-KV 트랜스포머의 특성을 이용해 <strong>Producer(전체 시퀀스 KV 생성)</strong>와 <strong>Reader(손실 위치에 필요한 토큰만 선택적 업데이트)</strong>를 분리, 수학적 기울기 등가성을 유지하면서 학습을 가속합니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 184\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">LossSlice: Shared-KV 트랜스포머의 문맥 접근 ↔ 토큰 업데이트 분리</text>\n  <rect x=\"20\" y=\"46\" width=\"200\" height=\"62\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"120\" y=\"70\" fill=\"#a5b4fc\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">Lower Producer Layers</text>\n  <text x=\"120\" y=\"90\" fill=\"#e5e7eb\" font-size=\"10\" text-anchor=\"middle\">전체 시퀀스 처리 → Shared KV 생성</text>\n  <line x1=\"220\" y1=\"77\" x2=\"252\" y2=\"77\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <polygon points=\"252,73 260,77 252,81\" fill=\"#818cf8\"/>\n  <rect x=\"260\" y=\"46\" width=\"188\" height=\"62\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"70\" fill=\"#34d399\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">Dependency Tracer</text>\n  <text x=\"354\" y=\"90\" fill=\"#e5e7eb\" font-size=\"10\" text-anchor=\"middle\">Loss 위치(9~15%) 역추적 슬라이싱</text>\n  <line x1=\"448\" y1=\"77\" x2=\"480\" y2=\"77\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"480,73 488,77 480,81\" fill=\"#34d399\"/>\n  <rect x=\"488\" y=\"46\" width=\"172\" height=\"62\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"574\" y=\"70\" fill=\"#fbbf24\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">Upper Reader Layers</text>\n  <text x=\"574\" y=\"90\" fill=\"#e5e7eb\" font-size=\"10\" text-anchor=\"middle\">필수 위치만 업데이트 (All-to-All 균형)</text>\n\n  <rect x=\"20\" y=\"124\" width=\"640\" height=\"46\" rx=\"8\" fill=\"#181b2a\" stroke=\"rgba(255,255,255,0.1)\"/>\n  <text x=\"180\" y=\"146\" fill=\"#34d399\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">Gemma-4-E4B (Read-only)</text>\n  <text x=\"180\" y=\"162\" fill=\"#d1d5db\" font-size=\"10\" text-anchor=\"middle\">Search 1.47× · Code 1.37× · GRPO 1.20×</text>\n  <line x1=\"340\" y1=\"132\" x2=\"340\" y2=\"164\" stroke=\"rgba(255,255,255,0.15)\"/>\n  <text x=\"500\" y=\"146\" fill=\"#a5b4fc\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">DeepSeek-V4.1-Flash (1-Window Replay)</text>\n  <text x=\"500\" y=\"162\" fill=\"#d1d5db\" font-size=\"10\" text-anchor=\"middle\">업데이트 79.3%→26.2% · 32K LoRA 1.54× (편차 94% 제거)</text>\n</svg></div>\n<h3>벤치마크 결과</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:0.9rem;\">\n  <thead><tr style=\"border-bottom:1px solid rgba(255,255,255,0.16);text-align:left;\"><th style=\"padding:7px;\">모델</th><th style=\"padding:7px;\">태스크</th><th style=\"padding:7px;\">가속 / 절감</th></tr></thead>\n  <tbody>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">Gemma-4-E4B</td><td style=\"padding:7px;\">Search / Coding SFT (3 epoch)</td><td style=\"padding:7px;\"><strong>1.47× / 1.37×</strong> (5.15h·4.67h 절약, 완전 무손실)</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">Gemma-4-E4B</td><td style=\"padding:7px;\">Online GRPO 정책 업데이트</td><td style=\"padding:7px;\"><strong>1.20×</strong> (Learner 1.19×, Iteration 1.06×)</td></tr>\n    <tr><td style=\"padding:7px;\">DeepSeek-V4.1-Flash</td><td style=\"padding:7px;\">32K LoRA (1-Window Replay)</td><td style=\"padding:7px;\"><strong>1.54×</strong> (Reader 업데이트 79.3%→26.2%, 편차 94% 제거)</td></tr>\n  </tbody>\n</table>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.46746",
+        "link": "https://arxiv.org/html/2612.46746v1"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "2026-12-31-dstream-2612-46599",
+    "date": "2026-12-31",
+    "category": "논문",
+    "title": "DStream: 스트리밍 타깃 특징 기반 병렬 추측 디코딩",
+    "summary": "검증 중 스트리밍되는 타깃 특징을 점진 반영해 병렬 초안과 정제를 단일 검증 패스에 중첩.",
+    "tags": [
+      "LLM Architecture",
+      "Speculative Decoding"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p><strong>DStream</strong>은 검증(verification) 도중 스트리밍되는 타깃 모델의 특징(target features)을 점진적으로 반영해, <strong>병렬 초안 생성(drafting)</strong>과 <strong>정제(refinement)</strong>를 단일 검증 패스에 중첩하는 병렬 추측 디코딩 기법입니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 152\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">DStream: 검증 중 스트리밍 타깃 특징 중첩 실행</text>\n  <rect x=\"20\" y=\"50\" width=\"290\" height=\"36\" rx=\"6\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"165\" y=\"72\" fill=\"#a5b4fc\" font-size=\"10.5\" text-anchor=\"middle\">Target Verify Pass (특징 스트리밍 출력)</text>\n  <rect x=\"120\" y=\"96\" width=\"290\" height=\"36\" rx=\"6\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"265\" y=\"118\" fill=\"#34d399\" font-size=\"10.5\" text-anchor=\"middle\">Parallel Draft + Refinement (점진 반영 중첩)</text>\n  <line x1=\"200\" y1=\"86\" x2=\"200\" y2=\"96\" stroke=\"#f59e0b\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/>\n  <rect x=\"440\" y=\"50\" width=\"220\" height=\"82\" rx=\"8\" fill=\"#1f2337\" stroke=\"rgba(255,255,255,0.12)\"/>\n  <text x=\"550\" y=\"84\" fill=\"#f3f4f6\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">핵심 이득</text>\n  <text x=\"550\" y=\"106\" fill=\"#9ca3af\" font-size=\"10\" text-anchor=\"middle\">초안-검증 직렬 대기 구간 축소</text>\n</svg></div>\n<h3>원문 안내</h3>\n<p>상세 벤치마크·알고리즘 수치는 <a href=\"https://arxiv.org/html/2612.46599\" target=\"_blank\" rel=\"noopener noreferrer\">arXiv:2612.46599</a> 원문에서 확인할 수 있습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.46599",
+        "link": "https://arxiv.org/html/2612.46599"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "2026-12-31-ruler-si-2612-43788",
+    "date": "2026-12-31",
+    "category": "논문",
+    "title": "Ruler-SI: 자기개선 에이전트를 위한 노이즈 보정 적응형 검증",
+    "summary": "평가 노이즈에 따라 검증 태스크 예산을 적응 배분해 평가 토큰 35% 절감.",
+    "tags": [
+      "AI Harness",
+      "Self-Improvement",
+      "Evaluation"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>자기개선(Self-Improvement) 에이전트는 하네스·프롬프트 수정안의 우열을 가릴 때 평가 노이즈 때문에 불필요한 태스크를 과다 실행하거나 노이즈를 실제 개선으로 오판합니다. <strong>Ruler-SI</strong>는 관측된 점수 차이를 노이즈로 정규화해 예산을 적응 배분하는 플러그인 검증 프레임워크로, <strong>평가 토큰 35% 절감</strong>과 동등한 테스트 성능을 달성했습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 156\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">Ruler-SI 노이즈 보정 적응형 검증 파이프라인</text>\n  <rect x=\"20\" y=\"48\" width=\"145\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"92\" y=\"72\" fill=\"#a5b4fc\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">후보 하네스/프롬프트</text>\n  <text x=\"92\" y=\"90\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">Meta-Harness·SkillOpt 등</text>\n  <line x1=\"165\" y1=\"78\" x2=\"191\" y2=\"78\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <polygon points=\"191,74 199,78 191,82\" fill=\"#818cf8\"/>\n  <rect x=\"199\" y=\"48\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"274\" y=\"72\" fill=\"#fbbf24\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">노이즈 정규화 조기 기각</text>\n  <text x=\"274\" y=\"90\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">열세 후보 조기 중단</text>\n  <line x1=\"349\" y1=\"78\" x2=\"375\" y2=\"78\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <polygon points=\"375,74 383,78 375,82\" fill=\"#f59e0b\"/>\n  <rect x=\"383\" y=\"48\" width=\"136\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"451\" y=\"72\" fill=\"#34d399\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">학습된 정지 게이트</text>\n  <text x=\"451\" y=\"90\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">박빙 비교에만 예산 집중</text>\n  <line x1=\"519\" y1=\"78\" x2=\"545\" y2=\"78\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"545,74 553,78 545,82\" fill=\"#34d399\"/>\n  <rect x=\"553\" y=\"48\" width=\"107\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#a855f7\" stroke-width=\"1.5\"/>\n  <text x=\"606\" y=\"72\" fill=\"#c084fc\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">최종 선택</text>\n  <text x=\"606\" y=\"90\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">불확실성 반영</text>\n  <text x=\"340\" y=\"138\" fill=\"#34d399\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\">평가 토큰 -35% · 동일 예산 대비 고정 예산 +21%p · 기존 통계 검정 대비 +31%p 이상 보존</text>\n</svg></div>\n<h3>검증 범위</h3>\n<p>4개 옵티마이저(Meta-Harness, SkillOpt, HarnessFix, TextGrad), 4개 벤치마크(HotpotQA, HoVer, BFCL 등), 2개 백본 모델에서 기존 GEPA·RRSI·HarnessBank·PACE 통계 게이트 대비 일관된 예산 효율을 확인했습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "HF Papers 2612.43788",
+        "link": "https://huggingface.co/papers/2612.43788"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "2026-12-31-streamevolve-2612-46088",
+    "date": "2026-12-31",
+    "category": "논문",
+    "title": "StreamEvolve: 메모리 증강 스트리밍 비디오 에이전트 하네스 진화",
+    "summary": "도구·스킬 하네스 자율 진화로 벤치마크 특화 튜닝 없이 전이 가능한 메모리 접근 역량 확보.",
+    "tags": [
+      "AI Harness",
+      "Memory System"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p><strong>StreamEvolve</strong>는 메모리 증강 스트리밍 비디오 에이전트에서 모델 가중치를 벤치마크에 맞춰 미세조정하는 대신, <strong>도구·스킬 하네스 자체를 자율 진화</strong>시켜 다른 태스크로 전이 가능한 장기 메모리 접근 역량을 확보합니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 130\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">StreamEvolve: 하네스 자율 진화 루프</text>\n  <rect x=\"20\" y=\"52\" width=\"145\" height=\"54\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"92\" y=\"83\" fill=\"#a5b4fc\" font-size=\"10.5\" text-anchor=\"middle\">스트리밍 비디오 입력</text>\n  <line x1=\"165\" y1=\"79\" x2=\"195\" y2=\"79\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <polygon points=\"195,75 203,79 195,83\" fill=\"#818cf8\"/>\n  <rect x=\"203\" y=\"52\" width=\"210\" height=\"54\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"308\" y=\"75\" fill=\"#34d399\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">도구·스킬 하네스 자율 진화</text>\n  <text x=\"308\" y=\"93\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">메모리 접근·검색 전략 갱신</text>\n  <line x1=\"413\" y1=\"79\" x2=\"443\" y2=\"79\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"443,75 451,79 443,83\" fill=\"#34d399\"/>\n  <rect x=\"451\" y=\"52\" width=\"209\" height=\"54\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"555\" y=\"83\" fill=\"#fbbf24\" font-size=\"10.5\" text-anchor=\"middle\">비특화 전이 메모리 역량</text>\n</svg></div>\n<h3>원문 안내</h3>\n<p>상세 실험 및 코드는 <a href=\"https://arxiv.org/abs/2612.46088\" target=\"_blank\" rel=\"noopener noreferrer\">arXiv:2612.46088</a>에서 확인 가능합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.46088",
+        "link": "https://arxiv.org/abs/2612.46088"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "2026-12-31-wetrain-2612-45090",
+    "date": "2026-12-31",
+    "category": "논문",
+    "title": "WeTrain: 에이전트 네이티브 학습 제어 평면 분리",
+    "summary": "분산 학습 엔진과 외부 에이전트 개입 제어 평면을 분리해 복제본 간 파라미터 불일치를 0으로 제거.",
+    "tags": [
+      "AI Harness",
+      "Distributed Training"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p><strong>WeTrain</strong>은 분산 학습 엔진(Data Plane)과 외부 에이전트가 개입하는 제어 평면(Control Plane)을 엄격히 분리해, 에이전트 네이티브 학습 과정에서 발생하던 <strong>복제본 간 파라미터 불일치를 0으로 제거</strong>합니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 176\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">WeTrain: 에이전트 제어 평면 ↔ 분산 학습 엔진 분리</text>\n  <rect x=\"20\" y=\"48\" width=\"640\" height=\"40\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"340\" y=\"72\" fill=\"#a5b4fc\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\">Control Plane — 외부 에이전트 개입·스케줄링·하이퍼파라미터 제어</text>\n  <line x1=\"340\" y1=\"88\" x2=\"340\" y2=\"108\" stroke=\"#34d399\" stroke-width=\"1.6\"/>\n  <polygon points=\"336,108 344,108 340,116\" fill=\"#34d399\"/>\n  <rect x=\"20\" y=\"116\" width=\"640\" height=\"44\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"340\" y=\"142\" fill=\"#34d399\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\">Distributed Training Engine (Replica Sync · 파라미터 불일치 = 0)</text>\n</svg></div>\n<h3>원문 안내</h3>\n<p>상세 설계는 <a href=\"https://huggingface.co/papers/2612.45090\" target=\"_blank\" rel=\"noopener noreferrer\">HF Papers 2612.45090</a>에서 확인할 수 있습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "HF Papers 2612.45090",
+        "link": "https://huggingface.co/papers/2612.45090"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "2026-12-31-echocua-2612-47105",
+    "date": "2026-12-31",
+    "category": "논문",
+    "title": "EchoCUA: 토큰·스크린샷 무손실 추측 기반 CUA 가속",
+    "summary": "초기 응답 재사용(EchoTree)으로 디코딩 1.55~3.09배 가속, 엔드투엔드 작업 시간 39.7~53.8% 단축.",
+    "tags": [
+      "AI Harness",
+      "Speculative Decoding"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p><strong>EchoCUA</strong>는 Computer-Use Agent(CUA)의 디코딩 지연과 스크린샷 반복 처리 비용을 동시에 줄이기 위해, <strong>이전 응답에서 검색한 후보 시퀀스(EchoTree)</strong>와 <strong>경량 드래프트 모델의 예측</strong>을 하나의 무손실 추측 트리(speculation tree)로 병합합니다. OSWorld·MobileWorld에서 디코딩 <strong>1.55~3.09× 가속</strong>, 엔드투엔드 작업 시간 <strong>39.7~53.8% 단축</strong>을 기록했습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 164\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">EchoCUA 무손실 추측 트리 병합 구조 (OSWorld · MobileWorld)</text>\n  <rect x=\"20\" y=\"44\" width=\"180\" height=\"44\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"110\" y=\"70\" fill=\"#a5b4fc\" font-size=\"10.5\" font-weight=\"600\" text-anchor=\"middle\">이전 응답 후보 (EchoTree)</text>\n  <rect x=\"20\" y=\"102\" width=\"180\" height=\"44\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"110\" y=\"128\" fill=\"#fbbf24\" font-size=\"10.5\" font-weight=\"600\" text-anchor=\"middle\">경량 드래프트 모델 후보</text>\n  <line x1=\"200\" y1=\"66\" x2=\"255\" y2=\"94\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <line x1=\"200\" y1=\"124\" x2=\"255\" y2=\"98\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <rect x=\"255\" y=\"64\" width=\"175\" height=\"64\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.6\"/>\n  <text x=\"342\" y=\"92\" fill=\"#34d399\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">Speculation Tree 병합</text>\n  <text x=\"342\" y=\"110\" fill=\"#d1d5db\" font-size=\"9.8\" text-anchor=\"middle\">토큰 + 스크린샷 무손실 검증</text>\n  <line x1=\"430\" y1=\"96\" x2=\"462\" y2=\"96\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"462,92 470,96 462,100\" fill=\"#34d399\"/>\n  <rect x=\"470\" y=\"64\" width=\"190\" height=\"64\" rx=\"8\" fill=\"#181b2a\" stroke=\"#a855f7\" stroke-width=\"1.5\"/>\n  <text x=\"565\" y=\"90\" fill=\"#c084fc\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">디코딩 1.55~3.09×</text>\n  <text x=\"565\" y=\"110\" fill=\"#e5e7eb\" font-size=\"10\" text-anchor=\"middle\">E2E 시간 39.7~53.8% 단축</text>\n</svg></div>\n<h3>실무 시사점</h3>\n<p>GUI 에이전트는 유사한 레이아웃·메뉴·액션 시퀀스가 반복되는 특성이 강하므로, 출력 분포를 깨뜨리지 않는 <strong>무손실 추측 디코딩(EchoTree)</strong>이 실제 작업 지연시간을 절반 가까이 줄이는 데 효과적입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.47105",
+        "link": "https://arxiv.org/html/2612.47105v1"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
+  {
+    "id": "2026-12-31-tandemmem-2612-46241",
+    "date": "2026-12-31",
+    "category": "논문",
+    "title": "TandemMem: 다자간 대화를 위한 희소 쓰기·병렬 읽기 메모리",
+    "summary": "희소 쓰기와 병렬 읽기 구조로 장기 다자간 대화의 맥락 정확도와 메모리 효율 개선.",
+    "tags": [
+      "Memory System",
+      "LLM Architecture"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p><strong>TandemMem</strong>은 장기 다자간(multi-party) 대화에서 <strong>희소 쓰기(sparse write)</strong>와 <strong>병렬 읽기(parallel read)</strong> 구조를 결합해 화자·맥락 추적 정확도와 메모리 효율을 동시에 개선한 메모리 아키텍처입니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 130\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">TandemMem: 희소 쓰기 · 병렬 읽기 메모리 흐름</text>\n  <rect x=\"20\" y=\"50\" width=\"175\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"107\" y=\"75\" fill=\"#a5b4fc\" font-size=\"10.5\" font-weight=\"600\" text-anchor=\"middle\">다자간 대화 스트림</text>\n  <text x=\"107\" y=\"93\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">Sparse Write (선별 저장)</text>\n  <line x1=\"195\" y1=\"79\" x2=\"232\" y2=\"79\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <polygon points=\"232,75 240,79 232,83\" fill=\"#818cf8\"/>\n  <rect x=\"240\" y=\"50\" width=\"190\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"335\" y=\"75\" fill=\"#34d399\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">Tandem 메모리 뱅크</text>\n  <text x=\"335\" y=\"93\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">압축·색인 유지</text>\n  <line x1=\"430\" y1=\"79\" x2=\"467\" y2=\"79\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"467,75 475,79 467,83\" fill=\"#34d399\"/>\n  <rect x=\"475\" y=\"50\" width=\"185\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"567\" y=\"75\" fill=\"#fbbf24\" font-size=\"10.5\" font-weight=\"600\" text-anchor=\"middle\">Parallel Read</text>\n  <text x=\"567\" y=\"93\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">장기 맥락 정확도·효율 개선</text>\n</svg></div>\n<h3>원문 안내</h3>\n<p>상세 구현 및 평가는 <a href=\"https://arxiv.org/html/2612.46241v1\" target=\"_blank\" rel=\"noopener noreferrer\">arXiv:2612.46241v1</a>에서 확인 가능합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "arXiv:2612.46241",
+        "link": "https://arxiv.org/html/2612.46241v1"
+      }
+    ],
+    "file": "./data/briefings/papers.json"
+  },
   {
     "id": "paper-2612-44407",
     "date": "2026-12-30",
@@ -96,7 +302,7 @@
       "KV Cache",
       "arXiv"
     ],
-    "content": "<h3>핵심 내용</h3><p>시각 쿼리는 상수 상태 Linear Attention으로, 텍스트는 정확한 causal softmax로 라우팅하는 모달리티 인지 하이브리드 어텐션 HLWA를 제안했습니다(전체 어텐션 레이어 25% 유지). 64K 토큰 기준 HyLin-7B는 프리필 2.1배·디코드 3.6배 가속 및 메모리 3.4배 절감을 달성했습니다.</p>",
+    "content": "<h3>핵심 요약</h3>\n<p><strong>HyLin</strong>(arXiv:2612.41283)은 장문 비전-언어 모델(VLM)의 시각 토큰에는 <strong>Linear Attention(전역 시각 압축)</strong>, 텍스트 토큰에는 <strong>Causal Text Attention</strong>을 적용하는 모달리티 인식 하이브리드 어텐션입니다. <strong>HyLin-7B</strong>는 64K 토큰 기준 Full-Attention 교사 모델 대비 <strong>Prefill 2.1× · Decode 3.6× 가속</strong> 및 <strong>메모리 3.4× 절감</strong>을 달성했습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 172\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">HyLin 64K VLM 성능 개선 &amp; 4단계 캘리브레이션</text>\n  <rect x=\"20\" y=\"46\" width=\"198\" height=\"62\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"119\" y=\"71\" fill=\"#a5b4fc\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">Prefill 가속</text>\n  <text x=\"119\" y=\"94\" fill=\"#f3f4f6\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">2.1×</text>\n  <rect x=\"241\" y=\"46\" width=\"198\" height=\"62\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"340\" y=\"71\" fill=\"#34d399\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">Decode 가속</text>\n  <text x=\"340\" y=\"94\" fill=\"#f3f4f6\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">3.6×</text>\n  <rect x=\"462\" y=\"46\" width=\"198\" height=\"62\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"561\" y=\"71\" fill=\"#fbbf24\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">메모리 절감</text>\n  <text x=\"561\" y=\"94\" fill=\"#f3f4f6\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">3.4×</text>\n  <text x=\"340\" y=\"136\" fill=\"#9ca3af\" font-size=\"10.2\" text-anchor=\"middle\">4단계 학습: ① 레이어별 출력 보정 → ② Full-Attention 레이어 선택 → ③ 지식 증류 → ④ 생성 미세조정</text>\n  <text x=\"340\" y=\"156\" fill=\"#a5b4fc\" font-size=\"10\" text-anchor=\"middle\">비디오-DiT 확장: HunyuanVideo-13B 1.94× 가속 (경쟁력 있는 VBench 품질 유지)</text>\n</svg></div>",
     "papers": [],
     "resources": [
       {
@@ -181,7 +387,7 @@
       "메모리 시스템",
       "arXiv"
     ],
-    "content": "<h3>핵심 내용</h3><p>긴 컨텍스트 LLM 추론의 메모리 대역폭 병목을 줄이기 위해 GPU와 Processing-in-Memory(PIM)를 투명하고 적응적으로 결합하는 하드웨어 아키텍처를 제안했습니다(ICCD 2026 채택).</p>",
+    "content": "<h3>핵심 요약</h3>\n<p><strong>LLM-PTP</strong>(ICCD 2026 채택, arXiv:2612.36251)는 장문 LLM 추론의 메모리 대역폭 병목을 완화하기 위한 <strong>투명·적응형 GPU+PIM(Processing-in-Memory) 공동 설계</strong> 아키텍처입니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 152\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">LLM-PTP: 투명·적응형 GPU + PIM 오프로딩 구조</text>\n  <rect x=\"20\" y=\"48\" width=\"285\" height=\"62\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"162\" y=\"73\" fill=\"#a5b4fc\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">GPU (고연산 밀도 단계)</text>\n  <text x=\"162\" y=\"92\" fill=\"#d1d5db\" font-size=\"9.8\" text-anchor=\"middle\">Prefill · QKV 프로젝션 · FFN 연산</text>\n  <line x1=\"305\" y1=\"79\" x2=\"355\" y2=\"79\" stroke=\"#34d399\" stroke-width=\"1.6\"/>\n  <polygon points=\"355,75 363,79 355,83\" fill=\"#34d399\"/>\n  <polygon points=\"313,75 305,79 313,83\" fill=\"#34d399\"/>\n  <rect x=\"363\" y=\"48\" width=\"297\" height=\"62\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"511\" y=\"73\" fill=\"#34d399\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">PIM (고대역폭 메모리 내부 연산)</text>\n  <text x=\"511\" y=\"92\" fill=\"#d1d5db\" font-size=\"9.8\" text-anchor=\"middle\">장문 KV Attention · 메모리 바운드 디코딩</text>\n  <text x=\"340\" y=\"135\" fill=\"#9ca3af\" font-size=\"10\" text-anchor=\"middle\">상세 성능 수치는 arXiv:2612.36251 (ICCD 2026, 6쪽·8도표) 원문 참조</text>\n</svg></div>",
     "papers": [],
     "resources": [
       {
@@ -245,7 +451,7 @@
       "Ascend",
       "arXiv"
     ],
-    "content": "<h3>핵심 내용</h3><p>다중 사용자 에이전트 서버의 고정된 HBM·DRAM 예산에서 캐시 축출로 인한 재연산을 줄이는 세션 인지형 KV 쓰기 허용 정책입니다. 고경합 재현 실험에서 DRAM 쓰기 57.57%·프리필 토큰 17.50%를 절감했고, 실측 P95 기준 TTFT 19.50%·종단 간 지연 18.75%를 단축했습니다.</p>",
+    "content": "<h3>핵심 요약</h3>\n<p><strong>KV Revisit</strong>(arXiv:2612.36911)는 다중 사용자 <strong>Ascend 어플라이언스</strong> 환경에서 호스트 DRAM 쓰기 압력이 감지될 때, <strong>재방문 거리(revisit distance)가 호스트 캐시 용량보다 짧은 세션</strong>을 우선 보존해 불필요한 KV 쓰기를 줄이고 재사용률을 높이는 스케줄링 기법입니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 130\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">KV Revisit: DRAM 쓰기 압력 기반 세션 우선순위 정책</text>\n  <rect x=\"20\" y=\"48\" width=\"195\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"117\" y=\"73\" fill=\"#fbbf24\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">DRAM 쓰기 압력 감지</text>\n  <text x=\"117\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">확인된(Confirmed) 쓰기량 추적</text>\n  <line x1=\"215\" y1=\"78\" x2=\"250\" y2=\"78\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <polygon points=\"250,74 258,78 250,82\" fill=\"#f59e0b\"/>\n  <rect x=\"258\" y=\"48\" width=\"205\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"73\" fill=\"#34d399\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">재방문 거리 &lt; 캐시 용량</text>\n  <text x=\"360\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">적중 가능 세션만 유지 (Write Less)</text>\n  <line x1=\"463\" y1=\"78\" x2=\"498\" y2=\"78\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"498,74 506,78 498,82\" fill=\"#34d399\"/>\n  <rect x=\"506\" y=\"48\" width=\"154\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"583\" y=\"73\" fill=\"#a5b4fc\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">Reuse More</text>\n  <text x=\"583\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">다중 사용자 캐시 효율↑</text>\n</svg></div>",
     "papers": [],
     "resources": [
       {

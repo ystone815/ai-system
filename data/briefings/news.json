@@ -1,4 +1,230 @@
-[{"id":"2026-12-31-qwen-image-3-5","date":"2026-12-31","category":"AI 뉴스·모델","title":"Alibaba Qwen-Image-3.5 출시: 100회 이상 반복 편집 체인 지원","summary":"Image Edit Arena 1,481점, 1K 출력 $0.012, 최대 10장 참조 이미지·투명 배경 지원(QwenCloud 호스팅 전용).","tags":["Alibaba","Qwen","Image Editing","Chinese AI"],"content":"<p>Alibaba가 100회 이상 반복 편집 체인을 지원하는 Qwen-Image-3.5를 출시했습니다. Image Edit Arena 1,481점, 1K 출력 $0.012, 최대 10장 참조 이미지·투명 배경을 지원하며 QwenCloud 호스팅 전용으로 제공됩니다.</p>","papers":[],"resources":[{"title":"Alibaba Cloud Docs","link":"https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5"},{"title":"MarkTechPost","link":"https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"}],"file":"./data/briefings/news.json"},{"id":"2026-12-31-deepseek-kimi-ascend-950dt","date":"2026-12-31","category":"AI 뉴스·모델","title":"DeepSeek V4.1-Flash·Moonshot Kimi, 화웨이 Ascend 950DT 도입 확산","summary":"V4.1-Flash가 Nvidia GPU와 Ascend 950DT에서 공동 학습됐으며, DeepInfer 오프피크 매출은 SM100 대비 약 37% 수준.","tags":["DeepSeek","Kimi","Huawei","Ascend 950DT"],"content":"<p>DeepSeek V4.1-Flash가 Nvidia GPU와 화웨이 Ascend 950DT에서 공동 학습됐으며 Moonshot Kimi 등 중국 AI 기업들의 도입이 확산되고 있습니다. DeepInfer 오프피크 매출은 SM100 대비 약 37% 수준입니다.</p>","papers":[],"resources":[{"title":"Huawei Central","link":"https://www.huaweicentral.com/deepseek-moonshot-and-more-choosing-huawei-ai-chips-to-rival-nvidia/"},{"title":"Nikkei Notes","link":"https://kenxu.net/en/blog/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance/"}],"file":"./data/briefings/news.json"},{"id":"2026-12-31-llada3-0-live","date":"2026-12-31","category":"AI 뉴스·모델","title":"Ant Group InclusionAI, 전이중 음성 모델 LLaDA3.0-Live 오픈소스 공개","summary":"7.9B MoE(1.3B 활성, Apache-2.0) 전이중 음성-음성 모델, Full-Duplex-Bench v3 53.0%, 인터럽트 재개 990ms.","tags":["InclusionAI","LLaDA","Full-Duplex","MoE"],"content":"<p>Ant Group InclusionAI가 7.9B MoE(1.3B 활성, Apache-2.0) 전이중 음성-음성 모델 LLaDA3.0-Live를 오픈소스로 공개했습니다. Full-Duplex-Bench v3 53.0%, 인터럽트 재개 990ms를 기록했습니다.</p>","papers":[],"resources":[{"title":"Hugging Face","link":"https://huggingface.co/inclusionAI/LLaDA3.0-Live"},{"title":"AI Compass","link":"https://ashutoshai.com/ai-compass/2026/12/29/inclusionai-llada3-0-live-duplex-speech/"}],"file":"./data/briefings/news.json"},{"id":"2026-12-31-google-gemini-4-code-breach","date":"2026-12-31","category":"AI 뉴스·모델","title":"Google, Gemini 4 Carbon·Hydrogen 코드 유출 해킹 공시","summary":"12월 24~25일 직원 자격증명 취약점을 통한 테스트 환경 침해로 코드 탈취. 고객·학습 데이터 및 모델 변조 없음.","tags":["Google","Gemini 4","Security"],"content":"<p>Google이 12월 24~25일 직원 자격증명 취약점을 통한 테스트 환경 침해로 Gemini 4 Carbon·Hydrogen 코드가 유출됐다고 공시했습니다. 고객·학습 데이터 및 모델 변조는 없습니다.</p>","papers":[],"resources":[{"title":"Fortune","link":"https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/"},{"title":"BNN Bloomberg","link":"https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/30/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says/"}],"file":"./data/briefings/news.json"},{"id":"2026-12-31-huawei-1t-yuan-ascend-950","date":"2026-12-31","category":"칩·반도체","title":"화웨이 2026년 매출 1조 위안 돌파 전망·Ascend 950 대규모 서비스","summary":"신년사에서 매출 1조 위안 돌파와 Ascend 950 대규모 가동 언급, 첨단 공정·장비 공급 긴장 장기화 경고.","tags":["Huawei","Ascend 950","AI Chips"],"content":"<p>화웨이가 신년사에서 2026년 매출 1조 위안 돌파와 Ascend 950 대규모 가동을 언급했으며, 첨단 공정·장비 공급 긴장의 장기화를 경고했습니다.</p>","papers":[],"resources":[{"title":"ChosunBiz","link":"https://biz.chosun.com/en/en-it/2026/12/30/D2P6D4ZTXFAXHPMUYKLM3PLMNU/"},{"title":"BigGo Finance","link":"https://finance.biggo.com/news/84897551-abf9-425e-9fd6-23be87e270d4"}],"file":"./data/briefings/news.json"},{"id":"2026-12-31-oracle-broadcom-jalapeno-loan","date":"2026-12-31","category":"칩·반도체","title":"Oracle–Broadcom, OpenAI 'Jalapeño' 칩 최대 $157억 벤더 파이낸싱 보도","summary":"Oracle·Broadcom 공시의 $15.7B 대출이 OpenAI 맞춤형 추론 칩 Jalapeño 구매 후 재임대 구조와 연결됐다는 보도.","tags":["Oracle","Broadcom","OpenAI","ASIC"],"content":"<p>Oracle·Broadcom 공시의 최대 $15.7B 대출이 OpenAI 맞춤형 추론 칩 Jalapeño 구매 후 재임대 구조와 연결됐다는 보도가 나왔습니다.</p>","papers":[],"resources":[{"title":"Briefs Finance","link":"https://www.briefs.co/news/broadcom-to-fund-oracle-s-up-to-15-7b-purchase-of-openai-jal/"},{"title":"AgentLocker","link":"https://agentlocker.ai/news/oracle-to-borrow-up-to-15-7-billion-from-broadcom-to-buy-openai-chips-report"}],"file":"./data/briefings/news.json"},{"id":"2026-12-31-trendforce-1q27-dram-nand-split","date":"2026-12-31","category":"메모리·스토리지","title":"TrendForce 1Q27: DRAM +3~8% vs NAND -3~8%, 기업용 SSD만 보합","summary":"미 수출통제·소비재 부진 속에서도 북미 CSP 수요가 받치는 eSSD만 보합 예상. NAND는 기존 0~-5%에서 하향 조정.","tags":["TrendForce","DRAM","NAND","eSSD"],"content":"<p>TrendForce가 1Q27 DRAM 가격을 +3~8%, NAND 가격을 -3~8%(기존 0~-5%에서 하향 조정)로 전망했습니다. 미 수출통제·소비재 부진 속에서도 북미 CSP 수요가 받치는 기업용 SSD(eSSD)만 보합이 예상됩니다.</p>","papers":[],"resources":[{"title":"TrendForce","link":"https://www.trendforce.com/presscenter/news/20261229-13376.html"},{"title":"VLSI Korea","link":"https://www.vlsi.kr/en/dram-nand-3-8-1q27-factcheck-en/"}],"file":"./data/briefings/news.json"},{"id":"2026-12-31-korea-semi-nov26-inventory","date":"2026-12-31","category":"메모리·스토리지","title":"한국 11월 반도체 생산 +21.5%, 출하 +9.2%, 재고 +45.7% YoY","summary":"생산-출하 격차 36.5%p로 재고 증가. 설비·기계류 투자는 +27.1% YoY로 생산능력 확충 지속.","tags":["Korea","Semiconductor","Inventory"],"content":"<p>한국 11월 반도체 생산이 +21.5%, 출하가 +9.2%, 재고가 +45.7% YoY를 기록했습니다. 생산-출하 격차 36.5%p로 재고가 증가했으며 설비·기계류 투자는 +27.1% YoY로 생산능력 확충이 이어지고 있습니다.</p>","papers":[],"resources":[{"title":"VLSI Korea","link":"https://www.vlsi.kr/en/korea-semi-production-nov26-mb-en/"}],"file":"./data/briefings/news.json"},{"id":"2026-12-31-cxmt-pentagon-list-removed","date":"2026-12-31","category":"메모리·스토리지","title":"미 국방부, 중국 DRAM 기업 CXMT 군사기업 명단에서 제외","summary":"법원 판결 이행에 따른 제외(재등재 가능성 잔존). 글로벌 DRAM 경쟁 우려로 메모리 주가 부담.","tags":["CXMT","DRAM","Geopolitics"],"content":"<p>미 국방부가 법원 판결 이행에 따라 중국 DRAM 기업 CXMT를 군사기업 명단에서 제외했습니다(재등재 가능성 잔존). 글로벌 DRAM 경쟁 우려로 메모리 주가에 부담이 되고 있습니다.</p>","papers":[],"resources":[{"title":"ThePrint","link":"https://theprint.in/world/chinese-memory-firm-cxmt-removed-from-pentagon-blacklist/3139308/"},{"title":"StockTitan","link":"https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"}],"file":"./data/briefings/news.json"},
+[
+  {
+    "id": "2026-12-31-qwen-image-3-5",
+    "date": "2026-12-31",
+    "category": "AI 뉴스·모델",
+    "title": "Alibaba Qwen-Image-3.5 출시: 100회 이상 반복 편집 체인 지원",
+    "summary": "Image Edit Arena 1,481점, 1K 출력 $0.012, 최대 10장 참조 이미지·투명 배경 지원(QwenCloud 호스팅 전용).",
+    "tags": [
+      "Alibaba",
+      "Qwen",
+      "Image Editing",
+      "Chinese AI"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>Alibaba가 <strong>100회 이상 반복 편집 체인</strong>을 겨냥한 호스팅 전용 이미지 모델 <strong>Qwen-Image-3.5</strong>를 출시했습니다. <strong>Image Edit Arena 1,481점</strong>(블라인드 4,537표, ±12, 공동 3위)으로 전작 Qwen-Image-2.1(1,363점) 대비 <strong>+118점</strong> 상승했으며, 1K 출력 가격은 장당 <strong>$0.012</strong>입니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 148\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">Qwen-Image-3.5 Stateless 멀티턴 편집 루프 &amp; 비용 구조</text>\n  <rect x=\"20\" y=\"48\" width=\"155\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"97\" y=\"73\" fill=\"#a5b4fc\" font-size=\"10.5\" font-weight=\"600\" text-anchor=\"middle\">Round N 입력</text>\n  <text x=\"97\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">참조 최대 10장 ($0.008/장)</text>\n  <line x1=\"175\" y1=\"77\" x2=\"215\" y2=\"77\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <polygon points=\"215,73 223,77 215,81\" fill=\"#818cf8\"/>\n  <rect x=\"223\" y=\"48\" width=\"195\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"72\" fill=\"#34d399\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">Qwen-Image-3.5 API</text>\n  <text x=\"320\" y=\"90\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">이력 미저장 · 1K $0.012 / 2K $0.024</text>\n  <line x1=\"418\" y1=\"77\" x2=\"458\" y2=\"77\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"458,73 466,77 458,81\" fill=\"#34d399\"/>\n  <rect x=\"466\" y=\"48\" width=\"194\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"563\" y=\"72\" fill=\"#fbbf24\" font-size=\"10.5\" font-weight=\"600\" text-anchor=\"middle\">결과 URL (24시간 만료)</text>\n  <text x=\"563\" y=\"90\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">외부 저장 후 다음 라운드 재전송</text>\n  <text x=\"340\" y=\"132\" fill=\"#9ca3af\" font-size=\"10.2\" text-anchor=\"middle\">1회 1K 편집 총비용: $0.02 ($0.008 입력 + $0.012 출력) → 100회 연속 편집 약 $2.00</text>\n</svg></div>\n<h3>주요 스펙 &amp; 주의점</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:0.9rem;\">\n  <thead><tr style=\"border-bottom:1px solid rgba(255,255,255,0.16);text-align:left;\"><th style=\"padding:7px;\">항목</th><th style=\"padding:7px;\">수치 / 조건</th></tr></thead>\n  <tbody>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">Image Edit Arena</td><td style=\"padding:7px;\"><strong>1,481점</strong> (공동 3위, +118 vs v2.1) · Multi-Image 1,476점 (4위)</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:7px;\">세부 강점</td><td style=\"padding:7px;\">텍스트 렌더링 <strong>1,544점</strong> (3위, +167) · 만화/애니 2위 (+126)</td></tr>\n    <tr><td style=\"padding:7px;\">API 제약</td><td style=\"padding:7px;\">일관 편집 옵션 기본 OFF, 강제 투명 출력과 동시 사용 불가, 결과 URL 24시간 만료</td></tr>\n  </tbody>\n</table>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Alibaba Cloud Docs",
+        "link": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5"
+      },
+      {
+        "title": "MarkTechPost",
+        "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "2026-12-31-deepseek-kimi-ascend-950dt",
+    "date": "2026-12-31",
+    "category": "AI 뉴스·모델",
+    "title": "DeepSeek V4.1-Flash·Moonshot Kimi, 화웨이 Ascend 950DT 도입 확산",
+    "summary": "V4.1-Flash가 Nvidia GPU와 Ascend 950DT에서 공동 학습됐으며, DeepInfer 오프피크 매출은 SM100 대비 약 37% 수준.",
+    "tags": [
+      "DeepSeek",
+      "Kimi",
+      "Huawei",
+      "Ascend 950DT"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>DeepSeek V4.1-Flash가 Nvidia GPU와 화웨이 <strong>Ascend 950DT</strong>에서 공동 학습·배포되고 Moonshot Kimi 등 중국 AI 랩의 채택이 확대되고 있습니다. DeepSeek이 12월 1일 공개한 <strong>DeepInfer</strong> 실서비스 데이터 기준, 오프피크 API 단가 가정 시 Ascend 950DT의 가속기 시간당 추정 매출은 <strong>$17.6</strong>으로 Nvidia SM100(<strong>$47.5</strong>)의 <strong>약 37%</strong> 수준입니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 160\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">DeepInfer 실서비스 가속기 시간당 추정 매출 비교 (오프피크 · 캐시 적중 97.2%)</text>\n  <text x=\"20\" y=\"64\" fill=\"#d1d5db\" font-size=\"11.5\">Nvidia SM100 (B200/GB200)</text>\n  <rect x=\"215\" y=\"48\" width=\"420\" height=\"24\" rx=\"5\" fill=\"#818cf8\"/>\n  <text x=\"625\" y=\"64\" fill=\"#f3f4f6\" font-size=\"11\" font-weight=\"700\" text-anchor=\"end\">$47.5 / hr</text>\n  <text x=\"20\" y=\"106\" fill=\"#34d399\" font-size=\"11.5\">Huawei Ascend 950DT</text>\n  <rect x=\"215\" y=\"90\" width=\"155\" height=\"24\" rx=\"5\" fill=\"#34d399\"/>\n  <text x=\"380\" y=\"106\" fill=\"#34d399\" font-size=\"11\" font-weight=\"700\">$17.6 / hr (SM100의 37%)</text>\n  <text x=\"20\" y=\"142\" fill=\"#9ca3af\" font-size=\"9.8\">가정: 12/1 16:00~18:00 CST · Prefill 80% · 97.2% input cache hit. HBM 용량이 절반 수준이라 장문 KV는 SSD 오프로딩 병행.</text>\n</svg></div>\n<h3>시사점</h3>\n<p>단순 칩 성능만 보면 37% 수준이지만, 중국 내 엔비디아 병행 수입 프리미엄(5~6배)을 반영하면 로컬 도입 경제성이 크게 달라집니다. 참고로 MiniMax M4(2.74T)도 Ascend에서 칩당 1,589 output tok/s(사용자당 100 tok/s)를 자체 보고했으나 독립 검증은 아직 없습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Huawei Central",
+        "link": "https://www.huaweicentral.com/deepseek-moonshot-and-more-choosing-huawei-ai-chips-to-rival-nvidia/"
+      },
+      {
+        "title": "Nikkei Notes",
+        "link": "https://kenxu.net/en/blog/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "2026-12-31-llada3-0-live",
+    "date": "2026-12-31",
+    "category": "AI 뉴스·모델",
+    "title": "Ant Group InclusionAI, 전이중 음성 모델 LLaDA3.0-Live 오픈소스 공개",
+    "summary": "7.9B MoE(1.3B 활성, Apache-2.0) 전이중 음성-음성 모델, Full-Duplex-Bench v3 53.0%, 인터럽트 재개 990ms.",
+    "tags": [
+      "InclusionAI",
+      "LLaDA",
+      "Full-Duplex",
+      "MoE"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>Ant Group InclusionAI가 <strong>7.9B MoE (1.3B 활성, Apache-2.0)</strong> 전이중(Full-Duplex) 음성-음성 모델 <strong>LLaDA3.0-Live</strong>(arXiv:2612.44721)를 오픈소스로 공개했습니다. 24 kHz 스트리밍 기준 <strong>초기 프레임 지연 약 10 ms</strong>, <strong>AA Conversational Dynamics 94.3점</strong>, 인터럽트 정지 600 ms / 재개 990 ms를 기록했습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 132\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">LLaDA3.0-Live 전이중 아키텍처 (AR + Block-Diffusion 통합)</text>\n  <rect x=\"20\" y=\"48\" width=\"145\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"92\" y=\"74\" fill=\"#a5b4fc\" font-size=\"10.5\" font-weight=\"600\" text-anchor=\"middle\">24 kHz 음성 입력</text>\n  <text x=\"92\" y=\"92\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">듣기·말하기 동시 처리</text>\n  <line x1=\"165\" y1=\"78\" x2=\"195\" y2=\"78\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <polygon points=\"195,74 203,78 195,82\" fill=\"#818cf8\"/>\n  <rect x=\"203\" y=\"48\" width=\"225\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.6\"/>\n  <text x=\"315\" y=\"71\" fill=\"#34d399\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">7.9B MoE Thinker (1.3B 활성)</text>\n  <text x=\"315\" y=\"90\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">Block-Diffusion 초안 → AR 검증 (2.63 tok/pass)</text>\n  <line x1=\"428\" y1=\"78\" x2=\"458\" y2=\"78\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"458,74 466,78 458,82\" fill=\"#34d399\"/>\n  <rect x=\"466\" y=\"48\" width=\"194\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"563\" y=\"71\" fill=\"#fbbf24\" font-size=\"10.5\" font-weight=\"600\" text-anchor=\"middle\">응답 + 비동기 위임</text>\n  <text x=\"563\" y=\"90\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">10 ms 출력 · Agent-Venus 데스크톱</text>\n</svg></div>\n<h3>서빙 및 특징</h3>\n<p>SGLang 서빙 레시피와 단일 GPU 웹 데모를 동봉했으며, 실시간 음성 대화를 백그라운드 검색·컴퓨터 제어(Agent-Venus)와 분리해 작업 도중 음성으로 인터럽트·지시 수정이 가능합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Hugging Face",
+        "link": "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+      },
+      {
+        "title": "AI Compass",
+        "link": "https://ashutoshai.com/ai-compass/2026/12/29/inclusionai-llada3-0-live-duplex-speech/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "2026-12-31-google-gemini-4-code-breach",
+    "date": "2026-12-31",
+    "category": "AI 뉴스·모델",
+    "title": "Google, Gemini 4 Carbon·Hydrogen 코드 유출 해킹 공시",
+    "summary": "12월 24~25일 직원 자격증명 취약점을 통한 테스트 환경 침해로 코드 탈취. 고객·학습 데이터 및 모델 변조 없음.",
+    "tags": [
+      "Google",
+      "Gemini 4",
+      "Security"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>Google이 12월 24~25일 <strong>직원 자격증명 취약점</strong>을 통한 테스트 환경 침해로 <strong>Gemini 4 Carbon·Hydrogen</strong> 코드가 유출됐다고 공시했습니다. 고객 데이터, 학습 데이터, 모델 가중치 변조는 발생하지 않았습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 128\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">Gemini 4 코드 유출 사건 범위 정리 (2026-12-24 ~ 12-30)</text>\n  <rect x=\"20\" y=\"48\" width=\"195\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"117\" y=\"73\" fill=\"#fbbf24\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">12/24~25 침해 경로</text>\n  <text x=\"117\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">직원 자격증명 → 테스트 환경</text>\n  <line x1=\"215\" y1=\"77\" x2=\"245\" y2=\"77\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <rect x=\"245\" y=\"48\" width=\"195\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#ef4444\" stroke-width=\"1.5\"/>\n  <text x=\"342\" y=\"73\" fill=\"#fca5a5\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">영향 범위 (유출)</text>\n  <text x=\"342\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">Carbon · Hydrogen 코드</text>\n  <line x1=\"440\" y1=\"77\" x2=\"470\" y2=\"77\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <rect x=\"470\" y=\"48\" width=\"190\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"565\" y=\"73\" fill=\"#34d399\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">비영향 (안전 확인)</text>\n  <text x=\"565\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">고객·학습 데이터·모델 변조 없음</text>\n</svg></div>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Fortune",
+        "link": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/"
+      },
+      {
+        "title": "BNN Bloomberg",
+        "link": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/30/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "2026-12-31-huawei-1t-yuan-ascend-950",
+    "date": "2026-12-31",
+    "category": "칩·반도체",
+    "title": "화웨이 2026년 매출 1조 위안 돌파 전망·Ascend 950 대규모 서비스",
+    "summary": "신년사에서 매출 1조 위안 돌파와 Ascend 950 대규모 가동 언급, 첨단 공정·장비 공급 긴장 장기화 경고.",
+    "tags": [
+      "Huawei",
+      "Ascend 950",
+      "AI Chips"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>화웨이 순환회장 Xu Zhijun이 12월 30일 신년사에서 <strong>2026년 매출 1조 위안 돌파 전망</strong>(2025년 감사 매출 8,809억 위안 대비 최소 <strong>+13.5%</strong>)과 <strong>Ascend 950의 대규모 상용 서비스 가동</strong>을 언급했습니다. 동시에 2027년에도 첨단 공정·장비·소재 공급 병목이 장기화될 것이라고 경고했습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 160\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">화웨이 매출 규모 추이: 2025 감사 확정 vs 2026 회사 추정 (억 위안)</text>\n  <text x=\"20\" y=\"64\" fill=\"#d1d5db\" font-size=\"11.5\">2025 (감사 확정)</text>\n  <rect x=\"160\" y=\"48\" width=\"387\" height=\"24\" rx=\"5\" fill=\"#6b7280\"/>\n  <text x=\"537\" y=\"64\" fill=\"#f3f4f6\" font-size=\"10.5\" text-anchor=\"end\">8,809억 위안 (ICT 3,750 / 소비자 3,445)</text>\n  <text x=\"20\" y=\"106\" fill=\"#34d399\" font-size=\"11.5\">2026 (신년사 전망)</text>\n  <rect x=\"160\" y=\"90\" width=\"440\" height=\"24\" rx=\"5\" fill=\"#34d399\"/>\n  <text x=\"590\" y=\"106\" fill=\"#090a10\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"end\">10,000억 위안+ (+13.5% 이상)</text>\n  <text x=\"20\" y=\"142\" fill=\"#9ca3af\" font-size=\"9.8\">※ 부문별 매출 미공개. 2025년 기준 80% 이상이 통신 인프라·단말이므로 1조 돌파 = Ascend 단독 매출 급증으로 단정 불가.</text>\n</svg></div>\n<h3>해석 시 주의점</h3>\n<p>5G-A 기지국 60만 개·HarmonyOS 단말 1억 대·Ascend 950 대규모 서비스 모두 <strong>회사 자체 발표치</strong>이며 독립 검증 및 부문별 실적이 아직 공개되지 않았습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "ChosunBiz",
+        "link": "https://biz.chosun.com/en/en-it/2026/12/30/D2P6D4ZTXFAXHPMUYKLM3PLMNU/"
+      },
+      {
+        "title": "BigGo Finance",
+        "link": "https://finance.biggo.com/news/84897551-abf9-425e-9fd6-23be87e270d4"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "2026-12-31-oracle-broadcom-jalapeno-loan",
+    "date": "2026-12-31",
+    "category": "칩·반도체",
+    "title": "Oracle–Broadcom, OpenAI 'Jalapeño' 칩 최대 $157억 벤더 파이낸싱 보도",
+    "summary": "Oracle·Broadcom 공시의 $15.7B 대출이 OpenAI 맞춤형 추론 칩 Jalapeño 구매 후 재임대 구조와 연결됐다는 보도.",
+    "tags": [
+      "Oracle",
+      "Broadcom",
+      "OpenAI",
+      "ASIC"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>Oracle의 10-Q 공시에 등장한 <strong>최대 $157억($15.7B) 담보부 벤더 파이낸싱</strong>(고정 금리 <strong>5.50%</strong>)의 대주(lender)가 Broadcom이며, OpenAI의 맞춤형 추론 칩 <strong>'Jalapeño'</strong> 구매·재임대 구조와 연결됐다는 보도가 나왔습니다. 다만 양사 및 OpenAI 모두 공식 확인하지 않았습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 148\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">Oracle 10-Q $15.7B 지연인출(Delayed-Draw) 벤더 대출 구조</text>\n  <rect x=\"20\" y=\"48\" width=\"175\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"107\" y=\"73\" fill=\"#a5b4fc\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">Broadcom (보도 기준)</text>\n  <text x=\"107\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">최대 $15.7B · 연 5.50% 고정</text>\n  <line x1=\"195\" y1=\"78\" x2=\"232\" y2=\"78\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <polygon points=\"232,74 240,78 232,82\" fill=\"#818cf8\"/>\n  <rect x=\"240\" y=\"48\" width=\"200\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"340\" y=\"73\" fill=\"#34d399\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">Oracle (2029-03-29까지 인출)</text>\n  <text x=\"340\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">20분기 균등상환 · 11/30 인출 $0</text>\n  <line x1=\"440\" y1=\"78\" x2=\"477\" y2=\"78\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"477,74 485,78 477,82\" fill=\"#34d399\"/>\n  <rect x=\"485\" y=\"48\" width=\"175\" height=\"60\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"572\" y=\"73\" fill=\"#fbbf24\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">OpenAI 'Jalapeño'</text>\n  <text x=\"572\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">맞춤형 추론 ASIC 재임대</text>\n  <text x=\"340\" y=\"132\" fill=\"#9ca3af\" font-size=\"9.8\" text-anchor=\"middle\">재무 배경: Oracle 분기 FCF -$24.4B, 장기차입금 $134.9B (앞서 Semafor는 대주를 Nvidia로 보도 → 미확인)</text>\n</svg></div>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "Briefs Finance",
+        "link": "https://www.briefs.co/news/broadcom-to-fund-oracle-s-up-to-15-7b-purchase-of-openai-jal/"
+      },
+      {
+        "title": "AgentLocker",
+        "link": "https://agentlocker.ai/news/oracle-to-borrow-up-to-15-7-billion-from-broadcom-to-buy-openai-chips-report"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "2026-12-31-trendforce-1q27-dram-nand-split",
+    "date": "2026-12-31",
+    "category": "메모리·스토리지",
+    "title": "TrendForce 1Q27: DRAM +3~8% vs NAND -3~8%, 기업용 SSD만 보합",
+    "summary": "미 수출통제·소비재 부진 속에서도 북미 CSP 수요가 받치는 eSSD만 보합 예상. NAND는 기존 0~-5%에서 하향 조정.",
+    "tags": [
+      "TrendForce",
+      "DRAM",
+      "NAND",
+      "eSSD"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>TrendForce(2026-12-29)가 <strong>1Q27 DRAM 계약가격 +3~8% QoQ</strong>, <strong>NAND Flash -3~8% QoQ</strong>(11/19 기존 0~-5%에서 40일 만에 3%p 하향)로 <strong>중간값 스프레드 11%p의 대칭 디커플링</strong>을 전망했습니다. NAND 제품군 중에서는 북미 CSP 수요가 받치는 <strong>기업용 SSD(eSSD)만 보합</strong>이 예상됩니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 174\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">TrendForce 1Q27 QoQ 계약가격 전망 범위 (%)</text>\n  <line x1=\"340\" y1=\"42\" x2=\"340\" y2=\"146\" stroke=\"rgba(255,255,255,0.28)\" stroke-width=\"1\"/>\n  <text x=\"340\" y=\"160\" fill=\"#9ca3af\" font-size=\"10\" text-anchor=\"middle\">0% (보합)</text>\n  <text x=\"20\" y=\"64\" fill=\"#34d399\" font-size=\"11.5\" font-weight=\"600\">Conventional DRAM</text>\n  <rect x=\"400\" y=\"48\" width=\"100\" height=\"22\" rx=\"4\" fill=\"#34d399\"/>\n  <text x=\"510\" y=\"63\" fill=\"#34d399\" font-size=\"11\" font-weight=\"700\">+3% ~ +8% (중간 +5.5%)</text>\n  <text x=\"20\" y=\"98\" fill=\"#9ca3af\" font-size=\"10.5\">NAND (11/19 기존)</text>\n  <rect x=\"240\" y=\"82\" width=\"100\" height=\"18\" rx=\"4\" fill=\"#6b7280\"/>\n  <text x=\"230\" y=\"95\" fill=\"#d1d5db\" font-size=\"10\" text-anchor=\"end\">0% ~ -5%</text>\n  <text x=\"20\" y=\"130\" fill=\"#f59e0b\" font-size=\"11.5\" font-weight=\"600\">NAND (12/29 하향)</text>\n  <rect x=\"180\" y=\"114\" width=\"100\" height=\"22\" rx=\"4\" fill=\"#f59e0b\"/>\n  <text x=\"170\" y=\"129\" fill=\"#fbbf24\" font-size=\"11\" font-weight=\"700\" text-anchor=\"end\">-3% ~ -8% (중간 -5.5%)</text>\n  <text x=\"410\" y=\"129\" fill=\"#a5b4fc\" font-size=\"10\">※ eSSD만 보합 방어</text>\n</svg></div>\n<h3>핵심 배경</h3>\n<p>미국 수출통제(BIS) 강화로 중국 CSP의 서버 조달이 둔화되는 가운데, 소비재(PC·모바일) 수요 부진과 NAND 공급 확대가 겹쳤습니다. 단, <strong>+3~8%는 Conventional DRAM 기준(HBM 제외)</strong>이며 실제 1Q27 계약 확정치는 향후 별도 확인이 필요합니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "TrendForce",
+        "link": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+      },
+      {
+        "title": "VLSI Korea",
+        "link": "https://www.vlsi.kr/en/dram-nand-3-8-1q27-factcheck-en/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "2026-12-31-korea-semi-nov26-inventory",
+    "date": "2026-12-31",
+    "category": "메모리·스토리지",
+    "title": "한국 11월 반도체 생산 +21.5%, 출하 +9.2%, 재고 +45.7% YoY",
+    "summary": "생산-출하 격차 36.5%p로 재고 증가. 설비·기계류 투자는 +27.1% YoY로 생산능력 확충 지속.",
+    "tags": [
+      "Korea",
+      "Semiconductor",
+      "Inventory"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>국가데이터처(Ministry of Data and Statistics) 11월 산업활동동향(물량 지수, 2020=100) 잠정치 기준, 한국 반도체 <strong>생산 +21.5% YoY</strong>, <strong>출하 +9.2% YoY</strong>, <strong>재고 +45.7% YoY</strong>를 기록했습니다. 재고와 출하 증가율 격차는 <strong>36.5%p</strong>에 달합니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 182\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">한국 11월 반도체 물량 지수 전년동월대비 증감률 (% YoY)</text>\n  <text x=\"20\" y=\"54\" fill=\"#fca5a5\" font-size=\"11\">재고 (Inventory)</text>\n  <rect x=\"155\" y=\"40\" width=\"430\" height=\"18\" rx=\"4\" fill=\"#ef4444\"/>\n  <text x=\"595\" y=\"53\" fill=\"#fca5a5\" font-size=\"10.5\" font-weight=\"700\">+45.7% (+1.7% MoM)</text>\n  <text x=\"20\" y=\"82\" fill=\"#a5b4fc\" font-size=\"11\">생산 (Production)</text>\n  <rect x=\"155\" y=\"68\" width=\"202\" height=\"18\" rx=\"4\" fill=\"#818cf8\"/>\n  <text x=\"367\" y=\"81\" fill=\"#a5b4fc\" font-size=\"10.5\" font-weight=\"700\">+21.5% (-1.9% MoM)</text>\n  <text x=\"20\" y=\"110\" fill=\"#34d399\" font-size=\"11\">가동률 (Utilization)</text>\n  <rect x=\"155\" y=\"96\" width=\"106\" height=\"18\" rx=\"4\" fill=\"#34d399\"/>\n  <text x=\"271\" y=\"109\" fill=\"#34d399\" font-size=\"10.5\">+11.3% (-2.8% MoM)</text>\n  <text x=\"20\" y=\"138\" fill=\"#fbbf24\" font-size=\"11\">출하 (Shipments)</text>\n  <rect x=\"155\" y=\"124\" width=\"87\" height=\"18\" rx=\"4\" fill=\"#f59e0b\"/>\n  <text x=\"252\" y=\"137\" fill=\"#fbbf24\" font-size=\"10.5\">+9.2% (-0.4% MoM)</text>\n  <text x=\"20\" y=\"166\" fill=\"#d1d5db\" font-size=\"11\">생산능력 (Capacity)</text>\n  <rect x=\"155\" y=\"152\" width=\"86\" height=\"18\" rx=\"4\" fill=\"#6b7280\"/>\n  <text x=\"251\" y=\"165\" fill=\"#d1d5db\" font-size=\"10.5\">+9.1% (전 제조업 +8.9%)</text>\n</svg></div>\n<h3>해석 주의점</h3>\n<p>해당 지표는 <strong>물량 지수</strong>이므로 ASP·제품 믹스 상승 효과는 반영되지 않습니다(수출 금액 증가율과의 괴리는 가격·믹스 효과). 플래시 메모리와 트랜지스터가 생산 둔화 요인으로 지목됐으며, 12월 출하가 두 자릿수로 회복되는지가 핵심 관전 포인트입니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "VLSI Korea",
+        "link": "https://www.vlsi.kr/en/korea-semi-production-nov26-mb-en/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "2026-12-31-cxmt-pentagon-list-removed",
+    "date": "2026-12-31",
+    "category": "메모리·스토리지",
+    "title": "미 국방부, 중국 DRAM 기업 CXMT 군사기업 명단에서 제외",
+    "summary": "법원 판결 이행에 따른 제외(재등재 가능성 잔존). 글로벌 DRAM 경쟁 우려로 메모리 주가 부담.",
+    "tags": [
+      "CXMT",
+      "DRAM",
+      "Geopolitics"
+    ],
+    "content": "<h3>핵심 요약</h3>\n<p>미 국방부(Pentagon)가 8월 Hesai Technology 소송 판결(지정 전 소명 기회 미부여 절차 위반)을 근거로, 중국 DRAM 기업 <strong>CXMT(창신메모리)</strong>를 <strong>Section 1260H 중국 군사기업 명단</strong>에서 제외했습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 124\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">CXMT Section 1260H 제외 경과 &amp; 유의사항</text>\n  <rect x=\"20\" y=\"48\" width=\"142\" height=\"54\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"91\" y=\"71\" fill=\"#a5b4fc\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\">2026-06-10</text>\n  <text x=\"91\" y=\"88\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">1260H 명단 등재</text>\n  <line x1=\"162\" y1=\"75\" x2=\"188\" y2=\"75\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <rect x=\"188\" y=\"48\" width=\"150\" height=\"54\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"263\" y=\"71\" fill=\"#fbbf24\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\">2026-08</text>\n  <text x=\"263\" y=\"88\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">Hesai 판결·CXMT 제소</text>\n  <line x1=\"338\" y1=\"75\" x2=\"364\" y2=\"75\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <rect x=\"364\" y=\"48\" width=\"148\" height=\"54\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"438\" y=\"71\" fill=\"#34d399\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\">12/23 결정·12/29 공표</text>\n  <text x=\"438\" y=\"88\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">명단 제외 (without prejudice)</text>\n  <line x1=\"512\" y1=\"75\" x2=\"538\" y2=\"75\" stroke=\"#ef4444\" stroke-width=\"1.5\"/>\n  <rect x=\"538\" y=\"48\" width=\"122\" height=\"54\" rx=\"8\" fill=\"#181b2a\" stroke=\"#ef4444\" stroke-width=\"1.5\"/>\n  <text x=\"599\" y=\"71\" fill=\"#fca5a5\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\">잔여 리스크</text>\n  <text x=\"599\" y=\"88\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">보완 근거 재등재 가능</text>\n</svg></div>\n<h3>실무 시사점</h3>\n<p><code>without prejudice</code> 조건의 행정적 절차 시정이므로, 별도의 미국 수출통제·기술 규제 면제를 의미하지 않으며 보완 근거에 따른 재등재 가능성이 열려 있습니다.</p>",
+    "papers": [],
+    "resources": [
+      {
+        "title": "ThePrint",
+        "link": "https://theprint.in/world/chinese-memory-firm-cxmt-removed-from-pentagon-blacklist/3139308/"
+      },
+      {
+        "title": "StockTitan",
+        "link": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
   {
     "id": "news-20261230-sand-magi2",
     "date": "2026-12-30",
@@ -983,7 +1209,7 @@
       "Custom HBM",
       "테스트베드"
     ],
-    "content": "<h3>핵심 내용</h3><p>NVIDIA·AMD AI 칩과 자사 메모리의 응답 시간·처리량을 공동 검증하는 미국 내 테스트베드를 구축하고 빅테크별 전담 팀을 신설했습니다.</p>",
+    "content": "<h3>핵심 요약</h3>\n<p>SK hynix가 미국 실리콘밸리에 <strong>NVIDIA·AMD AI GPU</strong>를 직접 활용한 차세대 메모리 검증 테스트베드를 구축 중이라고 조선일보(12/22)·TrendForce(12/24)가 보도했습니다. 실제 AI 데이터센터 환경에서 메모리 용량·구성에 따른 응답 시간 및 처리량(QPS) 변화를 측정해 <strong>맞춤형 HBM(Custom HBM)</strong> 대응력을 강화하는 전략입니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 126\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">SK hynix 실리콘밸리 맞춤형 HBM 검증 체계</text>\n  <rect x=\"20\" y=\"48\" width=\"195\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"117\" y=\"73\" fill=\"#a5b4fc\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">미주 사업본부 (안현 사장)</text>\n  <text x=\"117\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">빅테크 고객별 전담팀 신설</text>\n  <line x1=\"215\" y1=\"77\" x2=\"245\" y2=\"77\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <rect x=\"245\" y=\"48\" width=\"205\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"347\" y=\"73\" fill=\"#34d399\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">실리콘밸리 AI 테스트베드</text>\n  <text x=\"347\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">NVIDIA · AMD GPU 실환경 검증</text>\n  <line x1=\"450\" y1=\"77\" x2=\"480\" y2=\"77\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <rect x=\"480\" y=\"48\" width=\"180\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"570\" y=\"73\" fill=\"#fbbf24\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">평가 지표</text>\n  <text x=\"570\" y=\"91\" fill=\"#d1d5db\" font-size=\"9.5\" text-anchor=\"middle\">AI 응답시간 · 쿼리 처리량</text>\n</svg></div>",
     "papers": [],
     "resources": [
       {
@@ -1051,7 +1277,7 @@
       "NAND",
       "eSSD"
     ],
-    "content": "<h3>핵심 내용</h3><p>7년간 유지한 128단 NAND 생산을 단계적으로 정리하고 고부가 기업용 SSD(eSSD) 중심으로 전환 중이라고 TrendForce가 보도했습니다.</p>",
+    "content": "<h3>핵심 요약</h3>\n<p>The Bell(12/21) 보도에 따르면 SK hynix가 6세대 <strong>V6 128단 NAND</strong> 신규 웨이퍼 투입을 중단하고, 고부가가치 <strong>321단 기업용 SSD(eSSD)</strong> 중심으로 설비 재배치(M11·M12·M15)를 추진 중입니다. 다만 SK hynix는 공식 단종(EOL) 공지는 하지 않았으며, 128단 생산은 계속되고 있다고 밝혔습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 154\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"25\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">SK hynix NAND 세대 전환 타임라인 (공식 양산 기준)</text>\n  <line x1=\"40\" y1=\"84\" x2=\"640\" y2=\"84\" stroke=\"rgba(255,255,255,0.22)\" stroke-width=\"2\"/>\n  <circle cx=\"95\" cy=\"84\" r=\"7\" fill=\"#6b7280\"/>\n  <text x=\"95\" y=\"64\" fill=\"#d1d5db\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">128L (V6)</text>\n  <text x=\"95\" y=\"106\" fill=\"#9ca3af\" font-size=\"9.5\" text-anchor=\"middle\">신규 투입 중단 보도</text>\n  <circle cx=\"255\" cy=\"84\" r=\"7\" fill=\"#818cf8\"/>\n  <text x=\"255\" y=\"64\" fill=\"#a5b4fc\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">176L (2022)</text>\n  <text x=\"255\" y=\"106\" fill=\"#9ca3af\" font-size=\"9.5\" text-anchor=\"middle\">양산 전환</text>\n  <circle cx=\"415\" cy=\"84\" r=\"7\" fill=\"#34d399\"/>\n  <text x=\"415\" y=\"64\" fill=\"#34d399\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">238L (2023)</text>\n  <text x=\"415\" y=\"106\" fill=\"#9ca3af\" font-size=\"9.5\" text-anchor=\"middle\">주력 양산</text>\n  <circle cx=\"575\" cy=\"84\" r=\"8\" fill=\"#f59e0b\"/>\n  <text x=\"575\" y=\"64\" fill=\"#fbbf24\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">321L (2024~)</text>\n  <text x=\"575\" y=\"106\" fill=\"#fbbf24\" font-size=\"9.5\" text-anchor=\"middle\">국내 캐파 50%+·32DP QLC</text>\n  <text x=\"340\" y=\"138\" fill=\"#9ca3af\" font-size=\"10\" text-anchor=\"middle\">3Q26 SK hynix 그룹(Solidigm 포함) eSSD 매출 $13.47B+ (+56.1% QoQ, TrendForce 집계)</text>\n</svg></div>",
     "papers": [],
     "resources": [
       {
@@ -1309,6 +1535,35 @@
       {
         "title": "24/7 Wall St.",
         "link": "https://247wallst.com/investing/2026/12/23/two-memory-cycles-one-verdict-owning-micron-or-sandisk-into-q2-2027/"
+      }
+    ],
+    "file": "./data/briefings/news.json"
+  },
+  {
+    "id": "2026-12-29-semianalysis-mi355x-glm54-tokenspeed",
+    "date": "2026-12-29",
+    "category": "칩·반도체",
+    "title": "SemiAnalysis InferenceX: TokenSpeed, GLM-5.4 754B·MI355X에서 17.1K tok/s/GPU 및 226 tok/s/user 기록",
+    "summary": "8× AMD MI355X, FP8+MTP, AgentX 기준 동시 요청 48개에서 17.1K total tok/s/GPU, 단일 요청 P90 226 tok/s/user 달성.",
+    "tags": [
+      "SemiAnalysis",
+      "InferenceX",
+      "MI355X",
+      "GLM-5.4",
+      "TokenSpeed",
+      "FP8",
+      "MTP"
+    ],
+    "content": "\n<h3>핵심 요약</h3>\n<p>SemiAnalysis의 오픈 추론 벤치마크 <strong>InferenceX(AgentX 하네스)</strong>에서 <strong>TokenSpeed</strong> 서빙 스택이 <strong>AMD MI355X 8 GPU</strong> 노드로 <strong>GLM-5.4 754B</strong> 모델을 구동해 동시 요청 48개(concurrency 48)에서 <strong>17.1K total tok/s per GPU</strong>, 단일 요청(concurrency 1) <strong>P90 기준 226 tok/s/user</strong>를 기록했습니다. 두 측정 모두 <strong>FP8 + MTP(Multi-Token Prediction)</strong> 조합으로 실행됐습니다.</p>\n<div class=\"svg-diagram\" style=\"margin:16px 0;background:#131521;border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;overflow-x:auto;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 212\" style=\"width:100%;max-width:680px;height:auto;display:block;margin:0 auto;font-family:Inter,-apple-system,sans-serif;\">\n  <text x=\"20\" y=\"26\" fill=\"#f3f4f6\" font-size=\"13\" font-weight=\"700\">InferenceX AgentX: AMD MI355X (8× GPU) · GLM-5.4 754B 실행 스택 &amp; 측정점</text>\n  <rect x=\"20\" y=\"44\" width=\"142\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <text x=\"91\" y=\"68\" fill=\"#a5b4fc\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\">워크로드 / 하네스</text>\n  <text x=\"91\" y=\"86\" fill=\"#e5e7eb\" font-size=\"10.5\" text-anchor=\"middle\">AgentX · GLM-5.4 754B</text>\n  <line x1=\"162\" y1=\"73\" x2=\"188\" y2=\"73\" stroke=\"#818cf8\" stroke-width=\"1.5\"/>\n  <polygon points=\"188,69 196,73 188,77\" fill=\"#818cf8\"/>\n  <rect x=\"196\" y=\"44\" width=\"148\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"270\" y=\"68\" fill=\"#34d399\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\">소프트웨어 스택</text>\n  <text x=\"270\" y=\"86\" fill=\"#e5e7eb\" font-size=\"10.5\" text-anchor=\"middle\">TokenSpeed · FP8 + MTP</text>\n  <line x1=\"344\" y1=\"73\" x2=\"370\" y2=\"73\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <polygon points=\"370,69 378,73 370,77\" fill=\"#34d399\"/>\n  <rect x=\"378\" y=\"44\" width=\"132\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"444\" y=\"68\" fill=\"#fbbf24\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\">하드웨어 구성</text>\n  <text x=\"444\" y=\"86\" fill=\"#e5e7eb\" font-size=\"10.5\" text-anchor=\"middle\">8× AMD MI355X</text>\n  <line x1=\"510\" y1=\"73\" x2=\"536\" y2=\"73\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <polygon points=\"536,69 544,73 536,77\" fill=\"#f59e0b\"/>\n  <rect x=\"544\" y=\"44\" width=\"116\" height=\"58\" rx=\"8\" fill=\"#181b2a\" stroke=\"#a855f7\" stroke-width=\"1.5\"/>\n  <text x=\"602\" y=\"68\" fill=\"#c084fc\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\">측정 지표</text>\n  <text x=\"602\" y=\"86\" fill=\"#e5e7eb\" font-size=\"10.5\" text-anchor=\"middle\">TPS &amp; P90 Latency</text>\n\n  <rect x=\"20\" y=\"122\" width=\"310\" height=\"72\" rx=\"8\" fill=\"#181b2a\" stroke=\"rgba(129,140,248,0.45)\"/>\n  <text x=\"36\" y=\"146\" fill=\"#a5b4fc\" font-size=\"11\" font-weight=\"600\">고처리량 구간 (Concurrency = 48)</text>\n  <text x=\"36\" y=\"172\" fill=\"#f3f4f6\" font-size=\"22\" font-weight=\"700\">17.1K</text>\n  <text x=\"108\" y=\"172\" fill=\"#9ca3af\" font-size=\"12\">total tok/s per GPU</text>\n\n  <rect x=\"350\" y=\"122\" width=\"310\" height=\"72\" rx=\"8\" fill=\"#181b2a\" stroke=\"rgba(52,211,153,0.45)\"/>\n  <text x=\"366\" y=\"146\" fill=\"#34d399\" font-size=\"11\" font-weight=\"600\">단일 요청 저지연 구간 (Concurrency = 1, P90)</text>\n  <text x=\"366\" y=\"172\" fill=\"#f3f4f6\" font-size=\"22\" font-weight=\"700\">226</text>\n  <text x=\"415\" y=\"172\" fill=\"#9ca3af\" font-size=\"12\">tok/s per user (interactive)</text>\n</svg></div>\n<h3>측정 환경·워크로드</h3>\n<table style=\"width:100%;border-collapse:collapse;margin:12px 0;font-size:0.9rem;\">\n  <thead><tr style=\"border-bottom:1px solid rgba(255,255,255,0.16);text-align:left;\">\n    <th style=\"padding:8px;\">항목</th><th style=\"padding:8px;\">설정 / 검증값</th><th style=\"padding:8px;\">비고</th>\n  </tr></thead>\n  <tbody>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:8px;\">모델</td><td style=\"padding:8px;\">GLM-5.4 (754B)</td><td style=\"padding:8px;\">초대형 오픈 웨이트 모델</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:8px;\">가속기</td><td style=\"padding:8px;\">AMD MI355X × 8 GPUs</td><td style=\"padding:8px;\">단일 8-GPU 노드 구성</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:8px;\">추론 스택 / 하네스</td><td style=\"padding:8px;\">TokenSpeed / AgentX</td><td style=\"padding:8px;\">InferenceX 공식 결과 (2026-12-29)</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:8px;\">정밀도 / 디코딩</td><td style=\"padding:8px;\">FP8 + MTP</td><td style=\"padding:8px;\">양 측정점 동일 적용</td></tr>\n    <tr style=\"border-bottom:1px solid rgba(255,255,255,0.08);\"><td style=\"padding:8px;\">고처리량 (C=48)</td><td style=\"padding:8px;\"><strong>17.1K total tok/s/GPU</strong></td><td style=\"padding:8px;\">배치 처리량 상단</td></tr>\n    <tr><td style=\"padding:8px;\">단일 요청 (C=1, P90)</td><td style=\"padding:8px;\"><strong>226 tok/s/user</strong></td><td style=\"padding:8px;\">대화형·에이전트 응답성</td></tr>\n  </tbody>\n</table>\n<h3>아키텍처·스택 분석</h3>\n<ul>\n  <li><strong>FP8 양자화 + 8-GPU 노드 상주:</strong> 754B급 모델 가중치와 대용량 KV cache를 단일 8-GPU MI355X 노드에 배치해 메모리 대역폭과 노드 내부 인터커넥트를 최대로 활용했습니다.</li>\n  <li><strong>MTP(Multi-Token Prediction) 가속:</strong> 단일 포워드 패스당 다중 토큰 예측·검증을 결합해, 특히 메모리 대역폭 바운드가 심한 저배치(C=1) 구간에서 사용자당 226 tok/s(P90)의 높은 디코딩 속도를 끌어냈습니다.</li>\n  <li><strong>InferenceX의 의미:</strong> 19개 가속기, 25개 모델, 주당 1,000+ 데이터 포인트를 추적하는 오픈 벤치마크로, 전력·TCO 정규화 속도 곡선 전체를 비교할 수 있도록 설계돼 있습니다.</li>\n</ul>\n<h3>성능 해석 및 시사점</h3>\n<p>NVIDIA 외 생태계(AMD MI355X + TokenSpeed)에서 754B 모델을 대상으로 <strong>고처리량(17.1K total tok/s/GPU)과 저지연(226 tok/s/user P90)을 동시에 확보</strong>했다는 점은 대규모 추론 클러스터의 멀티 벤더 도입 가능성을 뒷받침합니다.</p>\n<h3>한계·주의점</h3>\n<p>본 수치는 InferenceX 공개 뉴스 페이지에 명시된 <strong>FP8 + MTP / AgentX 기준의 2개 대표 측정점</strong>입니다. 동시성별 전체 파레토 곡선, 전력(W)당 토큰 효율, 달러당 성능(TCO), 그리고 경쟁 GPU(GB200/GB300 등)와의 동일 워크로드 1:1 비교값은 원문 뉴스 텍스트에 별도 표로 제공되지 않으므로, 도입 검토 시 InferenceX 대시보드에서 동일 모델·정밀도 조건의 원본 커브를 교차 확인해야 합니다.</p>\n",
+    "papers": [],
+    "resources": [
+      {
+        "title": "SemiAnalysis InferenceX 원문 (2026-12-29)",
+        "link": "https://inferencex.semianalysis.com/news/2026-12-29-glm-54-mi355x-tokenspeed"
+      },
+      {
+        "title": "InferenceX 메인 대시보드",
+        "link": "https://inferencex.semianalysis.com/"
       }
     ],
     "file": "./data/briefings/news.json"
