@@ -235,6 +235,29 @@ this.briefings = [];
   
   // Event Bindings
   bindEvents() {
+    // Clickable top-left logo -> go Home
+    const homeLogo = document.getElementById("home-logo") || document.querySelector(".logo");
+    if (homeLogo) {
+      const goHome = () => {
+        this.clearSearch();
+        this.activeBriefingCategory = "전체";
+        this.renderBriefingFilters();
+        this.renderDailyBriefings();
+        document.querySelectorAll(".treemap-block[data-briefing-category]").forEach(el => {
+          el.classList.remove("active");
+        });
+        this.showScreen("welcome");
+        this.closeMobileDrawer();
+      };
+      homeLogo.addEventListener("click", goHome);
+      homeLogo.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          goHome();
+        }
+      });
+    }
+
     // Search event
     this.searchInput.addEventListener("input", (e) => {
       this.handleSearch(e.target.value);
