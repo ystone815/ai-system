@@ -2096,3 +2096,19 @@ body.resizing .resize-divider {
   font-size: 0.78rem;
   opacity: 0.8;
 }
+
+/* --- Clickable Home Logo --- */
+.logo {
+  cursor: pointer;
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.logo:hover {
+  opacity: 0.85;
+}
+
+.logo:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
